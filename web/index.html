@@ -336,13 +336,13 @@ async function borra(id){const x=EX.get(id);borrados.add(id);EX.delete(id);quita
 function sueltaTodo(){for(const id of reloj.keys()){clearTimeout(reloj.get(id));reloj.delete(id);sube(id)}}
 addEventListener('pagehide',sueltaTodo);document.addEventListener('visibilitychange',()=>document.hidden&&sueltaTodo());
 
-function recibe(snap){const vistos=new Set(),deCache=!!snap.metadata?.fromCache,loc=local();
-  for(const d of snap.docs){if(borrados.has(d.id))continue;const x=sano(d.id,d.data());if(!x)continue;vistos.add(d.id);const mio=EX.get(d.id);if(!mio||mio.mod<x.mod)EX.set(d.id,x)}
-  if(!deCache){for(const id of[...EX.keys()])if(!vistos.has(id)&&!loc.has(id)&&!reloj.has(id)&&nube.primera)EX.delete(id);
+function recibe(snap){const vistos=new Set(),deCache=!!snap.metadata?.fromCache,loc=local();let cambio=!nube.primera; // sin cambios no se repinta: un clic en ese instante se perdería
+  for(const d of snap.docs){if(borrados.has(d.id))continue;const x=sano(d.id,d.data());if(!x)continue;vistos.add(d.id);const mio=EX.get(d.id);if(!mio||mio.mod<x.mod){EX.set(d.id,x);cambio=true}}
+  if(!deCache){for(const id of[...EX.keys()])if(!vistos.has(id)&&!loc.has(id)&&!reloj.has(id)&&nube.primera){EX.delete(id);cambio=true}
     if(!nube.primera){nube.primera=true;nube.estado='nube';for(const[id,x]of loc){const s=snap.docs.find(d=>d.id===id);if(!s||(+s.data()?.mod||0)<x.mod)sube(id);else quita(LS+id)}}}
-  suma();estado();refresca()}
+  estado();if(cambio){suma();refresca()}}
 async function conecta(){for(const[id,x]of local())EX.set(id,x);suma();refresca();estado();
-  if(!window.claude?.use){nube.estado='local';return estado()}
+  if(!window.claude?.use){nube.estado='local';estado();return refresca()}
   const t=setTimeout(()=>{if(!nube.primera&&nube.estado==='cargando'){nube.estado='espera';estado();refresca()}},10000);
   try{const[db,user]=await Promise.all([claude.use('db'),claude.use('user')]);const uid=db&&user?await user.id():null;
     if(!uid){clearTimeout(t);nube.estado='local';estado();return refresca()}

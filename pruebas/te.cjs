@@ -1,6 +1,7 @@
 // Web abierta: datos por persona, copia, cursor, versión nueva y dos pestañas
 (async()=>{const T=require('./t.cjs');const t=await T.start();const S=ms=>new Promise(r=>setTimeout(r,ms));const fs=require('fs'),path=require('path'),os=require('os');let mal=0;const ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);c||mal++};
 const exs=p=>p.evaluate(()=>Object.keys(localStorage).filter(k=>k.startsWith('mercantil-examen-')).sort().map(k=>[k,localStorage[k]]));
+const z=await t.pag(1200,850,'sin');await z.abre('#realizados');await S(150);ok(/Todavía no has hecho/.test(await z.$eval('#zona',e=>e.innerText)),'quien entra por primera vez ve que aún no tiene exámenes');
 const hace=async(p,n,bien)=>{await p.click('[data-ir="examen"]');await p.click('[data-tipo="t"]');await p.$eval('#n',(e,n)=>{e.value=n;e.dispatchEvent(new Event('input',{bubbles:true}))},n);await p.click('#empezar');for(let i=0;i<n;i++){await p.waitForSelector('[data-op="0"]');await p.click(i<bien?'[data-op="0"]':'[data-op="1"]');await p.waitForSelector('[data-sigue]');await p.click('[data-sigue]')}await p.waitForSelector('.mosaico')};
 const tx=(p,s)=>p.$eval(s,e=>e.innerText);
 // 1. Dos personas: cada navegador tiene lo suyo
