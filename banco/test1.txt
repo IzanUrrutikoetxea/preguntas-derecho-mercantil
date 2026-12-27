@@ -1,0 +1,624 @@
+1.1|¿Cuál de estos NO es un rasgo de las normas jurídicas?
++ Dependen de que el destinatario esté de acuerdo
+- Son generales
+- Las dictan los poderes públicos, también los autonómicos y europeos
+- Su incumplimiento acarrea una sanción
+= Son obligatorias: se imponen sin contar con el acuerdo del destinatario [6 CC].
+1.2|Hacienda gira a una empresa una liquidación del Impuesto sobre Sociedades. ¿Qué tipo de relación es?
++ De Derecho público, porque hay dependencia frente a un poder que actúa con imperio
+- De Derecho privado, porque interviene una empresa
+- De Derecho mercantil, porque la empresa es una sociedad y actúa en el tráfico
+- De Derecho privado, porque las partes pueden negociar el tipo
+= Interviene un poder público y la norma es obligatoria: la empresa no puede negociar el tipo.
+1.2|¿A qué rama pertenece el Derecho mercantil?
++ Al Derecho privado
+- Al Derecho público
+- Al Derecho procesal
+- Al Derecho administrativo
+= Regula relaciones entre particulares en plano de igualdad, como el civil y el laboral.
+1.2|Dos empresas pactan una fecha de transmisión del riesgo distinta de la que da el Código Civil. ¿Por qué pueden hacerlo?
++ Porque la norma es dispositiva
+- Porque la norma es imperativa
+- Porque la costumbre está por encima de la ley
+- Porque las empresas no están sujetas al Código Civil
+= Las normas dispositivas, propias del Derecho privado, admiten pacto distinto entre las partes.
+1.3|¿Cuál es el orden de las fuentes del Derecho español?
++ Ley, costumbre y principios generales del Derecho
+- Ley, jurisprudencia y costumbre
+- Costumbre, ley y principios generales del Derecho
+- Ley, principios generales del Derecho y costumbre
+= La relación es jerárquica: la costumbre rige en defecto de ley y los principios en defecto de ambas [1 CC].
+1.3|¿Es la jurisprudencia fuente del Derecho en España?
++ No, solo complementa el ordenamiento
+- Sí, al mismo nivel que la ley
+- Sí, pero solo la de los juzgados de lo mercantil
+- Sí, en defecto de ley y de costumbre
+= La doctrina reiterada del Tribunal Supremo complementa el ordenamiento [1 CC]. Es fuente en el Common Law.
+1.3|¿Qué requisitos debe cumplir la costumbre para aplicarse?
++ Que no haya ley aplicable, que no sea contraria a la moral o al orden público y que se pruebe
+- Que esté publicada en el BOE y tenga más de veinte años
+- Que la haya reconocido el Tribunal Supremo de modo reiterado
+- Que las dos partes la incluyan en el contrato y que el juez la haya aplicado antes en otro caso
+= Lo exige el apartado 3 del artículo [1 CC].
+1.3|¿Qué mayoría necesita una ley orgánica?
++ Mayoría reforzada
+- Mayoría simple
+- Unanimidad
+- Ninguna: la dicta el Gobierno
+= La ordinaria se aprueba por mayoría simple; el Real Decreto-ley lo dicta el Gobierno por urgencia.
+1.3|El Gobierno debe aprobar una norma con rango de ley en un caso de urgencia. ¿Qué dicta?
++ Un Real Decreto-ley
+- Una ley orgánica
+- Una ley ordinaria
+- Una directiva
+= El Real Decreto-ley tiene rango de ley y está reservado a casos de urgencia.
+1.4|Una ley se publica en el BOE el 1 de marzo y no dice cuándo entra en vigor. ¿Cuándo obliga?
++ El 21 de marzo
+- El 1 de marzo
+- El 1 de abril
+- El 15 de marzo
+= El plazo general de espera es de 20 días [2 CC].
+1.4|¿Puede un reglamento derogar una ley?
++ No, porque tiene rango inferior
+- Sí, si es posterior
+- Sí, si lo aprueba el Gobierno por urgencia
+- No, porque las leyes no se derogan nunca
+= Solo deroga una norma posterior de igual o superior rango [2 CC]; no vale la que contradiga a otra superior [1 CC].
+1.4|Un empresario alega que no conocía una ley ya en vigor. ¿Qué efecto tiene?
++ Ninguno: la ignorancia de las leyes no excusa de su cumplimiento
+- Queda exento durante los primeros 20 días
+- Queda exento si prueba que actuó de buena fe y sin asesoramiento
+- Solo responde de la mitad de la sanción
+= Lo establece el artículo [6 CC].
+1.4|Si se deroga una ley que había derogado a otra anterior, ¿qué pasa con la primera?
++ No recobra vigencia
+- Vuelve a estar en vigor de inmediato
+- Vuelve a estar en vigor a los 20 días
+- Se aplica como costumbre
+= Por la simple derogación de una ley no recobran vigencia las que esta hubiera derogado [2 CC].
+2.1|¿Qué Código recoge la base del Derecho mercantil español?
++ El Código de Comercio de 1885
+- El Código Civil de 1889
+- El Plan General de Contabilidad
+- La Ley 22/2003
+= Junto a él están las leyes complementarias: LSC, Ley Concursal, Reglamento del Registro Mercantil y Ley Cambiaria y del Cheque.
+2.2|Ane contrata a un gerente que dirige su segunda panadería. ¿Es empresario el gerente?
++ No, porque actúa en nombre de Ane
+- Sí, porque dirige el negocio a diario
+- Sí, porque tiene poder general
+- No, porque no está inscrito en el Registro
+= Falta la actuación en nombre propio: es un colaborador dependiente. El empresario es quien soporta el riesgo [1 CCom].
+2.2|Un vecino vende una vez su coche usado. ¿Por qué no es empresario?
++ Porque falta la habitualidad
+- Porque el coche no es un inmueble
+- Porque no actúa en nombre propio
+- Porque no tiene capacidad jurídica
+= Un acto aislado no basta: hay que dedicarse al comercio habitualmente [1 CCom] [3 CCom].
+2.2|¿Desde cuándo se presume que alguien ejerce el comercio habitualmente?
++ Desde que anuncia un establecimiento con objeto mercantil
+- Desde que obtiene beneficios un ejercicio completo
+- Desde que se inscribe en el Registro Mercantil
+- Desde que contrata al primer empleado
+= Vale el anuncio por circulares, periódicos, carteles, rótulos o de otro modo [3 CCom].
+2.2|¿Quién queda tradicionalmente fuera del concepto de empresario?
++ Una abogada colegiada
+- Una sociedad limitada familiar
+- Quien explota una ferretería a diario
+- Una fábrica constituida como SA
+= Los profesionales independientes (abogados, médicos, arquitectos) han quedado tradicionalmente excluidos.
+2.3|Mikel, de 10 años, hereda la ferretería de su abuelo. ¿Cuál es su situación?
++ Es titular del negocio, pero lo gestionan sus representantes
+- No puede ser titular hasta los 18 años
+- Puede gestionarla él si lo autoriza el Registro Civil
+- La ferretería pasa al Estado hasta su mayoría de edad
+= Tiene capacidad jurídica desde que nace [30 CC], pero no de obrar. El comercio continúa por medio de sus representantes [5 CCom].
+2.3|¿Qué edad mínima exige la emancipación por concesión?
++ 16 años
+- 14 años
+- 15 años
+- 17 años
+= Y además el consentimiento del menor [241 CC].
+2.3|¿Puede revocarse una emancipación ya concedida?
++ No, es irrevocable
+- Sí, si lo piden los dos progenitores
+- Sí, por resolución judicial motivada
+- Sí, hasta que se inscriba en el Registro Civil
+= Lo dice el artículo [242 CC]. Mientras no se inscriba, no afecta a terceros.
+2.3|¿Qué acto puede hacer un emancipado sin consentimiento de sus progenitores?
++ Comprar material para su negocio
+- Pedir un préstamo
+- Vender un inmueble
+- Gravar un establecimiento mercantil
+= El consentimiento solo hace falta para préstamos y para gravar o vender inmuebles, establecimientos y objetos de extraordinario valor [247 CC].
+2.3|¿Qué dos requisitos exige el Código de Comercio para tener capacidad para comerciar?
++ La edad exigida y la libre disposición de los bienes
+- La nacionalidad española y la mayoría de edad
+- La inscripción en el Registro y un capital mínimo
+- La titulación profesional y la libre disposición de los bienes
+= Artículo [4 CCom]. Hoy la edad es 18 años o la emancipación.
+2.4|Jon prevé que tendrá dificultades y designa ante notario a su hija para que le ayude en su taller. ¿Qué medida es?
++ Una medida voluntaria
+- Una curatela
+- Una guarda de hecho
+- Un defensor judicial
+= La establece la propia persona en escritura pública [255 CC].
+2.4|El curador y la persona apoyada heredan juntos y sus intereses chocan. ¿Qué procede?
++ Nombrar un defensor judicial para ese reparto
+- Extinguir la curatela
+- Que decida el curador por ser el apoyo habitual
+- Pasar a una guarda de hecho
+= El conflicto de intereses es uno de los casos de defensor judicial [295 CC].
+2.4|¿Qué diferencia a la curatela del defensor judicial?
++ La curatela es un apoyo continuado y el defensor, uno ocasional
+- La curatela la nombra un notario y el defensor, el juez
+- La curatela es informal y el defensor, formal
+- La curatela solo afecta a los bienes y el defensor, a la persona
+= Las dos son medidas formales que fija el juez [250 CC] [269 CC] [295 CC].
+2.4|¿Qué principios deben respetar todas las medidas de apoyo?
++ Necesidad y proporcionalidad
+- Rapidez y economía
+- Exclusividad y permanencia
+- Representación y vigilancia
+= Artículo [249 CC]. La representación es excepcional.
+2.5|¿Cómo tributa un empresario individual por su beneficio?
++ Por el IRPF
+- Por el Impuesto sobre Sociedades
+- Por los dos impuestos a la vez
+- No tributa si no está inscrito en el Registro
+= El Impuesto sobre Sociedades es el de las sociedades. Los dos tipos de empresario tienen además IVA.
+2.6|¿De qué responde un empresario individual?
++ De sus deudas, con todos sus bienes presentes y futuros
+- De sus deudas, solo con los bienes del negocio
+- De sus deudas, hasta el capital que declaró al empezar
+- Solo de las deudas que consten en escritura pública
+= No hay separación de patrimonios [1911 CC].
+2.6|En una SL, ¿qué responsabilidad es limitada?
++ La de los socios
+- La de la sociedad
+- La de los administradores
+- La de la sociedad y la de los socios
+= La sociedad responde con todo su patrimonio [1911 CC]; los socios no responden personalmente de las deudas sociales [1 LSC].
+2.6|Iker, casado en gananciales, deja una deuda de su imprenta. ¿Qué bien NO responde salvo consentimiento expreso de Laura?
++ El apartamento que Laura tenía antes de casarse
+- El local que Iker heredó de su padre
+- La furgoneta comprada con beneficios de la imprenta
+- El piso común, si Laura conocía el negocio y no se opuso
+= Los bienes propios del cónyuge que no comercia necesitan su consentimiento expreso [6 CCom].
+2.6|¿Cómo debe hacer constar el cónyuge su oposición a que respondan los bienes comunes?
++ En escritura pública inscrita en el Registro Mercantil
+- En un documento privado entregado al empresario
+- En el Registro Civil, junto al matrimonio
+- En un burofax a los acreedores
+= Artículos 6 a 12 [6 CCom]. Si el empresario no está inscrito, la oposición no se puede inscribir [19 CCom].
+2.6|Un proveedor entrega tarde una máquina por negligencia y el cliente pierde pedidos. ¿Qué son esos pedidos perdidos?
++ Lucro cesante
+- Daño emergente
+- Fuerza mayor
+- Saneamiento
+= Es la ganancia dejada de obtener. El alquiler de una máquina sustituta sería daño emergente [1106 CC].
+2.6|El repartidor de una distribuidora atropella a un peatón durante el reparto. ¿Quién responde ante el peatón?
++ La distribuidora, por el hecho de su dependiente
+- Solo el repartidor, porque no hay contrato con la empresa
+- Nadie, si el repartidor tenía contrato de trabajo
+- La aseguradora del peatón
+= Es responsabilidad extracontractual [1903 CC]. Cesa si la empresa prueba la diligencia de un buen padre de familia.
+2.6|Una inundación imprevisible impide entregar un pedido. ¿Responde el vendedor?
++ No, es un caso de fuerza mayor
+- Sí, siempre que haya contrato
+- Sí, pero solo del daño emergente
+- No, porque la responsabilidad es extracontractual
+= Nadie responde de los sucesos imprevisibles o inevitables, salvo que lo diga la ley o la obligación [1105 CC].
+2.7|¿Quién tiene incompatibilidad para comerciar en el territorio donde ejerce?
++ Un fiscal en activo
+- Un economista en activo
+- Un notario jubilado
+- Un médico de la sanidad privada
+= El artículo cita a magistrados, jueces y fiscales en activo, entre otros cargos [14 CCom].
+2.7|¿Cuánto dura la prohibición de comerciar de un inhabilitado por la Ley Concursal?
++ Lo que fije la sentencia de calificación
+- Hasta que lo autorice el Registro Mercantil
+- Hasta que pague todas las deudas
+- Toda la vida
+= Mientras no concluya el periodo de inhabilitación [13 CCom], que va de 2 a 15 años [455 TRLC].
+2.8|Una empleada solo puede firmar pedidos a proveedores. ¿Qué es?
++ Apoderada especial
+- Apoderada general
+- Agente comercial
+- Mediadora
+= Es dependiente y sus facultades son restringidas. El apoderado general cubre todo el giro normal de la empresa.
+2.8|¿Qué rasgo distingue a un colaborador independiente?
++ Tiene un contrato mercantil y no está subordinado
+- Tiene un contrato de trabajo indefinido a tiempo completo
+- Tiene poder general inscrito
+- Trabaja siempre para un único empresario
+= Los dependientes tienen contrato de trabajo, subordinación y permanencia.
+2b.0|¿Cuál de estas NO es una obligación del estatuto jurídico del empresario?
++ Tener un capital mínimo de 60.000 €
+- Llevar una contabilidad ordenada
+- Indicar los datos registrales en la documentación
+- Someterse a concurso si es insolvente
+= Las tres obligaciones son publicidad registral [24 CCom], contabilidad [25 CCom] y concurso [1 TRLC]. El capital mínimo es propio de la SA.
+2b.1|¿Qué libros son obligatorios para todo empresario?
++ Diario e Inventarios y Cuentas anuales
+- Diario y Mayor
+- Actas y Registro de socios
+- Mayor e Inventarios y Cuentas anuales
+= Artículo [25 CCom]. Los de actas y de socios son especiales de algunos empresarios.
+2b.1|¿Durante cuánto tiempo hay que conservar los libros y justificantes?
++ 6 años
+- 4 años
+- 5 años
+- 10 años
+= Desde el último asiento, y también después de cesar en la actividad [30 CCom].
+2b.1|El ejercicio cierra el 31 de diciembre. ¿Hasta cuándo se pueden legalizar los libros?
++ Hasta el 30 de abril
+- Hasta el 31 de enero
+- Hasta el 31 de marzo
+- Hasta el 30 de junio
+= Antes de que pasen 4 meses desde el cierre [27 CCom].
+2b.1|¿Cuál es el requisito extrínseco de los libros?
++ La legalización en el Registro Mercantil
+- La redacción clara y por orden de fechas
+- La firma del auditor
+- La ausencia de tachaduras
+= Las reglas de redacción son el requisito intrínseco [29 CCom]; la legalización está en el artículo [27 CCom].
+2b.1|¿Con qué frecuencia se transcriben los balances de comprobación?
++ Al menos cada trimestre
+- Cada mes
+- Cada semestre
+- Una vez al año, con el cierre
+= Van en el libro de Inventarios y Cuentas anuales [28 CCom].
+2b.1|¿Qué documento NO forma parte de las cuentas anuales?
++ El informe de auditoría
+- La memoria
+- El estado de flujos de efectivo
+- La cuenta de pérdidas y ganancias
+= Son cinco: balance, pérdidas y ganancias, cambios en el patrimonio neto, flujos de efectivo y memoria [34 CCom].
+2b.1|¿En qué caso cabe la comunicación general de toda la contabilidad?
++ En un concurso de acreedores
+- Cuando la pide un proveedor
+- Cuando la pide un competidor en un pleito
+- En cualquier inspección de un cliente
+= También en la sucesión universal, las liquidaciones y los ERE [32 CCom]. En los demás casos solo hay exhibición limitada.
+2b.1|El auditor no recibe la información que pidió y no puede formarse un juicio. ¿Qué emite?
++ Una opinión denegada
+- Un informe desfavorable
+- Un informe con salvedades
+- Un informe favorable
+= El desfavorable dice que las cuentas no reflejan la imagen fiel; aquí no puede llegar a ninguna conclusión.
+2b.1|Una sociedad no está obligada a auditarse. ¿Qué socios pueden pedir un auditor al registrador?
++ Los que tengan al menos el 5 % del capital
+- Cualquier socio
+- Los que tengan al menos el 1 % del capital
+- Los que tengan al menos el 25 % del capital
+= Antes de que pasen 3 meses desde el cierre y con cargo a la sociedad [265 LSC]. Si la auditoría es obligatoria y la junta no nombró auditor, puede pedirlo cualquier socio.
+3.2|¿Cuál es la función esencial del Registro Mercantil?
++ Dar publicidad legal a los empresarios y a sus actos
+- Cobrar los impuestos de las sociedades
+- Resolver los pleitos entre socios
+- Autorizar la apertura de los comercios y de sus sucursales
+= Además legaliza libros, recibe las cuentas y nombra expertos y auditores [16 CCom].
+3.3|¿Es obligatoria la inscripción del empresario individual?
++ No, salvo la del naviero
+- Sí, siempre
+- Sí, si tiene empleados
+- No, sin excepciones
+= Es potestativa, pero sin ella no puede inscribir ningún acto [19 CCom].
+3.3|Iker no está inscrito en el Registro. ¿Puede Laura, su cónyuge, inscribir su oposición a que respondan los bienes comunes?
++ No, porque falta la inscripción previa del empresario
+- Sí, en la hoja registral de Laura
+- Sí, en el Registro Mercantil Central
+- No, porque solo puede oponerse antes de que nazca la deuda
+= El empresario no inscrito no puede pedir la inscripción de ningún documento ni aprovechar sus efectos [19 CCom].
+3.4|¿Cuál es la primera inscripción en la hoja de una sociedad?
++ La constitución
+- El nombramiento de administradores
+- Los poderes generales
+- El depósito de cuentas
+= Después se inscriben los nombramientos, los poderes, las modificaciones y los demás actos.
+3.4|¿En virtud de qué se practica normalmente la inscripción?
++ De un documento público
+- De una declaración verbal
+- De un documento privado firmado
+- De un correo electrónico certificado
+= El documento privado solo vale cuando lo prevén la ley o el Reglamento [18 CCom].
+3.5|¿Qué función tiene el Registro Mercantil Central?
++ Informar: centraliza datos, publica el BORME y lleva las denominaciones
+- Inscribir a las sociedades cotizadas y a las entidades de crédito
+- Resolver los recursos contra los registradores
+- Inscribir a los empresarios de Madrid
+= Cada sujeto se inscribe en el Registro territorial de su domicilio.
+3.5|Necesitas probar en un juicio quién administra una sociedad. ¿Qué pides al Registro?
++ Una certificación
+- Una nota simple
+- Una copia del BOE
+- Una calificación
+= La certificación da fe; la nota simple solo informa.
+3.6|Una SA cesa a Pedro, inscribe el cese y se publica en el BORME el 1 de marzo. El 20 de abril Pedro firma un pedido en su nombre. ¿Queda obligada la SA?
++ No, porque el cese ya era oponible al proveedor
+- Sí, porque el proveedor no consultó el Registro
+- Sí, durante los seis meses siguientes al cese
+- No, porque los ceses surten efecto sin publicarse
+= Es la cara positiva de la publicidad material [21 CCom]. Ya habían pasado los 15 días en los que el tercero puede probar que no pudo conocerlo.
+3.6|La misma SA cesa a Pedro, pero no inscribe el cese. Un proveedor de buena fe contrata con él. ¿Qué pasa?
++ La SA queda obligada, porque no puede oponerle un cese no publicado
+- El contrato es nulo, porque Pedro ya no era administrador
+- Solo responde Pedro
+- La SA no queda obligada si el cese consta en el acta de la junta
+= Lo no inscrito no se opone a terceros de buena fe [21 CCom]. Si se prueba que el proveedor lo conocía, sí.
+3.6|¿Durante cuántos días desde la publicación puede un tercero probar que no pudo conocer el acto?
++ 15 días
+- 8 días
+- 20 días
+- 30 días
+= Artículo [21 CCom].
+3.6|¿Qué comprueba el registrador al calificar?
++ La legalidad, la capacidad, la legitimación y la validez del contenido
+- La conveniencia económica del acto y el precio que han pactado las partes
+- La solvencia de los socios y de los administradores
+- La veracidad de las cuentas anuales
+= Es el principio de legalidad [18 CCom].
+3.6|¿Qué efecto tiene la inscripción del nombramiento de un administrador?
++ Declarativo: el cargo ya existe desde la aceptación
+- Constitutivo: sin ella el nombramiento de administrador no vale
+- Ninguno: no es un acto inscribible
+- Retroactivo: vale desde la junta
+= El nombramiento surte efecto desde la aceptación [214 LSC]; la inscripción lo hace oponible.
+3.6|¿En qué caso es constitutiva la inscripción?
++ En la constitución de una SA o una SL
+- En el nombramiento de un auditor
+- En el poder general de un gerente
+- En la apertura de una sucursal
+= Con ella nace la personalidad jurídica [33 LSC].
+4.2|Una SA organiza un festival de jazz sin ánimo comercial. ¿Es mercantil?
++ Sí, porque lo es por su forma
+- No, porque su objeto es cultural
+- Sí, solo si obtiene beneficios
+- No, salvo que se inscriba como empresa
+= Las sociedades de capital son mercantiles cualquiera que sea su objeto [2 LSC].
+4.2|¿Cuál es el capital mínimo de una SA?
++ 60.000 €
+- 3.000 €
+- 30.000 €
+- 120.000 €
+= Artículo [4 LSC]. El de la SL es 1 €.
+4.2|Una sociedad se constituyó en Francia, pero tiene su domicilio en España. ¿Qué nacionalidad tiene?
++ Española
+- Francesa
+- La de la mayoría de sus socios
+- Las dos
+= Es española la que tiene su domicilio en España, se constituyera donde se constituyera [8 LSC].
+4.2|¿Quién decide trasladar el domicilio de Bilbao a Madrid si los estatutos no dicen nada?
++ El órgano de administración
+- La junta, con quórum reforzado
+- El registrador mercantil
+- Todos los socios por unanimidad
+= Es la excepción a la competencia de la junta para modificar estatutos [285 LSC].
+q: No hace falta junta. Si hay consejo: mayoría de los vocales [247 LSC] y mayoría absoluta de los concurrentes [248 LSC].
+4.2|¿Quién crea la web corporativa y quién la suprime?
++ La crea la junta y la suprimen los administradores, salvo estatutos
+- La crean los administradores y la suprime la junta por mayoría simple
+- La crea y la suprime siempre la junta
+- La crea el registrador y la suprime la junta
+= Artículo [11bis LSC].
+q: ord
+4.2|¿Tiene personalidad jurídica una sucursal?
++ No, forma parte de la sociedad
+- Sí, desde que se inscribe
+- Sí, si tiene más de 10 empleados
+- Solo si está en el extranjero
+= Es un establecimiento secundario con cierta autonomía de gestión. La crea el órgano de administración, salvo estatutos [11 LSC].
+4.3|Dos socios firman en privado que votarán siempre igual. Uno incumple. ¿Qué puede hacer el otro?
++ Reclamarle a él, pero no impugnar el acuerdo alegando el pacto
+- Impugnar el acuerdo de la junta por el pacto incumplido
+- Pedir al Registro que anule el voto
+- Exigir a la sociedad que repita la votación
+= Los pactos reservados no son oponibles a la sociedad [29 LSC].
+4.3|Una SA tiene 120.000 acciones de 1 €. ¿Cuál es el desembolso mínimo válido al constituirse?
++ 0,25 € en cada una de las acciones
+- 30.000 acciones pagadas enteras y el resto sin pagar
+- 60.000 € repartidos como se quiera
+- 1 € en cada una de las acciones
+= Hay que desembolsar al menos un cuarto del nominal de cada acción [79 LSC].
+4.3|¿Dónde consta la cuantía aproximada de los gastos de constitución de una SA?
++ En la escritura
+- En los estatutos
+- En la memoria
+- En el programa de fundación
+= Es una mención propia de la escritura de la SA [22 LSC].
+4.4|¿En qué plazo hay que presentar la escritura de constitución a inscripción?
++ 2 meses
+- 1 mes
+- 3 meses
+- 1 año
+= Si se incumple, fundadores y administradores responden solidariamente de los daños [32 LSC].
+4.4|Durante la formación de la SA, un socio sin poder compra una furgoneta «para la sociedad». ¿Quién responde?
++ Él, salvo que la SA inscrita lo acepte en 3 meses
+- La sociedad en formación, con todo su patrimonio
+- Todos los socios fundadores
+- Nadie, porque el contrato es nulo
+= Responden quienes celebran el acto [36 LSC], salvo asunción posterior [38 LSC].
+4.4|¿De qué acto responde la sociedad en formación con su patrimonio?
++ De los honorarios del notario por la constitución
+- De la compra que hizo un socio sin mandato de los demás
+- De las deudas personales de los fundadores
+- De los actos de cualquier empleado futuro
+= Es un acto indispensable para la inscripción [37 LSC].
+4.4|La SA se inscribe el 15 de marzo. ¿Hasta cuándo puede aceptar un contrato firmado antes?
++ Hasta el 15 de junio
+- Hasta el 15 de abril
+- Hasta el 15 de mayo
+- Hasta el 15 de marzo del año siguiente
+= Tiene 3 meses desde la inscripción [38 LSC].
+4.4|Ha pasado un año desde la escritura, nadie ha pedido la inscripción y la sociedad sigue operando. ¿Qué normas se aplican?
++ Las de la sociedad colectiva o civil
+- Las de la sociedad anónima en liquidación
+- Las de la sociedad unipersonal
+- Las del concurso de acreedores
+= Es una sociedad irregular: los socios responden ilimitadamente [39 LSC].
+4.5|Beneficio neto de 500.000 € y dotación a la reserva legal de 50.000 €. ¿Cuánto pueden cobrar como máximo los fundadores por sus ventajas?
++ 45.000 €
+- 50.000 €
+- 55.000 €
+- 90.000 €
+= El 10 % del beneficio neto una vez deducida la reserva legal: 10 % de 450.000 € [27 LSC].
+4.5|¿Durante cuánto tiempo pueden durar las ventajas de los fundadores?
++ 10 años como máximo
+- 5 años como máximo
+- 15 años como máximo
+- Mientras sean socios
+= Artículo [27 LSC].
+4.6|En la fundación sucesiva, ¿qué quórum necesita la junta constituyente?
++ Suscriptores con al menos la mitad del capital suscrito
+- Suscriptores con al menos el 25 % del capital suscrito
+- Suscriptores con al menos dos tercios del capital suscrito
+- Todos los suscriptores
+= Artículo [48 LSC]. No hay rebaja en segunda convocatoria.
+q: const
+4.6|¿Qué mayoría aprueba los acuerdos de la junta constituyente?
++ Una cuarta parte de los suscriptores concurrentes con una cuarta parte del capital suscrito
+- La mitad más uno de los suscriptores concurrentes
+- Dos tercios de los suscriptores concurrentes con la mitad del capital suscrito
+- La mayoría simple del capital presente
+= Es una doble mayoría [49 LSC].
+q: const
+4.6|¿Qué hace falta para modificar el programa de fundación en la junta constituyente?
++ La unanimidad de los suscriptores concurrentes
+- La mitad del capital suscrito
+- Una cuarta parte del capital suscrito
+- La autorización previa y expresa de la Comisión Nacional del Mercado de Valores
+= Artículo [49 LSC].
+q: const
+4.6|¿Cuándo se convoca la junta constituyente?
++ En 6 meses como máximo desde el depósito del programa
+- En 1 mes como máximo desde que acaba la suscripción pública
+- En 2 meses desde la escritura
+- En 1 año desde el depósito del programa
+= Por carta certificada con al menos 15 días de antelación [47 LSC].
+4.6|¿Ante quién se aporta el programa de fundación antes de hacer publicidad?
++ Ante la CNMV, y después se deposita en el Registro Mercantil
+- Ante el Banco de España
+- Ante el notario que después autorizará la escritura
+- Ante el Registro Mercantil Central, que lo publica en el BOE
+= Con informe técnico de viabilidad y folleto [42 LSC] [43 LSC].
+4.7|¿Cuál de estos defectos permite declarar nula una SA ya inscrita?
++ No haber expresado el objeto social en los estatutos
+- La incapacidad de uno de los tres fundadores
+- No haber nombrado auditor
+- Presentar la escritura a inscripción fuera de los 2 meses
+= Las causas son tasadas. La incapacidad tiene que ser de todos los fundadores [56 LSC].
+4.7|¿Qué efecto tiene la nulidad sobre los contratos firmados con terceros?
++ Siguen siendo válidos
+- Quedan anulados desde el principio
+- Pasan a los administradores
+- Quedan en suspenso hasta la sentencia firme
+= La nulidad abre la liquidación, sin afectar a las obligaciones con terceros [57 LSC].
+5.1|Una SA tiene 100.000 € de capital y 180.000 € de patrimonio neto. ¿Qué ha cambiado desde que se constituyó?
++ El patrimonio, no el capital
+- El capital, no el patrimonio
+- Los dos en la misma cuantía
+- Ninguno de los dos
+= El capital es una cifra estable; el patrimonio sube y baja con los resultados.
+5.1|¿A quién protege la función de retención del capital?
++ A los acreedores
+- A los administradores
+- A los socios minoritarios
+- A los trabajadores
+= Impide repartir bienes a los socios si el patrimonio neto quedara por debajo del capital.
+5.3|Un maestro quesero quiere aportar su trabajo a una SA. ¿Es posible?
++ No como aportación al capital, pero sí como prestación accesoria
+- Sí, si un experto independiente valora su trabajo en la escritura
+- Sí, si lo aprueban todos los socios
+- No, de ninguna manera
+= El trabajo y los servicios nunca son aportación [58 LSC]; las prestaciones accesorias no integran el capital [86 LSC].
+5.3|Una SA emite acciones de 10 € de nominal por 8 €. ¿Es válido?
++ No, está prohibido emitir por debajo del nominal
+- Sí, si lo aprueba la junta por mayoría absoluta
+- Sí, si la diferencia no pasa del 25 %
+- Sí, si el resto se paga con trabajo
+= Es la prohibición de emitir bajo la par [59 LSC].
+5.3|La escritura no dice a qué título se aporta un local. ¿Qué se entiende?
++ Que se aporta en propiedad
+- Que se aporta en alquiler
+- Que se aporta en usufructo
+- Que la aportación es nula
+= Salvo que se estipule expresamente otra cosa [60 LSC].
+5.4|¿Cómo se acredita ante notario una aportación en dinero?
++ Con la certificación del depósito a nombre de la sociedad
+- Con la declaración jurada del socio ante dos testigos mayores de edad
+- Con el informe de un experto independiente
+- Con la nómina del socio
+= O entregando el dinero al notario para que él haga el depósito [62 LSC].
+5.5|Ainhoa aporta a una SA un pabellón que ella valora en 300.000 €; el experto dice 260.000 €. ¿Qué valor máximo puede constar en la escritura?
++ 260.000 €
+- 300.000 €
+- 280.000 €
+- 325.000 €
+= La escritura no puede superar la valoración del experto [67 LSC].
+5.5|¿Quién designa al experto independiente?
++ El registrador mercantil
+- La junta general de accionistas
+- El aportante
+- La CNMV
+= Artículo [67 LSC].
+5.5|¿Cuándo prescribe la responsabilidad del experto?
++ A los 4 años del informe
+- A los 5 años de la aportación
+- A los 3 años de la inscripción
+- Al año del informe
+= Artículo [68 LSC]. Los 5 años son los de las aportaciones no dinerarias de la SL [75 LSC].
+5.5|Unai aporta un crédito de 50.000 € contra un cliente, que resulta insolvente. ¿Responde Unai?
++ Sí, porque responde de la legitimidad y de la solvencia
+- No, porque solo responde de que el crédito exista
+- No, porque el riesgo es de la sociedad
+- Sí, pero solo de la mitad
+= Artículo [65 LSC].
+5.6|Una SA con 200.000 € de capital, inscrita hace 14 meses, compra a un socio una máquina por 35.000 €. ¿Qué hace falta?
++ Aprobación de la junta con informe de administradores y de experto
+- Nada, porque el precio no llega a la cuarta parte del capital
+- Solo la decisión de los administradores
+- El consentimiento individual de todos los socios, en escritura
+= Supera la décima parte del capital (20.000 €) dentro de los 2 primeros años [72 LSC].
+q: ord
+5.6|¿Qué compra queda fuera del control de las adquisiciones onerosas?
++ La de mercancía para revender en una distribuidora
+- La de un local a un socio fundador
+- La de una patente a un administrador
+- La de una nave a un tercero por la mitad del capital
+= Se exceptúan las operaciones ordinarias, el mercado secundario oficial y la subasta pública [72 LSC].
+5.7|¿Con cuánta antelación mínima se avisa del pago de los dividendos pasivos?
++ 1 mes
+- 15 días
+- 2 meses
+- 3 meses
+= Se notifica a los afectados o se anuncia en el BORME [81 LSC].
+5.7|¿Qué recupera el accionista moroso si paga después con intereses?
++ Los dividendos no prescritos
+- El derecho de preferencia ya vencido
+- Los votos de las juntas pasadas
+- Nada
+= Recupera los dividendos no prescritos, pero no la suscripción preferente cuyo plazo venció [83 LSC].
+5.7|Ane vende a Beñat una acción de 100 € con 75 € sin pagar, y Beñat la vende a Carla. ¿A quién puede reclamar la SA?
++ A Carla o a cualquiera de los transmitentes
+- Solo a Carla
+- Solo a Ane, que la suscribió
+- Primero a Ane y después a Beñat, y nunca a Carla
+= La responsabilidad es solidaria, a elección de los administradores; la de los transmitentes dura 3 años desde cada transmisión [85 LSC].
+5.7|Las acciones del moroso no se pueden vender. ¿Qué hace la sociedad?
++ Las amortiza, reduce el capital y se queda lo desembolsado
+- Las devuelve al moroso con descuento
+- Las reparte gratis entre los demás socios, según su capital
+- Las suscribe ella misma
+= Artículo [84 LSC].
+4.1|¿Qué norma reúne hoy la regulación de la SA y de la SL?
++ El Real Decreto Legislativo 1/2010, texto refundido de la Ley de Sociedades de Capital
+- El Real Decreto Legislativo 1/2020, texto refundido de la Ley Concursal
+- El Código de Comercio de 1885, que regula las dos en el mismo libro
+- La Ley 22/2003, que las reguló por separado
+= La completa el Reglamento del Registro Mercantil para la inscripción. La ley llama sociedades de capital a la SL, la SA y la comanditaria por acciones [1 LSC].
+4.1|¿Hacia qué tipo de sociedad se ha ido desplazando la elección de los empresarios?
++ Hacia la sociedad limitada, más sencilla y barata
+- Hacia la sociedad anónima, más flexible y barata
+- Hacia la sociedad colectiva, con menos responsabilidad
+- Hacia la sociedad civil, que no necesita contrato
+= La SA financió los ferrocarriles y la industria en el siglo XIX y se generalizó en el XX. Hoy la mayoría elige la SL.

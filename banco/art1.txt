@@ -1,0 +1,99 @@
+# CE|CONSTITUCIÓN ESPAÑOLA
+1|Estado social y democrático de Derecho|Valores superiores: libertad, justicia, igualdad y pluralismo político
+12|Mayoría de edad|Los españoles son mayores de edad a los {18 años}
+# CC|CÓDIGO CIVIL
+1|Fuentes|1. Ley, costumbre y principios generales del derecho. 2. No vale la norma que contradiga a otra de rango superior. 3. Costumbre: solo en defecto de ley, si no es contraria a la moral o al orden público y resulta probada. 4. Principios generales: en defecto de ley o costumbre; informan todo el ordenamiento. 5. Los tratados se aplican tras publicarse íntegros en el BOE. 6. La jurisprudencia del TS complementa el ordenamiento con su doctrina reiterada. 7. Los jueces deben resolver siempre, según el sistema de fuentes
+2|Vigencia de las leyes|1. Entran en vigor a los {20 días} de su publicación completa en el BOE, salvo que digan otra cosa. 2. Solo las deroga otra ley posterior; derogar una ley no resucita la anterior. 3. No son retroactivas, salvo que lo dispongan
+6|Ignorancia de la ley|No excusa de su cumplimiento. El error de derecho solo produce los efectos que la ley determine
+29|El concebido|El nacimiento determina la personalidad; el concebido se tiene por nacido para lo que le favorezca, si nace con las condiciones del art. 30
+30|Personalidad|Se adquiere al nacer {con vida}, tras el entero desprendimiento del seno materno
+239|Causas de emancipación|1º mayoría de edad. 2º concesión de quienes ejercen la patria potestad. 3º concesión judicial
+241|Emancipación por concesión|{16 años} cumplidos + consentimiento del menor. En escritura pública o ante el encargado del Registro Civil
+242|Irrevocable|Se inscribe en el Registro Civil; mientras tanto no afecta a terceros. Concedida, no se puede revocar
+246|Mayor de edad|Capaz para todos los actos de la vida civil, salvo las excepciones del Código
+247|Emancipado|Rige su persona y bienes como un mayor. Hasta la mayoría de edad necesita {consentimiento} de sus progenitores (o del curador) para: tomar préstamos; gravar o vender inmuebles, establecimientos mercantiles o industriales y objetos de extraordinario valor
+249|Medidas de apoyo: finalidad|Que la persona desarrolle plenamente su personalidad y su capacidad jurídica en igualdad. Principios: dignidad, derechos fundamentales, {necesidad} y {proporcionalidad}. Las legales o judiciales, solo en defecto o insuficiencia de la voluntad. Se atiende a su voluntad, deseos y preferencias; excepcionalmente, funciones representativas. El juez puede dictar salvaguardas
+250|Clases de apoyo|{Voluntarias}: las fija la propia persona (quién y con qué alcance). {Guarda de hecho}: medida informal, si no hay otras que se apliquen eficazmente. {Curatela}: formal, apoyo continuado, la fija el juez. {Defensor judicial}: formal, apoyo ocasional aunque recurrente. No pueden ejercerlas quienes le prestan servicios asistenciales o residenciales por contrato
+255|Medidas voluntarias|Cualquier mayor o emancipado puede preverlas en {escritura pública}, para su persona o sus bienes
+263|Guarda de hecho|Quien la ejerce adecuadamente continúa, incluso si hay medidas voluntarias o judiciales que no se aplican eficazmente
+269|Curatela|La constituye el juez en resolución {motivada} si no hay otra medida suficiente, y precisa los actos en que asiste el curador. Representación: solo en casos excepcionales y actos concretos. Nunca mera privación de derechos
+295|Defensor judicial|Se nombra si: 1º quien presta apoyo no puede hacerlo. 2º hay conflicto de intereses. 3º se tramita la excusa del curador. 4º se han pedido medidas y hay que administrar los bienes. 5º el apoyo es ocasional, aunque recurrente
+1101|Responsabilidad contractual|Indemniza quien incumple por dolo, negligencia o morosidad, o contraviene de cualquier modo lo pactado
+1105|Caso fortuito y fuerza mayor|Nadie responde de lo imprevisible o inevitable, salvo que lo diga la ley o la obligación
+1106|Daños y perjuicios|{Daño emergente} (pérdida sufrida) + {lucro cesante} (ganancia dejada de obtener)
+1474|Saneamiento|El vendedor responde de: 1º la posesión legal y pacífica de la cosa. 2º los vicios o defectos ocultos
+1903|Hecho ajeno|Los dueños o directores de una empresa responden de los perjuicios que causen sus {dependientes} en el servicio. Cesa si prueban la diligencia de un buen padre de familia
+1911|Responsabilidad universal|El deudor responde con todos sus bienes, {presentes y futuros}
+# CCom|CÓDIGO DE COMERCIO
+1|Comerciante|1º quien, con capacidad legal, se dedica al comercio {habitualmente}. 2º las compañías mercantiles o industriales constituidas según el Código
+3|Habitualidad|Se presume desde que anuncia por circulares, periódicos, carteles o rótulos un establecimiento con objeto mercantil
+4|Capacidad|1º edad exigida (hoy, {18 años} o emancipación). 2º libre disposición de sus bienes
+5|Continuar el comercio|Menores y personas con apoyo pueden {continuar} el de sus padres o causantes mediante sus representantes; si estos no tienen capacidad o son incompatibles, nombran {factores}
+6|Empresario casado (6 a 12)|6: responden los bienes propios del que comercia y los adquiridos con esas resultas; los demás comunes, con consentimiento de ambos. 7 y 8: se presume si lo conoce y no se opone, o si ya comerciaba al casarse y sigue sin oposición. 9 y 10: los propios del cónyuge, solo con consentimiento {expreso}. 11 y 12: es revocable; consentimiento, oposición y revocación, en {escritura inscrita en el RM}
+13|Prohibiciones|No pueden comerciar ni tener cargo o intervención en sociedades: 1º los {inhabilitados} por la Ley Concursal mientras dure la inhabilitación. 2º quienes lo tengan prohibido por leyes o disposiciones especiales
+14|Incompatibilidades|En el territorio donde ejercen: {magistrados, jueces y fiscales} en activo; jefes gubernativos, económicos o militares; empleados de recaudación y administración de fondos del Estado; otros que digan las leyes
+16|Registro Mercantil|Inscribe empresarios individuales, sociedades mercantiles, SGR, cajas de ahorro, mutuas y demás entidades, y los actos y contratos que diga la ley. También legaliza libros, nombra expertos y auditores y da depósito y publicidad a los documentos contables
+18|Titulación y calificación|1. Se inscribe en virtud de {documento público}; privado, solo si lo prevén la ley o el Reglamento. 2. El registrador califica la legalidad de las formas, la capacidad y legitimación y la validez del contenido
+19|Obligatoriedad|1. {Potestativa} para el empresario individual, salvo el {naviero}; sin inscribirse no puede inscribir documentos ni aprovechar sus efectos. 2. {Obligatoria} para los demás
+20|Exactitud y validez|1. El contenido se presume exacto y válido hasta que se inscriba la declaración judicial de inexactitud o nulidad. 2. Esa declaración no perjudica a terceros de buena fe
+21|Publicidad material|1. Lo inscribible solo se opone a terceros de buena fe desde su publicación en el {BORME}. 2. Operaciones en los {15 días} siguientes: no es oponible a quien pruebe que no pudo conocerlo. 3. Si publicación e inscripción discrepan, el tercero invoca la más favorable y responde quien causó la discordancia. 4. La buena fe se presume
+24|Datos registrales|Toda la documentación, correspondencia, notas de pedido y facturas llevan el {domicilio} y los {datos de inscripción}, si esta es obligatoria
+25|Contabilidad|1. Todo empresario lleva una contabilidad ordenada y cronológica + libros obligatorios: {Inventarios y Cuentas anuales} y {Diario}. 2. La lleva él o persona autorizada (se presume), sin perjuicio de su responsabilidad
+27|Legalización|En el RM del domicilio, antes de que pasen {4 meses} del cierre del ejercicio. Valen hojas encuadernadas después o la presentación telemática
+28|Contenido de los libros|1. Inventarios y Cuentas: balance inicial, balances de comprobación {trimestrales}, inventario de cierre y cuentas anuales. 2. Diario: operaciones día a día; cabe anotar totales por periodos ≤ {1 mes} si el detalle consta en otros libros
+29|Cómo se llevan|Con claridad, por fechas, sin espacios en blanco, interpolaciones, tachaduras ni raspaduras. Los errores se salvan en cuanto se advierten. Sin abreviaturas o símbolos de significado impreciso
+30|Conservación|1. Libros, correspondencia y justificantes: {6 años} desde el último asiento. 2. También tras cesar; si fallece, sus herederos; en la disolución, los liquidadores
+32|Secreto contable|1. La contabilidad es secreta. 2. {Comunicación general}: sucesión universal, concurso, liquidaciones, ERE y cuando socios o representantes de los trabajadores tengan derecho a su examen directo. 3. {Exhibición}: si tiene interés o responsabilidad en el asunto, limitada a los puntos relacionados
+34|Cuentas anuales|1. Al cierre: {balance}, {pérdidas y ganancias}, {cambios en el PN}, {flujos de efectivo} y {memoria}; los dos estados de cambios y de flujos no son obligatorios si lo dice la ley. Forman una unidad. 2. Claridad e {imagen fiel} del patrimonio, la situación financiera y los resultados
+545|Títulos al portador|Se transmiten por la simple {entrega} del documento
+947|Prescripción|Acciones entre socios y sociedad: {5 años} para reclamar un dividendo acordado y no pagado
+# LSC|LSC · DISPOSICIONES GENERALES
+1|Sociedades de capital|1. SL, SA y comanditaria por acciones. 2. SL: capital en {participaciones}. 3. SA: capital en {acciones}. Los socios no responden personalmente de las deudas sociales
+2|Carácter mercantil|Siempre, cualquiera que sea su objeto
+4|Capital mínimo|1. SL ≥ {1 €}. Mientras sea < {3.000 €}: a) {20%} del beneficio a reserva legal hasta que reserva + capital = 3.000 €; b) en la liquidación, los socios responden solidariamente de la diferencia entre 3.000 € y el capital suscrito. 2. SA ≥ {60.000 €}
+6|Denominación|1. SL: «Sociedad de Responsabilidad Limitada», «Sociedad Limitada», S.R.L. o S.L. 2. SA: «Sociedad Anónima» o S.A.
+7|Prohibición de identidad|1. No se puede adoptar la denominación de una sociedad preexistente. 2. El reglamento desarrolla las demás prohibiciones
+8|Nacionalidad|Española si tiene su domicilio en España, se constituyera donde se constituyera
+9|Domicilio|1. En España, donde esté el centro de su {administración y dirección} efectiva o su {principal establecimiento}. 2. Obligatorio en España si aquí está su principal establecimiento o explotación
+10|Discordancia de domicilios|Si el registral y el real no coinciden, los terceros pueden usar cualquiera de los dos
+11|Sucursales|1. En cualquier lugar, nacional o extranjero. 2. Las crea, suprime o traslada el {órgano de administración}, salvo estatutos
+11bis|Web corporativa|1. Voluntaria; obligatoria en las {cotizadas}. 2. La crea la JG (expresamente en el orden del día); la modifican, trasladan o suprimen los administradores, salvo estatutos. 3. Consta en el RM y se publica gratis en el {BORME}; antes no produce efectos. Modificación, traslado o supresión: también en la propia web {30 días}. Los estatutos pueden exigir notificarlo a cada socio
+# LSC|LSC · SOCIEDAD UNIPERSONAL
+12|Clases|a) La constituida por un {único socio}, persona física o jurídica. b) La de dos o más cuando todas las participaciones o acciones pasan a uno solo (cuentan como suyas las de la propia sociedad)
+13|Publicidad|Constitución, declaración, pérdida o cambio de socio único: {escritura pública + RM}. Se indica en toda la documentación, correspondencia, pedidos, facturas y anuncios
+14|Sobrevenida no inscrita|Pasados {6 meses} sin inscribirla, el socio único responde personal, ilimitada y solidariamente de las deudas de ese periodo. Una vez inscrita, no de las posteriores
+15|Decisiones|El socio único ejerce las competencias de la JG. Constan en {acta} firmada por él o su representante; las ejecutan él o los administradores
+16|Contratos con la sociedad|Por escrito y transcritos en un {libro-registro}. En el concurso no son oponibles a la masa si no constan en el libro ni en la memoria. Durante {2 años} el socio responde de las ventajas obtenidas en perjuicio de la sociedad
+# LSC|LSC · CONSTITUCIÓN
+19|Formas|1. Contrato entre dos o más personas o, si es unipersonal, acto unilateral. 2. La SA también en forma {sucesiva} por suscripción pública
+20|Escritura e inscripción|{Escritura pública} + inscripción en el {RM}
+21|Otorgamiento|Por todos los socios fundadores, personas físicas o jurídicas, por sí o por representante; asumen todas las participaciones o suscriben todas las acciones
+22|Contenido de la escritura|1. a) Identidad de los socios. b) Voluntad de constituir la sociedad. c) Aportaciones y numeración de las participaciones o acciones. d) Estatutos. e) Identidad de los administradores y representantes iniciales. f) Modo inicial de organizar la administración. 2. SA: cuantía aproximada de los {gastos de constitución}. 3. Pactos y condiciones que no se opongan a la ley
+22bis|Constitución en línea|Solo la {SL}, íntegramente en línea, igual que las demás operaciones inscribibles. Cabe el modelo con estatutos tipo. No si hay aportaciones {no dinerarias}
+23|Contenido de los estatutos|a) Denominación. b) Objeto social. c) Domicilio. d) Capital, acciones, nominal y numeración; en la SA, clases y series, desembolsado, forma y plazo de lo pendiente y representación (títulos o anotaciones; nominativas o al portador). e) Organización de la administración, número, duración y retribución. f) Modo de deliberar y adoptar acuerdos. Y en su caso: restricciones a la transmisión, prestaciones accesorias y derechos de los fundadores
+27|Ventajas de los fundadores|Derechos económicos especiales en los estatutos de la SA: ≤ {10%} del beneficio neto, deducida la reserva legal, y ≤ {10 años}. Con un sistema de liquidación si se extinguen antes
+29|Pactos reservados|Los que se mantienen reservados entre los socios no son oponibles a la sociedad
+30|Responsabilidad de los fundadores|1. {Solidaria} frente a la sociedad, los socios y los terceros por las menciones exigidas en la escritura, la exactitud de sus declaraciones y la adecuada inversión de los fondos para gastos. 2. Alcanza a aquellos por cuya cuenta actuaron
+32|Deber de inscribir|Fundadores y administradores presentan la escritura en el RM en {2 meses}; si no, responden solidariamente de los daños y perjuicios
+33|Personalidad jurídica|Se adquiere con la {inscripción}: la del tipo social elegido
+36|Antes de inscribir|Responden solidariamente quienes celebraron los actos, salvo que se condicionaran a la inscripción y a que la sociedad los asuma
+37|Sociedad en formación|1. Responde con su patrimonio de los actos {indispensables} para inscribir, los de los administradores según la escritura y los de {mandato específico} de todos los socios. 2. Los socios, hasta lo que se obligaron a aportar. 3. Si las operaciones empiezan con la escritura, los administradores están facultados para todo el objeto social, salvo pacto
+38|Sociedad inscrita|1. Queda obligada por los actos del art. 37 y los que acepte en {3 meses} desde la inscripción. 2. Cesa la responsabilidad solidaria anterior. 3. Si patrimonio + gastos de inscripción < capital, los socios cubren la diferencia
+39|Sociedad irregular|Si consta la voluntad de no inscribir o pasa {1 año} desde la escritura sin solicitarlo: normas de la sociedad colectiva o civil, si ha iniciado o continuado sus operaciones
+40|Disolución de la irregular|Cualquier socio puede pedirla al juez de lo mercantil del domicilio y exigir su cuota, si es posible restituyendo sus aportaciones
+40bis|Modelos electrónicos|{DUE, estatutos tipo y escritura estandarizada} en las sedes electrónicas de los ministerios y en la pasarela digital única europea. En español, lenguas cooficiales e inglés. Conexión con la plataforma notarial
+40ter|Aportaciones en línea|1. Dinerarias, con un instrumento de pago electrónico de la {UE} que identifique al pagador. 2. Se documentan electrónicamente; el notario comprueba su realidad. 3. No hace falta acreditarlas si los fundadores declaran que responden {solidariamente} de su realidad
+40quater|Inscripción en línea|RM del domicilio. Escritura estandarizada + estatutos tipo: {6 horas hábiles}. Demás casos: {5 días laborables}. Se cuentan desde el día siguiente al asiento de presentación. Si hay causa técnica o complejidad, el registrador lo notifica
+40quinquies|Presencia ante notario|1. No hace falta, salvo que la exija {una sola vez} para comprobar la identidad, la capacidad o los poderes; anexa los motivos a la escritura. 2. El resto puede seguir en línea
+41|Fundación sucesiva|SA con promoción {pública} de la suscripción antes de la escritura, por publicidad o intermediarios financieros
+42|Programa de fundación|1. Los promotores comunican a la {CNMV} el proyecto de emisión y redactan el programa: a) sus datos; b) texto de los estatutos; c) plazo y condiciones de suscripción, entidades de crédito y si pueden ampliar el plazo; d) no dinerarias, momento, aportantes y dónde están la memoria y el informe; e) RM del depósito; f) qué se hace si se suscribe de más o de menos. 2. Termina con un extracto
+43|Depósito del programa|1. Antes de cualquier publicidad: copia del programa a la {CNMV} + informe de viabilidad + características de las acciones + {folleto informativo}. Firman todos los promotores (firma legitimada) y, en el folleto, los intermediarios. 2. Depósito en el {RM}, con el certificado de la CNMV, y anuncio en el BORME. 3. La publicidad menciona dónde están depositados y dónde hay folletos
+44|Suscripción y desembolso|1. En plazo y sin cambiar las condiciones, previo desembolso ≥ {25%} del nominal, depositado a nombre de la sociedad. 2. En {1 mes} desde el fin del plazo, los promotores formalizan ante notario la lista de suscriptores
+46|Boletín de suscripción|1. Por duplicado: denominación, CNMV, RM y BORME; datos del suscriptor; nº de acciones, nominal, clase y serie; importe desembolsado; aceptación del programa; entidad de crédito; fecha y firma. 2. Un ejemplar para los promotores y otro firmado para el suscriptor
+47|Convocar la junta constituyente|1. En ≤ {6 meses} desde el depósito en el RM, por carta certificada y con ≥ {15 días}. Decide: a) gestiones de los promotores; b) estatutos; c) valor de las no dinerarias; d) beneficios de los promotores; e) administradores; f) quién otorga la escritura. 2. El orden del día recoge todo y se publica en el BORME
+48|Junta constituyente|1. Preside el primer promotor firmante; secretario, un suscriptor elegido. 2. Suscriptores que representen ≥ {1/2} del capital suscrito, en nombre propio o ajeno. 3. Antes, lista de presentes
+49|Sus acuerdos|1. Votos según la aportación. 2. Mayoría: ≥ {1/4} de los suscriptores concurrentes que representen ≥ {1/4} del capital suscrito. Los interesados no votan sus derechos especiales ni sus no dinerarias: basta la mayoría de los votos restantes. 3. Modificar el programa: {unanimidad} de los concurrentes
+50|Su acta|Condiciones, acuerdos y protestas. La firma el secretario con el visto bueno del presidente
+51|Escritura en la sucesiva|1. En el {mes} siguiente a la junta. 2. Los otorgantes la presentan en los registros y pagan impuestos y gastos. 3. Al RM del domicilio en {2 meses} desde su otorgamiento
+56|Causas de nulidad|1. Una vez inscrita, solo por: a) falta de voluntad efectiva de ≥ 2 fundadores (o del único); b) incapacidad de todos los fundadores; c) escritura sin aportaciones; d) estatutos sin denominación; e) sin objeto, o ilícito; f) sin cifra de capital; g) capital no desembolsado (SL, íntegro; SA, mínimo legal). 2. No hay otras causas
+57|Efectos de la nulidad|Abre la {liquidación} como en la disolución. No afecta a las obligaciones o créditos con terceros. Los socios desembolsan lo pendiente si hace falta para pagar a los acreedores

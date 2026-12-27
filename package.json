@@ -1,0 +1,10 @@
+{
+  "name": "preguntas-derecho-mercantil",
+  "private": true,
+  "scripts": {
+    "banco": "node banco/build.cjs",
+    "comprobar": "node comprobar.cjs",
+    "pruebas": "node pruebas/todas.cjs"
+  },
+  "devDependencies": { "puppeteer-core": "*" }
+}

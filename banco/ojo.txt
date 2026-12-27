@@ -1,0 +1,15 @@
+TRLC-226|El texto vigente cuenta los dos años hacia atrás desde la solicitud del concurso e incluye los actos hechos desde ella hasta la declaración, como dicen las diapositivas. El articulario de los apuntes pone «declaración».
+TRLC-289|Hoy este artículo regula el envío del proyecto de inventario y de la lista de acreedores al menos 10 días antes de presentar el informe. El inventario está en el artículo [198 TRLC].
+TRLC-315|Hoy los acreedores que proponen el convenio deben sumar créditos por más de una quinta parte de la masa pasiva.
+LSC-315|El texto vigente solo dice que el acuerdo y su ejecución se inscriben a la vez. La excepción para la suscripción incompleta que recogen los apuntes ya no aparece.
+LSC-160|El traslado de domicilio al extranjero ya no figura en el texto vigente: lo regula el Real Decreto-ley 5/2023.
+LSC-194|El traslado de domicilio al extranjero ya no figura en el texto vigente: lo regula el Real Decreto-ley 5/2023.
+LSC-199|El traslado de domicilio al extranjero ya no figura en el texto vigente: lo regula el Real Decreto-ley 5/2023.
+LSC-346|El texto vigente remite las modificaciones estructurales al Real Decreto-ley 5/2023. En la SL también da derecho de separación cambiar el régimen de transmisión de las participaciones.
+LSC-365|El texto vigente aclara que los administradores no tienen que convocar la junta si ya han solicitado el concurso.
+LSC-367|El texto vigente fija dos meses para pedir la disolución judicial desde la fecha prevista para la junta o desde el día en que votó en contra.
+LSC-370|El texto vigente permite a los acreedores oponerse en las mismas condiciones que en la reducción de capital. Los apuntes dicen «que en la fusión».
+LSC-205|El plazo de 3 meses de las sociedades cotizadas está hoy en el artículo 495 de la ley.
+LSC-146|El texto vigente limita la autocartera al 20 % del capital. El límite del 10 % de las cotizadas está en el artículo 509.
+LSC-22|En el texto vigente, el modo inicial de organizar la administración es una mención de la escritura de la SL.
+CCom-19|El texto vigente añade que la inscripción se pide en el mes siguiente al otorgamiento de los documentos.

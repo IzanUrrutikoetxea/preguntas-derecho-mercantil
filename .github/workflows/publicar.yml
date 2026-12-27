@@ -1,0 +1,35 @@
+name: Publicar la web
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: false
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.web.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - name: Comprobar el banco y que no se pierde ningún historial
+        run: node comprobar.cjs
+      - name: Poner la versión, para que las páginas abiertas se actualicen
+        run: |
+          V="${GITHUB_SHA::12}"
+          sed -i "s/const VERSION='dev'/const VERSION='$V'/" web/index.html
+          grep -q "const VERSION='$V'" web/index.html
+          echo "{\"v\":\"$V\"}" > web/version.json
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: web
+      - id: web
+        uses: actions/deploy-pages@v5

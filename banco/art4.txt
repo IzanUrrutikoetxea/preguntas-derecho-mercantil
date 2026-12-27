@@ -1,0 +1,44 @@
+# LSC|LSC · CUENTAS Y AUDITOR
+265|Auditor por el registrador|1. Si la JG no lo nombra o el nombrado no puede: lo piden al RM los administradores o {cualquier socio}. 2. Si no hay obligación de auditar: socios con ≥ {5%} del capital, a cargo de la sociedad y antes de {3 meses} desde el cierre del ejercicio
+# LSC|LSC · MODIFICACIÓN DE ESTATUTOS
+285|Competencia|1. Cualquier modificación, la {JG}. 2. Excepción: los administradores cambian el domicilio {dentro de España}, salvo estatutos
+286|Propuesta e informe|Administradores o socios autores: {texto íntegro} y, en la SA, {informe escrito} que lo justifique
+287|Anuncio|Con claridad, lo que se modifica + derecho de {todos} los socios a examinar el texto y el informe en el domicilio y a pedir su entrega o envío {gratuito}
+290|Escritura e inscripción|1. {Escritura pública} inscrita en el RM, que la remite de oficio y gratis al BORME. 2. El cambio de denominación se anota al margen en los demás registros
+291|Nuevas obligaciones|Exigen el {consentimiento} de los socios afectados
+293|Derechos de una clase|Acuerdo de la JG + acuerdo de la {mayoría de las acciones de la clase} afectada; si son varias, uno por cada una
+# LSC|LSC · AUMENTO DE CAPITAL
+295|Modalidades|1. {Nuevas acciones} o participaciones, o {elevar el nominal} de las existentes. 2. Con aportaciones dinerarias, no dinerarias (incluidos créditos) o con beneficios o reservas del último balance aprobado
+296|Acuerdo|1. La JG, con los requisitos de la modificación de estatutos. 2. Elevar el nominal: consentimiento de {todos}, salvo que sea íntegramente con beneficios o reservas. 3. SA: cada acción desembolsada en ≥ {1/4}
+297|Delegar en los administradores|a) Fijar la fecha y las condiciones de un aumento ya acordado: ≤ {1 año}, salvo conversión de obligaciones. b) {Capital autorizado}: aumentar sin consultar a la JG, ≤ {1/2} del capital, con aportaciones dinerarias y en ≤ {5 años}
+298|Prima de emisión|SA: se desembolsa {íntegramente} al suscribir; el nominal puede quedar en 1/4
+299|Dinerarias|1. SA: antes, {total desembolso} de las acciones anteriores, salvo aseguradoras. 2. Se tolera un pendiente ≤ {3%} del capital
+300|No dinerarias|1. {Informe de los administradores} al convocar: aportaciones, valoración, aportantes, nº y nominal de las acciones, cuantía y garantías. 2. El anuncio recuerda el derecho a examinarlo o a pedir su envío gratuito
+301|Compensación de créditos|1. SL: créditos totalmente líquidos y exigibles. SA: ≥ {25%} líquidos, vencidos y exigibles, y el resto vence en ≤ {5 años}. 2. Informe de los administradores: créditos, aportantes, nº de acciones, cuantía y concordancia con la contabilidad. 3. SA: {certificación del auditor} (si no hay, uno nombrado por el RM). 4. El anuncio recuerda el derecho a examinarlos. 5. Ambos se incorporan a la escritura
+303|Con cargo a reservas|1. Reservas disponibles, prima y reserva legal: SL, toda; SA, lo que exceda del {10%} del capital ya aumentado. 2. {Balance} de los {6 meses} anteriores, aprobado por la JG y verificado por auditor
+304|Derecho de preferencia|1. En aumentos {dinerarios} con nuevas acciones o participaciones: nº {proporcional} al nominal que ya tiene. 2. No existe en la absorción, el patrimonio escindido ni la conversión de obligaciones
+305|Su plazo|1. SA: el que fijen los administradores. 2. ≥ {1 mes} desde el anuncio en el BORME. 3. SL, o SA con todas las acciones nominativas: vale la comunicación escrita a cada socio
+306|Transmisión del derecho|SA: transmisible en las {mismas condiciones} que las acciones de las que deriva
+308|Exclusión de la preferencia|1. La JG, total o parcialmente, si lo exige el {interés social}. 2. a) Informe de los administradores (valor, justificación, contraprestación y destinatarios) y, en la SA, de un {experto independiente} distinto del auditor (valor razonable, valor teórico del derecho y razonabilidad). b) Constancia en la convocatoria: propuesta, tipo de emisión y derecho a examinar los informes
+311|Suscripción incompleta|El capital aumenta en lo suscrito si {así se previó}; si no, el aumento queda sin efecto
+313|Nueva redacción|Tras ejecutarlo, los administradores adaptan la cifra de capital en los estatutos: les faculta el propio acuerdo
+314|Escritura de ejecución|Bienes o derechos aportados y, en la SL y la SA no cotizada, adjudicatarios, numeración y constancia en el {libro-registro}
+315|Inscripción|1. Acuerdo y ejecución se inscriben {a la vez}. 2. Excepción en la SA: antes, si se previó la suscripción incompleta {y} la CNMV autorizó o verificó la emisión
+# LSC|LSC · REDUCCIÓN DE CAPITAL
+317|Finalidades y modalidades|1. Compensar {pérdidas}, dotar la {reserva legal} o voluntarias, {devolver} aportaciones y, en la SA, {condonar} desembolsos pendientes. 2. Disminuir el nominal, amortizar o agrupar acciones
+318|Acuerdo|1. La JG, con los requisitos de la modificación de estatutos. 2. Expresa cifra, finalidad, procedimiento, plazo y suma que se abona a los socios
+320|Paridad de trato|Por pérdidas: afecta por igual a todas las acciones en proporción a su {nominal}, respetando los privilegios
+321|Prohibiciones|Por pérdidas: nunca {reembolsos} a los socios ni condonar desembolsos pendientes
+322|Presupuesto|SA, por pérdidas: no se puede si hay {reservas voluntarias} o si la legal, tras reducir, excede del {10%} del capital
+323|Balance|1. De los {6 meses} anteriores, verificado por auditor y aprobado por la JG. 2. Se incorpora a la escritura con el informe de auditoría
+326|Dividendos después|Solo cuando la reserva legal alcance el {10%} del nuevo capital
+327|Reducción obligatoria|SA: PN < {2/3} del capital y pasa {un ejercicio} sin recuperarse
+328|Para dotar la reserva legal|Se aplican los arts. 322 a 326
+329|Devolución desigual|Si no afecta por igual: SL, {consentimiento individual}; SA, acuerdo separado de la mayoría de los accionistas interesados (art. 293)
+330|Prorrata|Se devuelve a prorrata del valor {desembolsado}, salvo acuerdo {unánime}
+334|Oposición de los acreedores|1. SA: créditos nacidos antes del último anuncio y {no vencidos}, hasta que se garanticen. 2. No los que ya están garantizados
+335|Sin derecho de oposición|a) Reducción por {pérdidas}. b) Para dotar la {reserva legal}. c) Con {beneficios o reservas libres}, o amortizando acciones propias gratuitas: el nominal va a una reserva indisponible
+337|Efectos de la oposición|No se ejecuta hasta dar {garantía} a satisfacción del acreedor o notificarle una {fianza solidaria} de entidad de crédito por el importe del crédito
+# LSC|LSC · SEPARACIÓN DE SOCIOS
+346|Causas legales|1. Quien no votó a favor, incluidos los socios sin voto: a) sustituir o modificar sustancialmente el {objeto}; b) {prórroga}; c) {reactivación}; d) crear, modificar o extinguir {prestaciones accesorias}, salvo estatutos. 3. Transformación y traslado al {extranjero}: según las modificaciones estructurales
+348bis|Por falta de dividendos|Desde el {5º ejercicio} tras inscribirse, salvo estatutos: el socio que protesta en acta puede separarse si no se reparte ≥ {25%} del beneficio distribuible del ejercicio anterior y hubo beneficios los {3} anteriores. No si lo repartido en los últimos {5 años} equivale a ≥ 25% de los beneficios distribuibles de ese periodo

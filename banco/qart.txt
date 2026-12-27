@@ -1,0 +1,62 @@
+CC-1|-|
+LSC-11bis|ord|La junta crea la web. Modificarla, trasladarla o suprimirla lo decide el órgano de administración, salvo estatutos.
+LSC-15|libre|No hay quórum ni mayoría: decide el socio único.
+LSC-48|const|
+LSC-49|const|
+LSC-72|ordsa|
+LSC-83|libre|No fija un quórum, pero cambia su base: las acciones del moroso se restan del capital antes de calcular el 25 % o el 50 % de los artículos [193 LSC] y [194 LSC]. Con 1.000.000 € de capital y 200.000 € en mora, el 25 % se calcula sobre 800.000 €.
+LSC-89|ref|Además hace falta el consentimiento individual de cada obligado: el quórum no lo sustituye.
+LSC-94|ref|Crear acciones privilegiadas exige los requisitos de la modificación de estatutos.
+LSC-107|sl|El consentimiento de la junta para transmitir a un extraño va por la mayoría ordinaria.
+LSC-123|refsa|Se aplica si la restricción se introduce modificando los estatutos.
+LSC-146|ordsa|
+LSC-159|mix|
+LSC-160|mix|Ordinario para las letras a), b) y f): cuentas, administradores y activos esenciales. Reforzado para c), d), e) y g): estatutos, capital, preferencia y modificaciones estructurales.
+LSC-164|ord|Si la misma junta trata un asunto del artículo [194 LSC], ese punto exige el quórum reforzado.
+LSC-165|mix|La clase de junta no fija el quórum: lo fija el asunto.
+LSC-177|libre|En 2.ª convocatoria basta cualquier capital para los acuerdos ordinarios [193 LSC] y el 25 % para los especiales [194 LSC]. No existe en la SL.
+LSC-178|uni|
+LSC-184|libre|Los representados cuentan para el quórum: los artículos [193 LSC] y [194 LSC] hablan de accionistas presentes o representados.
+LSC-192|libre|La lista fija el capital presente o representado con derecho de voto, que es la base de los porcentajes de los artículos [193 LSC] y [194 LSC].
+LSC-193|ordsa|
+LSC-194|refsa|
+LSC-198|sl|
+LSC-199|sl|
+LSC-201|mix|
+LSC-204|libre|Infringir las reglas esenciales de constitución de la junta, como el quórum, sí permite impugnar.
+LSC-214|ord|
+LSC-217|mix|El importe máximo anual va con el quórum ordinario. Hacer retribuido el cargo es modificar los estatutos: quórum reforzado.
+LSC-219|mix|Preverlo en los estatutos exige el quórum reforzado. El acuerdo de la junta que lo aplica, el ordinario.
+LSC-223|ord|En la SL, los estatutos pueden exigir para separar hasta 2/3 de los votos.
+LSC-230|ord|En la SL, autorizar a competir exige 2/3 de los votos del capital [199 LSC].
+LSC-238|ord|Los estatutos no pueden exigir una mayoría distinta. Para transigir o renunciar, basta la oposición del 5 % para impedirlo.
+LSC-244|cons|
+LSC-247|cons|Con 9 consejeros hacen falta al menos 5.
+LSC-248|cons|
+LSC-249|libre|La delegación permanente y el contrato del consejero delegado exigen el voto de 2/3 de los componentes del consejo, no de los asistentes.
+LSC-285|ref|El traslado de domicilio dentro de España lo decide el órgano de administración, salvo estatutos.
+LSC-286|ref|
+LSC-287|ref|
+LSC-291|ref|Además hace falta el consentimiento de cada socio afectado.
+LSC-293|ref|Además, acuerdo de la mayoría de las acciones de la clase afectada, en votación separada por cada clase.
+LSC-295|ref|
+LSC-296|ref|Si se eleva el nominal con nuevas aportaciones, además el consentimiento de todos los socios.
+LSC-297|ref|Después deciden los administradores.
+LSC-299|refsa|
+LSC-300|ref|
+LSC-301|ref|
+LSC-303|ref|
+LSC-308|ref23|
+LSC-317|ref|
+LSC-318|ref|
+LSC-327|refsa|Aunque sea obligatoria, la reducción la acuerda la junta.
+LSC-329|ref|En la SA, además, acuerdo separado de la mayoría de los accionistas interesados. En la SL, consentimiento individual.
+LSC-330|libre|Para apartarse de la prorrata no basta ningún quórum ni mayoría: hace falta unanimidad.
+LSC-346|ref|Corresponde a los acuerdos que dan derecho de separación, como cambiar el objeto o prorrogar la sociedad.
+LSC-348bis|ord|El reparto de dividendos lo decide la junta ordinaria.
+LSC-364|ord|
+LSC-365|ord|
+LSC-368|ref|
+LSC-370|ref|
+LSC-376|ord|Se aplica cuando los liquidadores los nombra la junta.
+TRLC-376|libre|No es un quórum de junta: la mayoría se calcula sobre el pasivo ordinario.

@@ -1,0 +1,270 @@
+@6.1|Las cuatro funciones de la acción
+- Parte alícuota, indivisible y acumulable del capital [90 LSC]
+- Expresión de la condición de socio [91 LSC]
+- Valor mobiliario [92 LSC]
+- Objeto de transmisión [120 LSC]
+@6.2|Los tres valores de una acción
+- Nominal: parte del capital que representa; consta en los estatutos [23 LSC]
+- Real: patrimonio neto entre número de acciones
+- De mercado: cotización, por oferta y demanda
+@6.2|Clases y series de acciones
+- Regla: todas dan los mismos derechos, salvo las excepciones legales [94 LSC]
+- Clase: mismo contenido de derechos [94 LSC]
+- Serie: mismo valor nominal dentro de una clase [94 LSC]
+- Crear acciones privilegiadas: requisitos de la modificación de estatutos [94 LSC]
+- Lesionar los derechos de una clase: acuerdo de la junta y de la mayoría de esa clase [293 LSC]
+q: ref
+@6.2|La prima de emisión: qué es, para qué sirve y cómo se desembolsa
+- Exceso sobre el valor nominal [298 LSC]
+- Refuerza el patrimonio sin aumentar el capital
+- Hace que el nuevo socio pague por las reservas acumuladas
+- Se desembolsa íntegramente al suscribir; el nominal puede quedar en 1/4 [298 LSC] [79 LSC]
+- Lo contrario, emitir bajo la par, está prohibido [59 LSC]
+@6.3|Derechos mínimos del socio
+- Participar en los beneficios y en el patrimonio de la liquidación [93 LSC]
+- Suscripción o asunción preferente [93 LSC]
+- Asistir y votar en las juntas e impugnar los acuerdos [93 LSC]
+- Información [93 LSC] [197 LSC]
+- Económicos: dividendo, cuota de liquidación y preferencia. Políticos: asistencia, voto, impugnación e información
+@6.3|Acciones con dividendo preferente y privilegios prohibidos
+- Las demás no cobran hasta que se pague el privilegiado del ejercicio [95 LSC]
+- Si hay beneficios distribuibles, la sociedad debe repartirlo, salvo estatutos [95 LSC]
+- Los estatutos dicen qué pasa si no se paga y si es acumulativo [95 LSC]
+- Prohibido: el derecho a un interés [96 LSC]
+- Prohibido: alterar la proporción entre nominal y voto o preferencia [96 LSC]
+q: ref
+@6.3|El derecho al dividendo: nacimiento, medida y plazo para reclamarlo
+- Nace con el acuerdo de reparto de la junta; puede llevar el beneficio a reservas [160 LSC] [93 LSC]
+- Es proporcional al capital desembolsado
+- Una vez acordado es un crédito del socio: {5 años} para reclamarlo [947 CCom]
+q: ord
+@6.3|Requisitos del derecho de separación por falta de dividendos
+- Ha pasado el {5.º ejercicio} desde la inscripción de la sociedad [348bis LSC]
+- El socio hizo constar en el acta su protesta por la insuficiencia de los dividendos [348bis LSC]
+- La junta no reparte al menos el {25 %} de los beneficios distribuibles del ejercicio anterior [348bis LSC]
+- Hubo beneficios en los {3} ejercicios anteriores [348bis LSC]
+- No surge si lo repartido en los últimos {5 años} suma al menos el 25 % de los distribuibles de ese periodo [348bis LSC]
+- Cabe otra regulación en los estatutos [348bis LSC]
+q: ord
+@6.3|Derecho de información del accionista: cuándo, cómo y cuándo se puede denegar
+- Por escrito, hasta {7 días} antes de la junta; se contesta por escrito hasta el día de la reunión [197 LSC]
+- Verbalmente durante la junta; si no se puede contestar, por escrito en {7 días} [197 LSC]
+- Se deniega si es innecesaria, sirve a fines extrasociales o perjudica a la sociedad [197 LSC]
+- No se deniega si la apoya ≥ {25 %} del capital; los estatutos pueden bajarlo, siempre por encima del 5 % [197 LSC]
+- Vulnerarlo en la junta: cumplimiento y daños, no impugnación [197 LSC]
+@6.3|Derechos de la minoría según el porcentaje de capital en la SA
+- {1 por mil}: máximo que pueden exigir los estatutos para asistir [179 LSC]
+- {1 %}: impugnar acuerdos no contrarios al orden público y exigir notario [206 LSC] [203 LSC]
+- {5 %}: pedir la convocatoria, pedir auditor y ejercer la acción social [168 LSC] [265 LSC] [239 LSC]
+- {25 %}: la información no se le puede denegar [197 LSC]
+@6.4|Formas de representar las acciones y cómo se transmite cada una
+- Títulos nominativos: por endoso o cesión, con inscripción en el libro-registro [120 LSC]
+- Títulos al portador: por entrega del documento [120 LSC] [545 CCom]
+- Anotaciones en cuenta: por transferencia contable; normativa del mercado de valores [118 LSC]
+- Antes de imprimir los títulos: como la cesión de créditos [120 LSC]
+@6.4|¿Cuándo tienen que ser nominativas las acciones?
+- Mientras no estén totalmente desembolsadas [113 LSC]
+- Si su transmisión está restringida [113 LSC]
+- Si llevan prestaciones accesorias [113 LSC]
+- Si lo exige una norma especial [113 LSC]
+- Los resguardos provisionales, siempre [115 LSC]
+@6.4|Contenido mínimo del título de una acción
+- Denominación, domicilio, datos registrales y NIF de la sociedad [114 LSC]
+- Valor nominal, número, serie y derechos especiales [114 LSC]
+- Si es nominativa o al portador [114 LSC]
+- Restricciones a la transmisión y prestaciones accesorias [114 LSC]
+- Suma desembolsada o que está liberada [114 LSC]
+- Firma de un administrador, que puede ser mecánica [114 LSC]
+- Si es sin voto, se indica de forma destacada [114 LSC]
+@6.5|Restricciones estatutarias a la transmisión de acciones
+- Regla: libre transmisión [120 LSC]
+- Solo valen en acciones nominativas y si constan en los estatutos [123 LSC]
+- Nulas si hacen la acción prácticamente intransmisible [123 LSC]
+- Autorización: solo por causas previstas en los estatutos; decide el órgano de administración [123 LSC]
+- {2 meses} sin respuesta: autorización concedida [123 LSC]
+- Si se introducen después, quien no votó a favor queda libre {3 meses} desde el BORME [123 LSC]
+q: ref
+@6.6|Autocartera de la SA: qué está prohibido, qué es libre y qué se autoriza
+- Suscribir las propias acciones: prohibido siempre [134 LSC]
+- Libre: en ejecución de una reducción de capital [144 LSC]
+- Libre: patrimonio a título universal, liberadas a título gratuito o por adjudicación judicial [144 LSC]
+- Vender en {3 años} las adquiridas a título universal o gratuito, salvo amortización o si no pasan del {20 %} del capital [145 LSC]
+- Con autorización de la junta: máximo {5 años}, sin dejar el patrimonio neto por debajo del capital más las reservas indisponibles [146 LSC]
+q: ord
+@7.1|Órganos de la sociedad anónima
+- Junta general: decide por mayoría en el ámbito interno [159 LSC]
+- Órgano de administración: gestiona y representa ante terceros [209 LSC]
+- El auditor no es un órgano social: controla las cuentas desde fuera
+- Todos los socios, incluidos disidentes y ausentes, quedan sometidos a los acuerdos de la junta [159 LSC]
+@7.2|Competencias de la junta general
+- Aprobar las cuentas, el resultado y la gestión social [160 LSC]
+- Nombrar y separar administradores, liquidadores y auditores; acción social de responsabilidad [160 LSC]
+- Modificar los estatutos; aumentar y reducir el capital [160 LSC]
+- Suprimir o limitar la suscripción preferente [160 LSC]
+- Activos esenciales: se presume si la operación supera el {25 %} de los activos [160 LSC]
+- Transformación, fusión, escisión y cesión global [160 LSC]
+- Disolución y balance final de liquidación [160 LSC]
+- Lo demás que digan la ley o los estatutos [160 LSC]
+q: mix
+@7.3|Clases de junta general
+- Ordinaria: en los {6 primeros meses}, para gestión, cuentas y resultado; vale aunque sea fuera de plazo [164 LSC]
+- Extraordinaria: cualquier otra [165 LSC]
+- Universal: sin convocatoria, con todo el capital y aceptación unánime [178 LSC]
+q: mix
+@7.4|Quién convoca la junta general
+- Los administradores o, en su caso, los liquidadores [166 LSC]
+- Cuando lo consideren conveniente y siempre que lo digan la ley o los estatutos [167 LSC]
+- A petición de socios con ≥ {5 %}: para celebrarla en los {2 meses} siguientes al requerimiento notarial [168 LSC]
+- El letrado de la Administración de Justicia o el registrador: a petición de cualquier socio si no se convoca la ordinaria, o de la minoría no atendida [169 LSC]
+@7.4|La convocatoria: forma, contenido, lugar y antelación
+- Forma: web de la sociedad; si no hay, BORME y un diario de gran circulación en la provincia [173 LSC]
+- Los estatutos pueden sustituirla por comunicación individual y escrita [173 LSC]
+- Contenido: nombre de la sociedad, fecha y hora, orden del día y cargo de quien convoca [174 LSC]
+- Lugar: término municipal del domicilio, salvo estatutos [175 LSC]
+- Antelación: SA {1 mes}, SL {15 días} [176 LSC]
+- Segunda convocatoria en la SA: {24 horas} después como mínimo [177 LSC]
+@7.4|La junta universal: requisitos y lugar
+- Presente o representado {todo} el capital [178 LSC]
+- Aceptación {unánime} de celebrarla, y también del orden del día [178 LSC]
+- No necesita convocatoria [178 LSC]
+- En cualquier lugar de España o del extranjero [178 LSC]
+q: uni
+@7.4|Cronología de una junta de SA: plazos antes y después
+- Convocatoria: al menos {1 mes} antes [176 LSC]
+- {7 días} antes: límite para pedir información por escrito [197 LSC]
+- {5 días} antes: límite para que el 1 % exija notario [203 LSC]
+- Segunda convocatoria: al menos {24 horas} después de la primera [177 LSC]
+- Acta: al final o en {15 días} por el presidente y dos interventores [202 LSC]
+- {8 días}: presentar en el Registro los acuerdos inscribibles
+@7.5|Requisitos para que la reunión de la junta sea válida
+- Convocatoria en forma, en el lugar del domicilio [173 LSC] [175 LSC]
+- Lista de asistentes antes del orden del día [192 LSC]
+- Presidente y secretario: los del consejo, salvo estatutos; si no, los que elijan los socios [191 LSC]
+- Quórum de constitución en la SA [193 LSC] [194 LSC]
+q: mix
+@7.6|Asistencia y representación en la junta
+- SA: los estatutos pueden exigir un mínimo de acciones ≤ {1 por mil} del capital; SL: no pueden [179 LSC]
+- Los administradores deben asistir [180 LSC]
+- Telemática: si la prevén los estatutos y se garantiza la identidad [182 LSC]
+- Representación: por cualquiera, por escrito y especial para cada junta [184 LSC]
+- Solicitud pública: más de {3} accionistas representados; orden del día, instrucciones y sentido del voto [186 LSC]
+q: Los representados cuentan para el quórum: los arts. [193 LSC] y [194 LSC] hablan de accionistas presentes o representados.
+@7.7|Quórum y mayoría de los acuerdos ordinarios en la SA
+- Asuntos: cuentas, resultado, nombrar o separar administradores, web corporativa, activos esenciales
+- Primera convocatoria: ≥ {25 %} del capital suscrito con voto [193 LSC]
+- Segunda convocatoria: {cualquiera} [193 LSC]
+- Mayoría simple: más votos a favor que en contra [201 LSC]
+- Los estatutos pueden elevar quórum y mayorías; el de segunda, siempre inferior al de primera [193 LSC] [201 LSC]
+q: ord
+@7.7|Quórum y mayoría de los acuerdos especiales en la SA
+- Asuntos: aumentar o reducir capital, modificar estatutos, emitir obligaciones, limitar la preferencia, transformación, fusión, escisión y cesión global [194 LSC]
+- Primera convocatoria: ≥ {50 %} del capital suscrito con voto [194 LSC]
+- Segunda convocatoria: ≥ {25 %} [194 LSC]
+- Si concurre más del 50 %: mayoría absoluta [201 LSC]
+- Si en segunda concurre entre el 25 % y el 50 %: {2/3} del capital presente [201 LSC]
+q: ref
+n: Los apuntes añaden a la lista el traslado del domicilio al extranjero. Hoy lo regula el Real Decreto-ley 5/2023 y el texto vigente del art. 194 ya no lo menciona.
+@7.8|Acta ordinaria y acta notarial
+- Todos los acuerdos constan en acta [202 LSC]
+- Ordinaria: la aprueba la junta al final o, en {15 días}, el presidente y dos interventores (mayoría y minoría) [202 LSC]
+- Ordinaria: se ejecuta desde su aprobación [202 LSC]
+- Notarial: obligatoria si la pide el {1 %} (SA) o el {5 %} (SL) con {5 días} de antelación [203 LSC]
+- Notarial: no necesita aprobación, se ejecuta desde su cierre y la paga la sociedad [203 LSC]
+@7.9|Impugnación de acuerdos: qué acuerdos, quién, plazo y contra quién
+- Contrarios a la ley, los estatutos o el reglamento de la junta, o lesivos del interés social [204 LSC]
+- Impugnan: administradores, terceros con interés legítimo y socios con ≥ {1 %} del capital [206 LSC]
+- Plazo: {1 año} [205 LSC]
+- Orden público: cualquier socio, administrador o tercero, sin plazo [205 LSC] [206 LSC]
+- Se demanda a la sociedad [206 LSC]
+- La sentencia firme de nulidad se inscribe y se publica en el BORME [208 LSC]
+n: En las sociedades cotizadas el plazo es de 3 meses (art. 495 LSC).
+@8.2|Modos de organizar la administración y quién representa en cada uno
+- Administrador único: decide y representa él [210 LSC] [233 LSC]
+- Solidarios: cada uno por sí; el reparto interno no afecta a terceros [233 LSC]
+- Conjuntos: juntos; en la SL, al menos dos; en la SA, mancomunadamente [233 LSC]
+- SA con más de dos conjuntos: consejo [210 LSC]
+- Consejo: representa el propio consejo; los estatutos pueden atribuirlo a uno o varios miembros [233 LSC]
+@8.2|Ámbito del poder de representación de los administradores
+- Todos los actos comprendidos en el objeto social [234 LSC]
+- Limitarlo es ineficaz frente a terceros, aunque esté inscrito [234 LSC]
+- La sociedad queda obligada con terceros de buena fe y sin culpa grave aunque el acto exceda del objeto [234 LSC]
+- Es una excepción a la regla de que lo inscrito es oponible a todos [21 CCom]
+@8.3|Deber de diligencia y protección de la discrecionalidad empresarial
+- Diligencia de un ordenado empresario, según el cargo [225 LSC]
+- Dedicación adecuada, control y deber de exigir información [225 LSC]
+- Decisiones de negocio: buena fe, sin interés personal, información suficiente y procedimiento adecuado [226 LSC]
+- No ampara decisiones que afecten a otros administradores o vinculados ni las dispensas [226 LSC]
+@8.3|Deber de lealtad: obligaciones y consecuencias de infringirlo
+- Lealtad de un fiel representante, de buena fe y en el mejor interés de la sociedad [227 LSC]
+- No usar las facultades para otros fines [228 LSC]
+- Guardar secreto, también tras cesar [228 LSC]
+- Abstenerse si hay conflicto, salvo en su nombramiento o cese [228 LSC]
+- Actuar con independencia y evitar conflictos [228 LSC]
+- Infringirlo: indemnizar el daño y devolver el enriquecimiento injusto [227 LSC]
+@8.3|Conflictos de interés: qué tiene prohibido el administrador y quién puede dispensarlo
+- Contratar con la sociedad, salvo operaciones ordinarias y de escasa relevancia [229 LSC]
+- Usar su nombre, su cargo o los activos sociales [229 LSC]
+- Aprovechar oportunidades de negocio, recibir ventajas de terceros y competir [229 LSC]
+- Dispensa la junta: ventajas de terceros, transacciones de más del {10 %} de los activos y competir [230 LSC]
+- En los demás casos puede dispensar el órgano de administración, con independencia [230 LSC]
+q: Junta de la SA: quórum ordinario del [193 LSC] (≥ 25 % en 1.ª, cualquiera en 2.ª) y mayoría simple [201 LSC]. En la SL, autorizar a competir exige 2/3 de los votos del capital [199 LSC].
+@8.4|¿Quién no puede ser administrador?
+- Menores no emancipados y judicialmente incapacitados (término anterior a la reforma de 2021) [213 LSC]
+- Inhabilitados por la Ley Concursal mientras dure la inhabilitación [213 LSC]
+- Condenados por delitos contra la libertad, el patrimonio, el orden socioeconómico, la seguridad colectiva, la Administración de Justicia o por falsedad [213 LSC]
+- Quienes por su cargo no pueden comerciar [213 LSC] [14 CCom]
+- Funcionarios con funciones relacionadas con la sociedad, jueces y magistrados [213 LSC]
+- El menor emancipado sí puede
+@8.5|Nombramiento, inscripción, duración y cese de los administradores
+- Los nombra la junta (los fundadores, en la constitución) [214 LSC] [22 LSC]
+- Efecto desde la aceptación [214 LSC]
+- Inscripción: {10 días} desde la aceptación [215 LSC]
+- Duración: SA, la de los estatutos, máximo {6 años}, igual para todos; SL, indefinida; reelegibles [221 LSC]
+- Cese: la junta, en cualquier momento, aunque no conste en el orden del día [223 LSC]
+q: ord
+@8.5|Excepciones al nombramiento por la junta en la SA
+- Representación proporcional: acciones agrupadas ≥ capital ÷ número de consejeros [243 LSC]
+- Esas acciones no votan en los demás puestos [243 LSC]
+- Cooptación: el consejo cubre una vacante sin suplente entre los accionistas, hasta la primera junta [244 LSC]
+- Ninguna de las dos existe en la SL
+q: cons
+@8.5|Retribución de los administradores: regla, formas y límites
+- Cargo gratuito, salvo que los estatutos fijen el sistema [217 LSC]
+- Formas: asignación fija, dietas, beneficios, variable, acciones, indemnización por cese y ahorro [217 LSC]
+- La junta aprueba el importe máximo anual del conjunto [217 LSC]
+- Beneficios: SL ≤ {10 %} de los repartibles; SA, tras cubrir reservas y reconocer un dividendo del {4 %} [218 LSC]
+- Acciones (SA): previsión en los estatutos y acuerdo de la junta [219 LSC]
+q: El importe máximo anual y el pago en acciones se acuerdan con el quórum ordinario del [193 LSC]. Hacer retribuido el cargo es modificar los estatutos: quórum reforzado del [194 LSC] (≥ 50 % en 1.ª, ≥ 25 % en 2.ª).
+@8.6|El consejo de administración: composición, convocatoria, quórum y acuerdos
+- Al menos {3} miembros; en la SL, máximo {12} [242 LSC]
+- Convoca el presidente; si no lo hace en {1 mes}, {1/3} de los consejeros [246 LSC]
+- Quórum en la SA: mayoría de los vocales, presentes o representados [247 LSC]
+- Acuerdos: mayoría absoluta de los concurrentes [248 LSC]
+- Por escrito y sin sesión, si ningún consejero se opone [248 LSC]
+q: cons
+@8.6|Delegación de facultades del consejo y facultades indelegables
+- En consejeros delegados o comisiones ejecutivas, salvo estatutos [249 LSC]
+- Permanente: voto de {2/3} de los componentes e inscripción en el Registro [249 LSC]
+- Contrato aprobado por 2/3; el afectado se abstiene [249 LSC]
+- Indelegable: formular las cuentas, convocar la junta, las políticas generales y las dispensas [249bis LSC]
+- Indelegable: nombrar y cesar delegados y directivos, fijar su remuneración y la autocartera [249bis LSC]
+q: 2/3 de los componentes del consejo, no de los asistentes [249 LSC].
+@8.7|Responsabilidad de los administradores: presupuestos y alcance
+- Daño por actos contrarios a la ley, los estatutos o los deberes del cargo, con dolo o culpa [236 LSC]
+- La culpa se presume si el acto es contrario a la ley o los estatutos [236 LSC]
+- No exonera que la junta lo autorizara o ratificara [236 LSC]
+- Alcanza a los administradores de hecho [236 LSC]
+- Solidaria, salvo quien pruebe que no intervino y lo desconocía, que quiso evitarlo o que se opuso [237 LSC]
+@8.7|Acción social de responsabilidad: quién puede ejercerla y en qué orden
+- 1.º La sociedad, previo acuerdo de la junta, aunque no conste en el orden del día [238 LSC]
+- 2.º La minoría del {5 %}: si no se convoca, si la sociedad no demanda en {1 mes} o si el acuerdo fue contrario [239 LSC]
+- 3.º Los acreedores, si no la ejercen los anteriores y el patrimonio es insuficiente [240 LSC]
+- Promoverla o transigir destituye a los afectados [238 LSC]
+- Prescribe a los {4 años} [241bis LSC]
+q: ord
+@8.7|Acción social frente a acción individual
+- Social: daño al patrimonio de la sociedad [238 LSC]
+- Individual: daño directo a un socio o a un tercero [241 LSC]
+- La indemnización va a la sociedad en la social y al perjudicado en la individual
+- Ambas prescriben a los {4 años} desde que pudieron ejercitarse [241bis LSC]
+q: Solo la social pasa por la junta: quórum ordinario del [193 LSC] y mayoría ordinaria, que los estatutos no pueden cambiar [238 LSC].

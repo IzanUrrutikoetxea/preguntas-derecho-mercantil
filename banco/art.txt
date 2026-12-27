@@ -1,0 +1,311 @@
+# CE
+1|España es un Estado social y democrático de Derecho; sus valores superiores son la libertad, la justicia, la igualdad y el pluralismo político|CE-12,CC-1,CC-249
+12|Los españoles son mayores de edad a los dieciocho años|CE-1,CC-241,CC-30
+# CC
+1|Las fuentes del ordenamiento son la ley, la costumbre y los principios generales del derecho|2,6,CE-1
+2|Las leyes entran en vigor a los 20 días de publicarse en el BOE, salvo que digan otra cosa, y solo se derogan por otras posteriores|1,6,1911
+6|La ignorancia de las leyes no excusa de su cumplimiento|2,1105,1903
+29|El nacimiento determina la personalidad y al concebido se le tiene por nacido para lo que le favorezca|30,246,239
+30|La personalidad se adquiere al nacer con vida, una vez producido el entero desprendimiento del seno materno|29,CE-12,242
+239|La emancipación llega por la mayoría de edad, por concesión de quienes ejercen la patria potestad o por concesión judicial|241,242,247
+241|La emancipación por concesión exige tener 16 años cumplidos y consentirla, en escritura pública o ante el Registro Civil|239,242,246
+242|La emancipación concedida se inscribe en el Registro Civil y no se puede revocar|241,239,247
+246|El mayor de edad puede realizar todos los actos de la vida civil, salvo las excepciones del Código|247,241,29
+247|El emancipado actúa como un mayor, pero necesita consentimiento para pedir préstamos o para gravar y vender inmuebles o establecimientos|246,241,255
+249|Las medidas de apoyo buscan el desarrollo pleno de la persona y se ajustan a los principios de necesidad y proporcionalidad|250,255,269
+250|Clases de apoyo: medidas voluntarias, guarda de hecho, curatela y defensor judicial|249,263,239
+255|Cualquier mayor de edad o emancipado puede prever en escritura pública sus propias medidas de apoyo|263,269,295
+263|Quien ejerce adecuadamente la guarda de hecho continúa en ella si no hay otras medidas que se apliquen eficazmente|255,269,295
+269|El juez constituye la curatela en resolución motivada cuando no hay otra medida de apoyo suficiente|263,295,250
+295|Se nombra defensor judicial si hay conflicto de intereses, si quien presta apoyo no puede hacerlo o si el apoyo es ocasional|269,263,255
+1101|Indemniza los daños quien incumple sus obligaciones con dolo, negligencia o morosidad|1105,1106,1903
+1105|Nadie responde de los sucesos que no se pudieron prever o que, previstos, eran inevitables|1101,1903,6
+1106|La indemnización comprende la pérdida sufrida y la ganancia que se ha dejado de obtener|1101,1474,1911
+1474|El vendedor responde de la posesión legal y pacífica de la cosa y de sus vicios o defectos ocultos|1101,1903,1106
+1903|Los dueños o directores de una empresa responden de los perjuicios que causen sus dependientes en el servicio|1101,1911,1474
+1911|El deudor responde de sus obligaciones con todos sus bienes, presentes y futuros|1903,1101,1105
+# CCom
+1|Son comerciantes quienes, con capacidad legal, se dedican al comercio habitualmente, y las compañías constituidas según el Código|3,4,16
+3|La habitualidad se presume desde que se anuncia al público un establecimiento con objeto mercantil|1,4,25
+4|Para ejercer el comercio hay que tener la edad exigida y la libre disposición de los bienes|1,5,13
+5|Los menores y las personas con apoyo pueden continuar el comercio de sus padres o causantes mediante representantes|4,6,14
+6|Qué bienes responden cuando el empresario está casado y cómo consiente o se opone el cónyuge|5,1,19
+13|No pueden comerciar ni tener cargo en sociedades los inhabilitados por la Ley Concursal mientras dure la inhabilitación|14,4,5
+14|No pueden comerciar, en el territorio donde ejercen, los magistrados, jueces y fiscales en activo, entre otros cargos|13,16,3
+16|El Registro Mercantil inscribe a los empresarios y sus actos, legaliza libros, nombra expertos y auditores y da publicidad a las cuentas|18,19,24
+18|La inscripción se practica en virtud de documento público y el registrador califica la legalidad del acto|20,21,16
+19|La inscripción es potestativa para el empresario individual, salvo el naviero, y obligatoria para los demás|18,24,21
+20|El contenido del Registro se presume exacto y válido hasta que se inscriba una declaración judicial de inexactitud o nulidad|21,18,32
+21|Los actos sujetos a inscripción solo se oponen a terceros de buena fe desde su publicación en el BORME|20,19,24
+24|La documentación, la correspondencia y las facturas llevan el domicilio y los datos de inscripción registral|21,27,16
+25|Todo empresario lleva una contabilidad ordenada y un libro de Inventarios y Cuentas anuales y otro Diario|28,34,29
+27|Los libros se legalizan en el Registro Mercantil del domicilio antes de que pasen cuatro meses del cierre del ejercicio|29,30,28
+28|Qué contienen el libro de Inventarios y Cuentas anuales y el libro Diario|25,29,34
+29|Los libros se llevan con claridad, por orden de fechas y sin espacios en blanco, tachaduras ni raspaduras|27,30,28
+30|Los libros, la correspondencia y los justificantes se conservan seis años desde el último asiento|27,32,29
+32|La contabilidad es secreta, salvo los casos legales de comunicación general o de exhibición|30,34,20
+34|Las cuentas anuales forman una unidad de cinco documentos y muestran la imagen fiel|25,28,32
+545|Los títulos al portador se transmiten por la entrega del documento|947,24,18
+947|Prescriben a los cinco años las acciones entre socios y sociedad, como la de reclamar un dividendo acordado|545,30,27
+# LSC
+1|Son sociedades de capital la limitada, la anónima y la comanditaria por acciones|2,4,90
+2|Las sociedades de capital son mercantiles cualquiera que sea su objeto|1,8,33
+4|Capital mínimo: un euro en la SL y sesenta mil euros en la SA|78,79,1
+6|La denominación incluye el tipo social: Sociedad Limitada o S.L., Sociedad Anónima o S.A.|7,2,23
+7|Una sociedad no puede adoptar una denominación idéntica a la de otra preexistente|6,29,8
+8|Son españolas las sociedades de capital con domicilio en España, se constituyeran donde se constituyeran|9,10,2
+9|El domicilio se fija en España, donde esté la administración y dirección efectivas o el principal establecimiento|8,10,11
+10|Si el domicilio registral y el real no coinciden, los terceros pueden usar cualquiera de los dos|9,11,8
+11|Las sucursales las crea, traslada o suprime el órgano de administración, salvo estatutos|11bis,9,285
+11bis|La web corporativa la crea la junta general y la modifican, trasladan o suprimen los administradores|11,173,182
+12|Clases de sociedad unipersonal: la constituida por un único socio y la que pasa a tener uno solo|13,15,1
+13|La unipersonalidad consta en escritura, se inscribe en el Registro Mercantil y se indica en toda la documentación|12,14,16
+14|Si en seis meses no se inscribe la unipersonalidad sobrevenida, el socio único responde de las deudas de ese periodo|13,16,39
+15|El socio único ejerce las competencias de la junta general y sus decisiones constan en acta|12,16,159
+16|Los contratos del socio único con la sociedad van por escrito y se transcriben en un libro-registro|15,13,72
+19|Las sociedades de capital se constituyen por contrato o por acto unilateral; la SA también de forma sucesiva|20,21,41
+20|La constitución exige escritura pública e inscripción en el Registro Mercantil|33,19,32
+21|La escritura la otorgan todos los socios fundadores, que asumen todas las participaciones o suscriben todas las acciones|22,20,51
+22|Contenido de la escritura de constitución: socios, voluntad, aportaciones, estatutos y administradores iniciales|23,42,46
+22bis|La SL puede constituirse íntegramente en línea, salvo que haya aportaciones no dinerarias|40bis,40quater,20
+23|Contenido de los estatutos: denominación, objeto, domicilio, capital, administración y modo de adoptar acuerdos|22,42,114
+27|Los fundadores pueden reservarse hasta el 10 % del beneficio neto durante diez años como máximo|30,95,218
+29|Los pactos que se mantienen reservados entre los socios no son oponibles a la sociedad|27,30,123
+30|Los fundadores responden solidariamente de las menciones de la escritura y de la inversión de los fondos para gastos|32,36,68
+32|La escritura se presenta a inscripción en dos meses; si no, se responde de los daños y perjuicios|33,39,51
+33|La personalidad jurídica del tipo social elegido se adquiere con la inscripción|20,38,2
+36|De los actos anteriores a la inscripción responden solidariamente quienes los celebraron, salvo que se condicionaran a ella|37,38,30
+37|La sociedad en formación responde de los actos indispensables, de los de sus administradores y de los hechos por mandato específico|36,38,39
+38|La sociedad inscrita queda obligada por los actos que acepte dentro de los tres meses siguientes a la inscripción|37,36,33
+39|Pasado un año sin pedir la inscripción se aplican las normas de la sociedad colectiva o civil|40,32,14
+40|Cualquier socio puede pedir al juez la disolución de la sociedad irregular y su cuota|39,362,346
+40bis|DUE, estatutos tipo y escritura estandarizada para constituir la SL en línea|40ter,40quater,40quinquies
+40ter|En la constitución en línea, las aportaciones dinerarias se pagan con un instrumento electrónico que identifique al pagador|40bis,62,40quater
+40quater|Plazos de inscripción en línea: 6 horas hábiles con modelos estándar y 5 días laborables en los demás casos|40quinquies,32,40bis
+40quinquies|El notario puede exigir una sola vez la presencia física para comprobar la identidad, la capacidad o los poderes|40ter,40quater,22bis
+41|Hay fundación sucesiva cuando se promueve públicamente la suscripción de acciones antes de la escritura|19,42,21
+42|Los promotores comunican el proyecto a la CNMV y redactan el programa de fundación|43,44,46
+43|El programa y el folleto se aportan a la CNMV y se depositan en el Registro Mercantil antes de hacer publicidad|42,47,44
+44|Al suscribir se desembolsa al menos el 25 % del nominal; la lista de suscriptores se formaliza en un mes|46,79,81
+46|La suscripción consta en un boletín extendido por duplicado|44,114,42
+47|La junta constituyente se convoca en seis meses como máximo desde el depósito y con quince días de antelación|48,49,176
+48|La junta constituyente necesita suscriptores que representen al menos la mitad del capital suscrito|49,193,47
+49|La junta constituyente decide con una cuarta parte de los suscriptores que representen una cuarta parte del capital|48,201,50
+50|El acta de la junta constituyente la firma el secretario con el visto bueno del presidente|49,202,51
+51|En la fundación sucesiva, la escritura se otorga en el mes siguiente a la junta y se presenta al Registro en dos meses|32,47,50
+56|Causas tasadas de nulidad de la sociedad una vez inscrita|57,363,204
+57|La sentencia de nulidad abre la liquidación y no afecta a las obligaciones con terceros|56,371,208
+58|Solo se aportan bienes o derechos susceptibles de valoración económica, nunca trabajo o servicios|59,60,86
+59|Es nula la emisión sin aportación efectiva y no se puede emitir por debajo del nominal|58,79,298
+60|Toda aportación se entiende hecha en propiedad, salvo que se estipule otra cosa|58,64,63
+61|Las aportaciones dinerarias se establecen en euros|62,63,4
+62|Las aportaciones dinerarias se acreditan ante notario con la certificación del depósito a nombre de la sociedad|61,63,67
+63|Las aportaciones no dinerarias se describen en la escritura con sus datos registrales y su valoración en euros|67,62,64
+64|Quien aporta muebles o inmuebles responde de la entrega y del saneamiento como en la compraventa|65,60,73
+65|Quien aporta un derecho de crédito responde de su legitimidad y de la solvencia del deudor|64,301,68
+67|En la SA, las aportaciones no dinerarias se valoran en un informe de experto designado por el registrador|68,72,76
+68|El experto responde de la valoración y la acción prescribe a los cuatro años del informe|75,67,30
+72|La junta aprueba las adquisiciones onerosas de al menos un décimo del capital en los dos primeros años|67,160,146
+73|En la SL, fundadores, socios y adquirentes responden solidariamente de la realidad y el valor de lo aportado|75,76,64
+75|La responsabilidad por las aportaciones no dinerarias en la SL prescribe a los cinco años|68,73,241bis
+76|No hay responsabilidad si la aportación a la SL se sometió a valoración pericial como en la SA|73,67,75
+78|Las participaciones se desembolsan íntegramente al otorgar la escritura|79,4,58
+79|Las acciones se suscriben íntegramente y se desembolsan al menos en una cuarta parte de su nominal|78,44,81
+81|El accionista paga lo pendiente en la forma y el plazo estatutarios, con un mes al menos desde el aviso|82,84,79
+82|El accionista está en mora al vencer el plazo fijado para pagar lo pendiente|83,81,85
+83|El accionista moroso pierde el voto, el dividendo y la suscripción preferente|84,82,93
+84|La sociedad puede reclamar el pago al moroso o vender sus acciones por su cuenta y riesgo|83,85,145
+85|El adquirente de una acción no liberada responde solidariamente con los transmitentes anteriores|84,81,82
+86|Los estatutos pueden imponer prestaciones distintas de las aportaciones, que nunca integran el capital|89,58,291
+89|Crear, modificar o extinguir prestaciones accesorias exige el consentimiento individual de los obligados|86,291,293
+90|Las participaciones y las acciones son partes alícuotas, indivisibles y acumulables del capital|91,92,94
+91|Cada participación y cada acción atribuye a su titular la condición de socio|93,90,92
+92|Las acciones se representan por títulos o anotaciones en cuenta; las participaciones no son valores|118,90,113
+93|Derechos mínimos del socio: beneficios y liquidación, preferencia, asistencia, voto, impugnación e información|91,94,197
+94|Puede haber clases de acciones con distintos derechos y, dentro de cada clase, series de igual nominal|95,96,93
+95|Las demás acciones no cobran dividendos mientras no se pague el dividendo privilegiado|96,94,326
+96|No se pueden crear acciones con derecho a interés ni alterar la proporción entre nominal y voto|95,94,59
+106|La transmisión y la prenda de participaciones constan en documento público|107,120,110
+107|La transmisión inter vivos de participaciones es libre entre socios y familiares directos; en lo demás, consiente la junta|108,110,106
+108|Son nulas las cláusulas que hagan prácticamente libre la transmisión inter vivos de participaciones|107,123,96
+110|El heredero de participaciones se hace socio, aunque los estatutos pueden dar un derecho de adquisición a los demás|107,106,93
+113|Las acciones son nominativas mientras no estén desembolsadas, si hay restricciones o si llevan prestaciones accesorias|115,92,118
+114|Menciones que deben figurar en los títulos de las acciones|113,115,46
+115|Los resguardos provisionales de las acciones son siempre nominativos|113,114,120
+118|Las acciones en anotaciones en cuenta se rigen por la normativa del mercado de valores|119,92,120
+119|Los cambios en las características de las acciones anotadas se publican en el BORME y en un diario|118,287,114
+120|Las acciones al portador se transmiten por entrega y las nominativas también por endoso|106,123,118
+123|Las restricciones a la transmisión solo valen en acciones nominativas y si constan en los estatutos|120,108,113
+134|La sociedad no puede suscribir nunca sus propias acciones ni las de su dominante|144,146,140
+140|Casos en que la SL puede adquirir sus propias participaciones|144,134,145
+144|Casos en que la SA puede adquirir libremente sus propias acciones|146,145,140
+145|Las acciones propias adquiridas a título universal o gratuito se enajenan en tres años|144,146,84
+146|La SA puede comprar sus propias acciones con autorización de la junta por un máximo de cinco años|144,134,72
+159|Los socios deciden por mayoría y todos, incluidos disidentes y ausentes, quedan sometidos a los acuerdos|160,91,165
+160|Asuntos sobre los que es competente la junta general|159,209,249bis
+163|Las juntas generales pueden ser ordinarias o extraordinarias|164,165,178
+164|La junta ordinaria se reúne en los seis primeros meses para la gestión, las cuentas y el resultado|165,163,168
+165|Es extraordinaria toda junta que no sea la ordinaria|163,164,178
+166|La junta la convocan los administradores o, en su caso, los liquidadores|167,169,246
+167|Los administradores convocan cuando lo consideren conveniente y siempre que lo digan la ley o los estatutos|166,168,165
+168|Los socios con al menos el 5 % del capital pueden pedir que se convoque la junta|169,167,239
+169|El letrado de la Administración de Justicia o el registrador convocan si los administradores no lo hacen|168,166,265
+173|La convocatoria se anuncia en la web de la sociedad o, si no hay, en el BORME y en un diario|174,176,119
+174|La convocatoria expresa el nombre de la sociedad, la fecha y hora, el orden del día y quién convoca|173,175,192
+175|La junta se celebra en el término municipal del domicilio social, salvo estatutos|174,178,9
+176|Entre la convocatoria y la junta hay al menos un mes en la SA y quince días en la SL|177,173,168
+177|Entre la primera y la segunda convocatoria median al menos veinticuatro horas|176,193,169
+178|La junta se celebra sin convocatoria si está todo el capital y se acepta por unanimidad|159,177,163
+179|Los estatutos de la SA pueden exigir un mínimo de acciones para asistir, nunca superior al uno por mil del capital|184,192,168
+180|Los administradores deben asistir a las juntas generales|166,191,225
+182|Se puede asistir por medios telemáticos si los estatutos lo prevén y se garantiza la identidad|184,179,40quinquies
+184|El accionista puede hacerse representar por cualquier persona, por escrito y con carácter especial para cada junta|186,182,212bis
+186|Hay solicitud pública de representación, entre otros casos, si una persona representa a más de tres accionistas|184,239,179
+191|Presiden la junta y actúan de secretario los del consejo de administración, salvo estatutos|192,48,180
+192|Antes de entrar en el orden del día se forma la lista de asistentes|191,174,193
+193|Quórum ordinario de la SA: 25 % del capital con voto en primera convocatoria y cualquiera en segunda|194,48,247
+194|Quórum reforzado de la SA: 50 % del capital con voto en primera convocatoria y 25 % en segunda|193,201,48
+197|Los accionistas pueden pedir información por escrito hasta siete días antes de la junta o verbalmente durante ella|192,93,287
+198|En la SL se decide por mayoría de votos válidos que representen al menos un tercio de los votos del capital|199,201,248
+199|En la SL, más de la mitad de los votos para modificar estatutos y dos tercios para fusionarse o excluir a un socio|198,194,201
+201|En la SA, mayoría simple como regla; en los acuerdos especiales, mayoría absoluta o dos tercios|198,199,248
+202|El acta la aprueba la junta o, en quince días, el presidente y dos interventores|203,50,192
+203|Los administradores requieren notario si lo pide el 1 % del capital en la SA o el 5 % en la SL|202,168,206
+204|Son impugnables los acuerdos contrarios a la ley, los estatutos o el reglamento o que lesionen el interés social|205,206,56
+205|La acción de impugnación caduca al año, salvo que el acuerdo sea contrario al orden público|206,204,241bis
+206|Impugnan los administradores, los terceros con interés legítimo y los socios con al menos el 1 % del capital|204,205,239
+208|La sentencia firme que declara nulo un acuerdo se inscribe en el Registro y se publica en el BORME|204,57,290
+209|Compete a los administradores la gestión y la representación de la sociedad|210,234,160
+210|La administración se confía a un administrador único, a varios solidarios o conjuntos, o a un consejo|209,242,233
+212|Los administradores pueden ser personas físicas o jurídicas y no hace falta que sean socios|212bis,213,214
+212bis|La persona jurídica administradora designa a una sola persona física para ejercer el cargo|212,184,244
+213|Quién no puede ser administrador: menores no emancipados, inhabilitados y condenados por ciertos delitos, entre otros|212,214,229
+214|Los administradores los nombra la junta y el nombramiento surte efecto desde la aceptación|215,223,244
+215|El nombramiento se presenta a inscripción en diez días desde la aceptación|214,212bis,32
+217|El cargo de administrador es gratuito, salvo que los estatutos fijen un sistema de remuneración|218,219,214
+218|La remuneración con participación en beneficios no puede pasar en la SL del 10 % de los repartibles|217,219,27
+219|Pagar a los administradores con acciones exige previsión en los estatutos y acuerdo de la junta|217,218,297
+221|El cargo dura lo que digan los estatutos, con un máximo de seis años en la SA, y es indefinido en la SL|214,223,217
+223|La junta puede separar a los administradores en cualquier momento, aunque no conste en el orden del día|214,221,238
+225|Los administradores actúan con la diligencia de un ordenado empresario|227,226,228
+226|En las decisiones de negocio basta actuar de buena fe, sin interés personal, con información suficiente y buen procedimiento|225,236,227
+227|Los administradores desempeñan el cargo con la lealtad de un fiel representante|225,226,209
+228|Obligaciones básicas de lealtad: guardar secreto, abstenerse en los conflictos y actuar con independencia, entre otras|229,225,249bis
+229|El administrador no puede usar los activos sociales, aprovechar oportunidades de negocio ni competir con la sociedad|228,230,213
+230|El régimen de lealtad es imperativo, pero la sociedad puede dispensar prohibiciones en casos singulares|229,226,199
+233|A quién corresponde el poder de representación según el modo de organizar la administración|234,210,249
+234|La representación abarca todo el objeto social y limitarla es ineficaz frente a terceros|233,209,37
+236|Los administradores responden del daño que causen con dolo o culpa, aunque la junta autorizara el acto|237,238,226
+237|Responden solidariamente todos los miembros del órgano, salvo quien pruebe que no intervino, que quiso evitarlo o que se opuso|236,241,30
+238|La acción social de responsabilidad la entabla la sociedad previo acuerdo de la junta|239,241,240
+239|La minoría puede ejercer la acción social si la sociedad no lo hace|240,238,168
+240|Los acreedores ejercen la acción social si no lo hacen los demás y el patrimonio no basta para pagarles|239,241,334
+241|Socios y terceros pueden reclamar por los actos que lesionen directamente sus intereses|238,240,236
+241bis|Las acciones de responsabilidad contra los administradores prescriben a los cuatro años|205,68,75
+242|El consejo tiene al menos tres miembros y en la SL un máximo de doce|210,247,243
+243|Los accionistas que se agrupan pueden designar consejeros en proporción al capital que reúnan|244,242,293
+244|El consejo cubre sus vacantes con accionistas hasta la primera junta general|243,214,376
+246|Al consejo lo convoca su presidente o, si no lo hace, un tercio de los consejeros|247,166,168
+247|El consejo de la SA se constituye con la mayoría de los vocales, presentes o representados|248,193,242
+248|El consejo de la SA decide por mayoría absoluta de los consejeros concurrentes|247,201,249
+249|El consejo puede delegar en consejeros delegados o comisiones ejecutivas con el voto de dos tercios|249bis,248,233
+249bis|Facultades que el consejo no puede delegar en ningún caso|249,160,228
+265|El registrador nombra auditor si la junta no lo hizo o si lo pide el 5 % del capital|67,169,381
+285|Modificar los estatutos compete a la junta, pero los administradores pueden cambiar el domicilio dentro de España|286,160,11
+286|La propuesta de modificación incluye el texto íntegro y, en la SA, un informe que la justifique|287,285,300
+287|El anuncio detalla lo que se modifica y el derecho de los socios a examinar el texto y el informe|286,173,290
+290|La modificación de estatutos consta en escritura pública, se inscribe y se publica en el BORME|287,315,20
+291|Imponer nuevas obligaciones a los socios exige el consentimiento de los afectados|293,89,329
+293|Lesionar los derechos de una clase de acciones exige además el acuerdo de la mayoría de esa clase|291,94,329
+295|El capital se aumenta con nuevas acciones o participaciones o elevando el nominal de las existentes|296,317,304
+296|El aumento lo acuerda la junta con los requisitos de la modificación de estatutos|297,318,295
+297|La junta puede delegar en los administradores la ejecución del aumento o autorizarlos a aumentar el capital|296,313,249
+298|La prima de emisión se desembolsa íntegramente al suscribir las acciones|79,299,59
+299|Para aumentar con dinero hay que haber desembolsado las acciones anteriores, con una tolerancia del 3 % del capital|298,300,301
+300|El aumento con aportaciones no dinerarias exige un informe previo de los administradores|299,301,286
+301|Requisitos para aumentar el capital compensando créditos contra la sociedad|300,303,65
+303|El aumento con cargo a reservas usa las disponibles, la prima y la legal en lo que exceda del 10 % del capital|301,322,328
+304|En los aumentos dinerarios cada socio puede suscribir acciones en proporción a las que ya tiene|305,308,306
+305|El plazo para ejercer la preferencia es de un mes como mínimo desde el anuncio|306,176,304
+306|El derecho de suscripción preferente se transmite en las mismas condiciones que las acciones de las que deriva|304,120,308
+308|La junta puede suprimir el derecho de preferencia si lo exige el interés social|304,306,305
+311|Si el aumento no se suscribe entero, el capital sube en lo suscrito solo si así se previó|313,315,297
+313|Ejecutado el aumento, los administradores adaptan el artículo de los estatutos sobre el capital|314,285,297
+314|Contenido de la escritura que documenta la ejecución del aumento|315,22,313
+315|El acuerdo de aumento y su ejecución se inscriben simultáneamente|314,290,311
+317|Finalidades y modalidades de la reducción de capital|318,295,363
+318|La reducción la acuerda la junta, que fija la cifra, la finalidad, el procedimiento y el plazo|317,296,323
+320|La reducción por pérdidas afecta por igual a todas las acciones en proporción a su nominal|321,330,329
+321|La reducción por pérdidas nunca da lugar a reembolsos a los socios|320,322,326
+322|No se puede reducir por pérdidas si quedan reservas voluntarias o si la legal excede del 10 % del capital|323,321,303
+323|El balance de la reducción por pérdidas es de los seis meses anteriores y lo verifica un auditor|322,383,318
+326|Tras reducir por pérdidas no se reparten dividendos hasta que la reserva legal alcance el 10 % del nuevo capital|322,328,95
+327|La SA debe reducir capital si las pérdidas dejan el patrimonio neto por debajo de dos tercios del capital durante un ejercicio|363,322,320
+328|La reducción para dotar la reserva legal sigue las reglas de la reducción por pérdidas|326,321,303
+329|Devolver aportaciones de forma desigual exige el acuerdo de los socios afectados|330,293,320
+330|Las aportaciones se devuelven a prorrata de lo desembolsado, salvo acuerdo unánime|329,392,320
+334|Los acreedores de la SA con créditos no vencidos pueden oponerse a la reducción|335,337,240
+335|Casos en que los acreedores no pueden oponerse a la reducción de capital|334,337,144
+337|Si un acreedor se opone, la reducción no se ejecuta hasta darle garantía|334,335,391
+346|Causas legales de separación de los socios|348bis,363,291
+348bis|El socio puede separarse si la sociedad no reparte al menos el 25 % de los beneficios distribuibles|346,95,326
+360|La sociedad se disuelve de pleno derecho al vencer el plazo de duración fijado en los estatutos|363,368,361
+361|La declaración de concurso no disuelve la sociedad; la apertura de la fase de liquidación, sí|360,371,365
+362|La existencia de una causa legal o estatutaria de disolución la constata la junta o un juez|363,364,40
+363|Causas legales de disolución, como el patrimonio neto inferior a la mitad del capital|360,327,346
+364|La disolución por causa legal se acuerda con la mayoría ordinaria|368,362,360
+365|Los administradores convocan la junta en dos meses cuando hay causa de disolución|367,168,362
+367|Los administradores que no promueven la disolución responden solidariamente de las deudas posteriores a la causa|365,236,399
+368|La junta puede disolver la sociedad sin causa, con los requisitos de la modificación de estatutos|364,360,285
+370|La junta puede acordar que la sociedad disuelta vuelva a la vida activa|371,368,361
+371|La disolución abre la liquidación y la sociedad conserva su personalidad jurídica|374,57,360
+374|Con la apertura de la liquidación cesan los administradores|375,376,223
+375|Los liquidadores velan por la integridad del patrimonio y siguen las normas de los administradores|374,376,387
+376|Si nadie designa liquidadores, lo son los antiguos administradores|375,381,244
+381|En la SA, el 5 % del capital puede pedir un interventor que fiscalice la liquidación|382,265,375
+382|El Gobierno puede designar a quien intervenga y presida la liquidación de una SA|381,376,374
+383|Los liquidadores formulan un inventario y un balance en tres meses desde la apertura|395,323,375
+385|Los liquidadores cobran los créditos y pagan las deudas de la sociedad|387,391,84
+387|Los liquidadores deben enajenar los bienes sociales|385,383,145
+391|No se paga la cuota a los socios sin haber pagado o consignado antes los créditos de los acreedores|392,385,399
+392|La cuota de liquidación de cada socio es proporcional a su participación en el capital|391,330,399
+395|Contenido de la escritura pública de extinción de la sociedad|396,22,314
+396|La escritura de extinción se inscribe y se cancelan todos los asientos de la sociedad|395,290,371
+399|Los antiguos socios responden de las deudas no satisfechas hasta lo que recibieron como cuota|367,392,391
+# TRLC
+1|Se puede declarar en concurso a cualquier deudor, persona física o jurídica|2,3,44
+2|El concurso procede en caso de insolvencia del deudor, actual o inminente|1,5,442
+3|Pueden pedir el concurso el deudor y cualquiera de sus acreedores|1,5,315
+5|El deudor pide el concurso en dos meses desde que conoce o debió conocer su insolvencia actual|2,3,226
+24|El juez declara el concurso o desestima la solicitud mediante un auto|28,455,381
+28|Pronunciamientos del auto de declaración de concurso|24,455,259
+44|Los jueces de lo mercantil son los competentes para declarar y tramitar el concurso|45,24,381
+45|Es competente el juez del lugar donde el deudor tiene el centro de sus intereses principales|44,1,57
+57|La administración concursal tiene un único miembro, persona física o jurídica|66,80,84
+66|El nombrado administrador concursal debe aceptar el cargo|80,57,84
+80|La administración concursal actúa con diligencia, imparcialidad e independencia|66,84,198
+84|La administración concursal se retribuye con cargo a la masa|80,242,57
+111|La declaración de concurso no interrumpe la actividad del deudor|142,143,406
+142|Declarado el concurso, no pueden iniciarse ejecuciones singulares contra la masa activa|143,111,226
+143|Las ejecuciones que estaban en tramitación quedan en suspenso desde la declaración de concurso|142,111,406
+198|La administración concursal elabora el inventario, con la relación y valoración de los bienes de la masa activa|259,251,28
+226|Son rescindibles los actos perjudiciales para la masa activa de los dos años anteriores, aunque no haya fraude|227,228,443
+227|El perjuicio se presume sin admitir prueba en contrario, como en los actos a título gratuito|228,226,443
+228|El perjuicio se presume salvo prueba en contrario, como en los actos onerosos con personas relacionadas|227,226,281
+242|Créditos contra la masa, como los salarios de los últimos treinta días de trabajo|280,251,281
+251|Forman la masa pasiva los créditos contra el deudor que no son créditos contra la masa|242,269,259
+259|La administración concursal incluye o excluye cada crédito en la lista de acreedores|269,198,251
+269|Los créditos concursales son privilegiados, ordinarios o subordinados|270,280,441
+270|Tienen privilegio especial los créditos garantizados con hipoteca o prenda sobre bienes concretos|280,281,242
+280|Tienen privilegio general los salarios hasta el triple del SMI y las retenciones tributarias, entre otros|270,242,281
+281|Son subordinados los créditos comunicados tarde, los intereses y las multas, entre otros|280,270,269
+289|La administración concursal comunica el proyecto de inventario y de lista de acreedores antes de presentar su informe|259,28,315
+315|Pueden presentar propuesta de convenio el deudor y los acreedores|317,376,3
+317|El convenio contiene quitas, esperas de hasta diez años o ambas|376,315,406
+376|Mayorías del pasivo ordinario necesarias para aceptar el convenio|381,317,315
+381|El convenio aceptado por los acreedores necesita la aprobación del juez|376,24,406
+406|Declarado el incumplimiento del convenio, se abre la liquidación|381,111,443
+441|El concurso se califica como fortuito o como culpable|442,443,269
+442|Es culpable el concurso si hubo dolo o culpa grave en la generación o agravación de la insolvencia|443,441,455
+443|Supuestos en que el concurso es culpable en todo caso, como el alzamiento de bienes|442,441,227
+455|La sentencia fija las personas afectadas, su inhabilitación de dos a quince años y la condena a devolver e indemnizar|442,28,24

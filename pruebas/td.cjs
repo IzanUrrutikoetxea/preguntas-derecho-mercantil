@@ -1,0 +1,9 @@
+(async()=>{const t=await require('./t.cjs').start();
+const ids=JSON.parse(require('fs').readFileSync(__dirname+'/../web/preguntas.json')).flatMap(i=>[i.id+'.c',i.id+'.t']);const lotes=[];for(let i=0;i<ids.length;i+=40)lotes.push(ids.slice(i,i+40));
+const mal=[];let tot=0,errs=[];const parte=async z=>{const p=await t.pag(1000,800);await p.evaluate(l=>{const o={};l.forEach((p,k)=>o['data/users/u_123/mercantil/examenes/l'+k]={v:1,inicio:1766e9+k,fin:1766e9+k+6e5,estado:'hecho',mod:1766e9,p,r:'f'.repeat(p.length),o:p.map(x=>x.endsWith('.t')?'1':'.').join(''),filtros:{max:40,temas:[],prio:'azar',tipo:'todo'}});sessionStorage.setItem('MOCKDB',JSON.stringify(o))},lotes);
+ await p.abre('#realizados');await p.waitForSelector('.ex');
+ for(let k=z;k<lotes.length;k+=4){await p.evaluate(k=>{location.hash='resultado-l'+k},k);await p.waitForFunction((k,n)=>location.hash==='#resultado-l'+k&&document.querySelectorAll('.preg').length===n,{},k,lotes[k].length);
+  const x=await p.evaluate(()=>{const mal=[];let n=0;const b=i=>document.querySelector(`[data-abre="${i}"]`);const tot=document.querySelectorAll('.preg').length;for(let i=0;i<tot;i++){b(i).click();const e=document.querySelector('.par'),s=e?.textContent||'',c=b(i).parentElement,test=/^Test/.test(c.querySelector('.pd').textContent);
+    if(!e||/undefined|NaN|\[object|[{}]|\[\w+ \w+\]|null/.test(s)||s.length<30||(test&&(e.querySelectorAll('.op').length!==4||e.querySelectorAll('.op.bien').length!==1||e.querySelectorAll('.op.mal').length!==1||new Set([...e.querySelectorAll('.op>span')].map(x=>x.textContent)).size!==4)))mal.push(c.querySelector('.pt').textContent.slice(0,90));n++;b(i).click()}return{n,mal}});tot+=x.n;mal.push(...x.mal)}
+ errs.push(...p.errs)};
+await Promise.all([0,1,2,3].map(parte));console.log('preguntas pintadas:',tot,'de',ids.length,'· rotas:',mal.length,mal.slice(0,10),'· consola:',errs);await t.fin()})()

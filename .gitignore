@@ -1,0 +1,4 @@
+node_modules/
+pruebas/capturas/
+banco/listado-pares.txt
+*.log

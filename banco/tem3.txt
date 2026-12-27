@@ -1,0 +1,329 @@
+@9.1|Procedimiento para modificar los estatutos de una SA
+- Propuesta: texto íntegro e informe escrito que la justifique [286 LSC]
+- Convocatoria: extremos que se modifican y derecho a examinar o recibir gratis los documentos [287 LSC]
+- Acuerdo de la junta [285 LSC]
+- Escritura pública, inscripción en el Registro y publicación en el BORME [290 LSC]
+- Excepción: el órgano de administración cambia el domicilio dentro de España, salvo estatutos [285 LSC]
+q: ref
+@9.2|Supuestos especiales de modificación de estatutos y su requisito añadido
+- Nuevas obligaciones: consentimiento de los afectados [291 LSC]
+- Prestaciones accesorias: consentimiento individual y derecho de separación [89 LSC] [346 LSC]
+- Derechos de una clase: acuerdo de la mayoría de esa clase, uno por cada una [293 LSC]
+- Restringir la transmisión: quien no votó a favor queda libre 3 meses [123 LSC]
+- Objeto, prórroga o reactivación: derecho de separación [346 LSC]
+q: ref
+@9.2|Causas legales de separación del socio
+- Sustituir o modificar sustancialmente el objeto [346 LSC]
+- Prórroga [346 LSC]
+- Reactivación [346 LSC]
+- Crear, modificar o extinguir prestaciones accesorias, salvo estatutos [346 LSC]
+- SL: cambiar el régimen de transmisión de las participaciones [346 LSC]
+- Modificaciones estructurales: según el Real Decreto-ley 5/2023 [346 LSC]
+- Falta de dividendos [348bis LSC]
+- Quién: los que no votaron a favor, incluidos los socios sin voto [346 LSC]
+q: ref
+@9.3|Aumento de capital: modalidades y contravalores
+- Crear nuevas acciones o participaciones [295 LSC]
+- Elevar el nominal de las existentes [295 LSC]
+- Con dinero, bienes, créditos contra la sociedad, beneficios o reservas [295 LSC]
+- Elevar el nominal exige el consentimiento de todos, salvo que sea con beneficios o reservas [296 LSC]
+- SA: cada acción desembolsada en ≥ {1/4} [296 LSC]
+q: ref
+@9.3|Aumento con aportaciones dinerarias y no dinerarias: requisitos propios
+- Dinerarias (SA): desembolso total previo de las acciones anteriores, con una tolerancia del {3 %} del capital [299 LSC]
+- Dinerarias: hay derecho de preferencia [304 LSC]
+- No dinerarias: informe de los administradores al convocar [300 LSC]
+- No dinerarias (SA): informe de experto designado por el registrador [67 LSC]
+- No dinerarias: no hay derecho de preferencia [304 LSC]
+q: ref
+@9.3|Aumento por compensación de créditos en la SA
+- Al menos el {25 %} de los créditos, líquido, vencido y exigible [301 LSC]
+- El resto vence en {5 años} como máximo [301 LSC]
+- Informe de los administradores [301 LSC]
+- Certificación del auditor de la sociedad o, si no hay, de uno nombrado por el Registro [301 LSC]
+- SL: créditos totalmente líquidos y exigibles [301 LSC]
+q: ref
+@9.3|Aumento con cargo a reservas
+- Reservas disponibles y prima [303 LSC]
+- Reserva legal: SL, toda; SA, lo que exceda del {10 %} del capital ya aumentado [303 LSC]
+- Balance de los {6 meses} anteriores, aprobado por la junta y verificado por auditor [303 LSC]
+- No hace falta el consentimiento de todos aunque se eleve el nominal [296 LSC]
+q: ref
+@9.3|Delegación en los administradores: ejecución del aumento y capital autorizado
+- Ejecución: la junta acuerda la cifra; ellos fijan fecha y condiciones en {1 año} [297 LSC]
+- Capital autorizado: aumentos sin consultar a la junta [297 LSC]
+- Límite del capital autorizado: {la mitad} del capital [297 LSC]
+- Capital autorizado: solo aportaciones dinerarias y en {5 años} como máximo [297 LSC]
+q: ref
+@9.3|Ejecución e inscripción del aumento de capital
+- Los administradores adaptan el artículo de los estatutos sobre el capital [313 LSC]
+- Escritura de ejecución: bienes aportados, adjudicatarios, numeración y constancia en el libro-registro [314 LSC]
+- Acuerdo y ejecución se inscriben a la vez [315 LSC]
+- Suscripción incompleta: el capital aumenta en lo suscrito solo si así se previó [311 LSC]
+q: ref
+@9.4|Derecho de suscripción preferente: contenido, plazo, transmisión y casos en que no existe
+- En aumentos dinerarios con nuevas acciones, en proporción al nominal que se tiene [304 LSC]
+- Plazo: ≥ {1 mes} desde el anuncio en el BORME [305 LSC]
+- Nominativas o SL: basta la comunicación escrita a cada socio [305 LSC]
+- Transmisible en las mismas condiciones que las acciones [306 LSC]
+- No existe: absorción, escisión, conversión de obligaciones ni aportaciones no dinerarias [304 LSC]
+@9.4|Exclusión del derecho de preferencia: requisitos
+- Lo exige el interés social y lo acuerda la junta, total o parcialmente [308 LSC]
+- Informe de los administradores: valor, justificación, contraprestación y destinatarios [308 LSC]
+- SA: informe de experto independiente distinto del auditor [308 LSC]
+- En la convocatoria: propuesta, tipo de emisión y derecho a examinar los informes [308 LSC]
+q: ref23
+@9.5|Reducción de capital: finalidades, modalidades y contenido del acuerdo
+- Restablecer el equilibrio con el patrimonio neto disminuido por pérdidas [317 LSC]
+- Dotar la reserva legal o reservas voluntarias [317 LSC]
+- Devolver aportaciones y, en la SA, condonar desembolsos pendientes [317 LSC]
+- Modos: disminuir el nominal, amortizar o agrupar [317 LSC]
+- El acuerdo fija cifra, finalidad, procedimiento, plazo y suma que se abona [318 LSC]
+q: ref
+@9.5|Reducción por pérdidas: reglas
+- Afecta por igual a todas las acciones, en proporción a su nominal [320 LSC]
+- Nunca da lugar a reembolsos ni a condonar desembolsos [321 LSC]
+- SA: imposible con reservas voluntarias o con la legal por encima del {10 %} del capital tras reducir [322 LSC]
+- Balance de los {6 meses} anteriores, verificado y aprobado [323 LSC]
+- Dividendos después: solo con la reserva legal en el {10 %} del nuevo capital [326 LSC]
+- Obligatoria en la SA: patrimonio neto < {2/3} del capital durante un ejercicio [327 LSC]
+q: ref
+@9.5|Reducción con devolución de aportaciones
+- Desigual en la SL: consentimiento individual de los afectados [329 LSC]
+- Desigual en la SA: acuerdo separado de la mayoría de los accionistas interesados [329 LSC] [293 LSC]
+- Se devuelve a prorrata del desembolso, salvo acuerdo unánime [330 LSC]
+- Los acreedores pueden oponerse [334 LSC]
+q: ref
+@9.5|Oposición de los acreedores a la reducción: quién, cuándo no y con qué efecto
+- Créditos nacidos antes del último anuncio, no vencidos y sin garantía [334 LSC]
+- No cabe si la reducción es por pérdidas [335 LSC]
+- No cabe si es para dotar la reserva legal [335 LSC]
+- No cabe con cargo a beneficios o reservas libres, o amortizando acciones gratuitas: pasa a reserva indisponible [335 LSC]
+- Efecto: no se ejecuta hasta dar garantía o una fianza solidaria de una entidad de crédito [337 LSC]
+@10.1|Fases de la extinción de una sociedad
+- Disolución: cambia el fin; la sociedad conserva su personalidad [371 LSC]
+- Liquidación: cobrar, vender, pagar y repartir [385 LSC] [391 LSC]
+- Extinción: escritura, inscripción y cancelación de los asientos [395 LSC] [396 LSC]
+- Mientras se liquida, añade «en liquidación» a su nombre [371 LSC]
+@10.2|Las tres vías de disolución y el quórum de cada una en la SA
+- Voluntaria: acuerdo de la junta sin causa, con los requisitos de la modificación de estatutos [368 LSC]
+- De pleno derecho: automática; la hace constar el registrador [360 LSC]
+- Por causa legal o estatutaria: la constata la junta o un juez [362 LSC] [363 LSC]
+- Quórum por causa legal: el ordinario [364 LSC] [193 LSC]
+- Quórum sin causa: el reforzado [368 LSC] [194 LSC]
+q: Voluntaria: ≥ 50 % en 1.ª convocatoria y ≥ 25 % en 2.ª [194 LSC]. Por causa legal: ≥ 25 % en 1.ª y cualquiera en 2.ª [193 LSC]. De pleno derecho: sin acuerdo ni quórum. En la SL no hay quórum: causa legal, mayoría ordinaria [198 LSC]; sin causa, más de la mitad de los votos del capital [199 LSC].
+@10.2|Disolución de pleno derecho: supuestos
+- Vence el plazo de los estatutos sin prórroga inscrita [360 LSC]
+- Pasa {1 año} desde la reducción del capital por debajo del mínimo por cumplir una ley, sin regularizarlo [360 LSC]
+- En ese caso los administradores responden personal y solidariamente de las deudas [360 LSC]
+- Se abre la fase de liquidación del concurso; lo hace constar el juez [361 LSC]
+- La declaración de concurso por sí sola no disuelve [361 LSC]
+@10.2|Causas legales de disolución
+- Cese de la actividad; se entiende tras más de {1 año} de inactividad [363 LSC]
+- Conclusión de la empresa que era su objeto [363 LSC]
+- Imposibilidad manifiesta del fin social [363 LSC]
+- Paralización de los órganos [363 LSC]
+- Pérdidas: patrimonio neto < {1/2} del capital, si no se aumenta o reduce ni procede el concurso [363 LSC]
+- Capital por debajo del mínimo legal, si no es por cumplir una ley [363 LSC]
+- Acciones sin voto por más de {1/2} del capital desembolsado, sin restablecer en 2 años [363 LSC]
+- Otra causa de los estatutos [363 LSC]
+q: ord
+@10.3|Deber de los administradores ante una causa de disolución y sanción
+- Convocar la junta en {2 meses} [365 LSC]
+- Cualquier socio puede pedirles que la convoquen [365 LSC]
+- La junta disuelve o, si consta en el orden del día, elimina la causa [365 LSC]
+- Si no hay junta o vota en contra: {2 meses} para pedir la disolución judicial [367 LSC]
+- Si no lo hacen: responsabilidad solidaria por las deudas posteriores a la causa [367 LSC]
+- Las deudas se presumen posteriores, salvo prueba de los administradores [367 LSC]
+q: ord
+n: No tienen que convocar si ya han pedido el concurso (art. 365.3 LSC).
+@10.4|Efectos de abrir la liquidación
+- La sociedad conserva su personalidad y añade «en liquidación» [371 LSC]
+- Sigue habiendo juntas; los liquidadores informan [371 LSC]
+- Cesan los administradores y pierden la representación [374 LSC]
+- Entran los liquidadores [375 LSC]
+@10.4|Liquidadores e interventores: quién los nombra y para qué
+- Liquidadores: los de los estatutos; si no, los que nombre la junta; si no, los antiguos administradores [376 LSC]
+- En la liquidación concursal no se nombran: liquida la administración concursal [376 LSC]
+- Velan por la integridad del patrimonio [375 LSC]
+- Interventor (SA): lo piden accionistas con el {5 %} para fiscalizar [381 LSC]
+- El Gobierno puede intervenir si el patrimonio es cuantioso o las acciones están muy repartidas [382 LSC]
+@10.5|Operaciones de la liquidación
+- Inventario y balance en {3 meses}, referidos al día de la disolución [383 LSC]
+- Cobrar los créditos y los desembolsos pendientes [385 LSC]
+- Enajenar los bienes sociales [387 LSC]
+- Pagar a los acreedores o consignar sus créditos [391 LSC]
+- Repartir la cuota a los socios [392 LSC]
+@10.5|Reparto de la cuota de liquidación
+- Antes hay que pagar o consignar los créditos de los acreedores [391 LSC]
+- Proporcional a la participación en el capital, salvo estatutos [392 LSC]
+- SA con desembolsos desiguales: primero se devuelve el exceso a quien desembolsó más; el resto, según el nominal [392 LSC]
+- Deudas que aparecen después: los socios responden solidariamente hasta lo que recibieron [399 LSC]
+@10.6|Escritura de extinción e inscripción
+- Los liquidadores manifiestan que el balance final no se impugnó o que la sentencia es firme [395 LSC]
+- Que los acreedores están pagados o consignados [395 LSC]
+- Que los socios han cobrado su cuota o está consignada [395 LSC]
+- Incorpora el balance final y la relación de socios [395 LSC]
+- Inscripción: se cancelan los asientos y se depositan los libros [396 LSC]
+@10.6|Reactivación de la sociedad disuelta: requisitos y límites
+- Acuerdo de la junta con los requisitos de la modificación de estatutos [370 LSC]
+- Ha desaparecido la causa de disolución [370 LSC]
+- El patrimonio contable no es inferior al capital [370 LSC]
+- No ha empezado el pago de la cuota de liquidación [370 LSC]
+- No cabe si la disolución fue de pleno derecho [370 LSC]
+- Quien no vote a favor puede separarse [346 LSC]
+q: ref
+@11.1|Características de la sociedad limitada
+- Mixta: responsabilidad limitada y peso de la persona del socio
+- Cerrada: la transmisión de participaciones está restringida [107 LSC] [108 LSC]
+- Flexible: menos normas imperativas que la SA
+- Siempre mercantil [2 LSC]
+- Denominación con S.L. o S.R.L. [6 LSC]
+@11.2|Capital y participaciones de la SL
+- Mínimo {1 €} [4 LSC]
+- Desembolso del {100 %} al otorgar la escritura [78 LSC]
+- Participaciones: no son valores, no se llaman acciones ni se representan con títulos o anotaciones [92 LSC]
+- Menos de {3.000 €}: {20 %} del beneficio a la reserva legal hasta llegar a esa cifra [4 LSC]
+- Menos de 3.000 €: al liquidar, los socios responden solidariamente de la diferencia [4 LSC]
+@11.3|La sociedad unipersonal: clases, publicidad, decisiones y contratos
+- Constituida por un socio o sobrevenida [12 LSC]
+- Escritura e inscripción; se indica en toda la documentación [13 LSC]
+- Sobrevenida sin inscribir en {6 meses}: responsabilidad personal, ilimitada y solidaria por las deudas de ese periodo [14 LSC]
+- El socio único ejerce las competencias de la junta; sus decisiones constan en acta [15 LSC]
+- Contratos con la sociedad: por escrito y en un libro-registro; responde {2 años} de las ventajas [16 LSC]
+q: No hay quórum ni mayoría: el socio único ejerce las competencias de la junta [15 LSC].
+@11.3|Constitución en línea de la SL: requisitos y plazos
+- Solo SL y sin aportaciones no dinerarias [22bis LSC]
+- DUE, estatutos tipo y escritura estandarizada [40bis LSC]
+- Pago electrónico que identifique al pagador; no hay que acreditarlo si los fundadores asumen la responsabilidad solidaria [40ter LSC]
+- Inscripción: {6 horas hábiles} con modelos estándar; {5 días laborables} en los demás casos [40quater LSC]
+- Notario: presencia física una sola vez y motivada [40quinquies LSC]
+@11.5|Aportaciones no dinerarias en la SL: quién responde, de qué y quién se libra
+- No es obligatorio el informe de experto
+- Responden solidariamente de la realidad y del valor: fundadores, socios al acordar el aumento y adquirentes [73 LSC]
+- En el aumento, también los administradores por la diferencia con el valor real [73 LSC]
+- Exento quien hizo constar en acta su oposición [73 LSC]
+- Exento si se sometió a valoración pericial [76 LSC]
+- Prescribe a los {5 años} [75 LSC]
+@11.6|Derechos del socio de la SL y participaciones privilegiadas
+- Beneficios, liquidación, preferencia, asistencia, voto, impugnación e información [93 LSC]
+- La asistencia a la junta no se puede limitar en los estatutos [179 LSC]
+- Cabe crear participaciones con derechos distintos [94 LSC]
+- Prohibido el interés y alterar la proporción entre nominal y preferencia [96 LSC]
+@11.7|Venta de participaciones a un tercero si los estatutos callan
+- Comunicación escrita a los administradores: número, comprador, precio y condiciones [107 LSC]
+- Consentimiento de la junta por mayoría ordinaria [107 LSC] [198 LSC]
+- Solo se deniega comunicando por notario quién compra la totalidad [107 LSC]
+- Preferencia de los socios concurrentes, a prorrata; en último término, la sociedad [107 LSC] [140 LSC]
+- Documento público en {1 mes} [107 LSC]
+- {3 meses} sin respuesta: el socio puede vender [107 LSC]
+q: sl
+@11.7|Cláusulas estatutarias sobre la transmisión de participaciones: válidas y nulas
+- Nula: la que hace prácticamente libre la transmisión inter vivos [108 LSC]
+- Nula: la que obliga a vender un número distinto del ofrecido [108 LSC]
+- Prohibir la transmisión: válida solo con derecho de separación en cualquier momento y consentimiento de todos [108 LSC]
+- Impedirla temporalmente: hasta {5 años} desde la constitución o el aumento [108 LSC]
+@11.7|Transmisión mortis causa de participaciones
+- El heredero o legatario adquiere la condición de socio [110 LSC]
+- Los estatutos pueden dar un derecho de adquisición a los socios sobrevivientes y, en su defecto, a la sociedad [110 LSC]
+- Precio: valor razonable el día del fallecimiento, al contado [110 LSC]
+- Plazo: {3 meses} desde la comunicación [110 LSC]
+@11.8|La junta general de la SL: convocatoria y mayorías
+- Antelación de {15 días} [176 LSC]
+- Sin quórum ni segunda convocatoria
+- Ordinaria: mayoría de votos válidos ≥ {1/3} de los votos del capital; los blancos no cuentan [198 LSC]
+- {Más de la mitad} de los votos: aumento, reducción y modificación de estatutos [199 LSC]
+- {2/3} de los votos: competir, limitar la preferencia, transformación, fusión, escisión, cesión global y exclusión de socios [199 LSC]
+q: sl
+n: Los apuntes incluyen en los 2/3 el traslado del domicilio al extranjero; el texto vigente del art. 199 ya no lo menciona (lo regula el Real Decreto-ley 5/2023).
+@11.8|El órgano de administración de la SL: diferencias con la SA
+- Mismos modos de organizarse; los conjuntos pueden ser más de dos [210 LSC]
+- Consejo: máximo {12} miembros [242 LSC]
+- Cargo indefinido, salvo estatutos [221 LSC]
+- Sin cooptación ni representación proporcional
+- Los estatutos pueden alternar varios modos de administración
+@11.9|Diferencias entre la SA y la SL
+- Capital mínimo: 60.000 € frente a 1 € [4 LSC]
+- Desembolso inicial: 25 % frente a 100 % [79 LSC] [78 LSC]
+- Fundación sucesiva: sí frente a no [19 LSC]
+- Experto en aportaciones no dinerarias: obligatorio frente a voluntario [67 LSC] [76 LSC]
+- Transmisión: libre como regla frente a restringida [123 LSC] [107 LSC]
+- Convocatoria: 1 mes frente a 15 días [176 LSC]
+- Administradores: máximo 6 años frente a indefinido [221 LSC]
+q: SA: 25 % / cualquiera [193 LSC] o 50 % / 25 % [194 LSC]. SL: sin quórum, solo mayorías [198 LSC] [199 LSC].
+@12.1|Regulación y finalidad del concurso
+- Norma vigente: Real Decreto Legislativo 1/2020 (TRLC)
+- Origen: la Ley 22/2003 sustituyó a la quiebra y a la suspensión de pagos
+- Finalidad: respuesta ordenada a la insolvencia, procurando conservar la actividad [111 TRLC]
+@12.2|Presupuestos del concurso: quién, por qué, quién lo pide y dónde
+- Subjetivo: cualquier deudor, persona física o jurídica; no el Estado ni los entes públicos [1 TRLC]
+- Objetivo: insolvencia actual o inminente ({3 meses}) [2 TRLC]
+- Voluntario si lo pide el deudor; necesario si lo pide un acreedor [3 TRLC]
+- Juez de lo mercantil del centro de intereses principales [44 TRLC] [45 TRLC]
+- Deber del deudor: {2 meses} desde que conoce o debió conocer la insolvencia actual [5 TRLC]
+@12.3|Contenido del auto de declaración de concurso
+- Carácter voluntario o necesario [28 TRLC]
+- Facultades del deudor: intervención o suspensión [28 TRLC]
+- Nombramiento de la administración concursal [28 TRLC]
+- Llamamiento a los acreedores para que comuniquen sus créditos [28 TRLC]
+- Publicidad y, si hacen falta, medidas cautelares [28 TRLC]
+@12.4|La administración concursal: composición, deberes y retribución
+- Un único miembro, persona física o jurídica [57 TRLC]
+- Debe aceptar el cargo [66 TRLC]
+- Diligencia, imparcialidad e independencia; la supervisa el juez [80 TRLC]
+- Elabora el inventario y la lista de acreedores [198 TRLC] [259 TRLC]
+- Cobra con cargo a la masa [84 TRLC]
+@12.5|Efectos de la declaración de concurso
+- No interrumpe la actividad del deudor [111 TRLC]
+- No pueden iniciarse ejecuciones singulares ni apremios [142 TRLC]
+- Las ejecuciones que están en trámite quedan en suspenso [143 TRLC]
+- El juez puede cancelar embargos que dificulten gravemente la actividad [143 TRLC]
+- La sociedad no se disuelve por la sola declaración [361 LSC]
+@12.6|Acciones rescisorias: plazo, requisito y presunciones
+- Actos perjudiciales de los {2 años} anteriores a la solicitud, y hasta la declaración [226 TRLC]
+- No hace falta fraude [226 TRLC]
+- Absoluta (sin prueba en contra): actos gratuitos y pagos anticipados sin garantía real [227 TRLC]
+- Relativa (con prueba en contra): onerosos con personas relacionadas, garantías reales para deudas anteriores y pagos anticipados con garantía real [228 TRLC]
+n: En el articulario de los apuntes pone «anteriores a la declaración». El texto vigente cuenta los 2 años desde la solicitud, como dicen las diapositivas.
+@12.7|Créditos contra la masa: qué son, ejemplos y cómo se pagan
+- No entran en la masa pasiva [251 TRLC]
+- Salarios de los últimos {30 días}, hasta el {doble del SMI} [242 TRLC]
+- Gastos judiciales y de publicidad del concurso [242 TRLC]
+- Retribución de la administración concursal [242 TRLC] [84 TRLC]
+- Responsabilidad civil anterior por muerte o daños personales [242 TRLC]
+- Se pagan a su vencimiento, con preferencia [242 TRLC]
+@12.7|Del aviso a los acreedores a la lista definitiva
+- La administración concursal avisa a cada acreedor
+- El acreedor comunica por escrito su crédito, su cuantía y su clasificación, con documentos
+- La administración concursal incluye o excluye cada crédito [259 TRLC]
+- Si alguien no está de acuerdo: incidente concursal
+- Lista con los créditos clasificados [269 TRLC]
+@12.7|Clases de créditos concursales y orden de cobro
+- Privilegio especial: garantizados con bienes concretos [270 TRLC]
+- Privilegio general: salarios hasta el {triple del SMI}, retenciones, profesionales de los {6 meses} anteriores, {50 %} del resto de créditos públicos [280 TRLC]
+- Ordinarios: los demás; cobran a prorrata y votan el convenio [269 TRLC]
+- Subordinados: comunicados tarde, intereses, multas y personas relacionadas [281 TRLC]
+@12.8|El convenio: propuesta, contenido, aprobación e incumplimiento
+- Lo proponen por escrito el deudor o los acreedores [315 TRLC]
+- Quita, espera de hasta {10 años} o ambas, con plan de pagos [317 TRLC]
+- Lo aceptan los acreedores con las mayorías legales [376 TRLC]
+- Lo aprueba el juez [381 TRLC]
+- Si se incumple, se abre la liquidación [406 TRLC]
+n: Hoy los acreedores que lo propongan deben sumar más de una quinta parte de la masa pasiva (art. 315 TRLC).
+@12.8|Mayorías para aceptar el convenio
+- Pago íntegro en ≤ {3 años}, o inmediato con quita < {20 %}: más pasivo a favor que en contra [376 TRLC]
+- Quitas ≤ {50 %} o esperas ≤ {5 años}: más del {50 %} del pasivo ordinario [376 TRLC]
+- Contenido más gravoso: {65 %} del pasivo ordinario [376 TRLC]
+q: No es un quórum de junta: se calcula sobre el pasivo ordinario [376 TRLC].
+@12.9|Calificación del concurso: clases y supuestos de culpabilidad segura
+- Fortuito o culpable [441 TRLC]
+- Culpable: dolo o culpa grave del deudor, sus representantes, administradores o liquidadores, también los de los {2 años} anteriores [442 TRLC]
+- Siempre culpable: alzamiento de bienes o salida fraudulenta en los 2 años anteriores [443 TRLC]
+- Siempre culpable: simular la situación patrimonial, falsedad documental o doble contabilidad [443 TRLC]
+- Siempre culpable: liquidación por incumplir el convenio por causa imputable [443 TRLC]
+@12.9|Contenido de la sentencia de concurso culpable
+- Personas afectadas y cómplices [455 TRLC]
+- Inhabilitación de {2 a 15 años} para administrar bienes ajenos [455 TRLC]
+- Pérdida de sus derechos como acreedores [455 TRLC]
+- Devolver lo obtenido indebidamente [455 TRLC]
+- Indemnizar los daños y perjuicios [455 TRLC]

@@ -1,0 +1,24 @@
+¿Cuál de estos NO es un rasgo de las normas jurídicas?|¿Hace falta que el destinatario esté de acuerdo para que le obligue una norma jurídica?|No, las normas jurídicas son obligatorias
+¿Qué acto puede hacer un emancipado sin consentimiento de sus progenitores?|¿Para qué actos necesita un menor emancipado el consentimiento de sus progenitores?|Para tomar préstamos y para gravar o vender inmuebles, establecimientos mercantiles o industriales y objetos de extraordinario valor
+Iker, casado en gananciales, deja una deuda de su imprenta. ¿Qué bien NO responde salvo consentimiento expreso de Laura?|Iker, casado en gananciales, deja una deuda de su imprenta. ¿Responde el apartamento que Laura tenía antes de casarse?|No, salvo que Laura lo consienta expresamente
+¿Quién queda tradicionalmente fuera del concepto de empresario?|¿Quiénes quedan tradicionalmente fuera del concepto de empresario?|Los profesionales independientes, como abogados, médicos y arquitectos
+¿Quién tiene incompatibilidad para comerciar en el territorio donde ejerce?|¿Qué cargos no pueden comerciar en el territorio donde ejercen?|Magistrados, jueces y fiscales en activo, jefes gubernativos, económicos o militares y recaudadores de fondos públicos
+¿Cuál de estas NO es una obligación del estatuto jurídico del empresario?|¿Está obligado todo empresario a tener un capital mínimo de 60.000 €?|No, solo la sociedad anónima
+¿Qué documento NO forma parte de las cuentas anuales?|¿Forma parte de las cuentas anuales el informe de auditoría?|No
+¿En qué caso cabe la comunicación general de toda la contabilidad?|¿En qué casos cabe la comunicación general de toda la contabilidad?|En la sucesión universal, el concurso, las liquidaciones y los expedientes de regulación de empleo
+¿De qué acto responde la sociedad en formación con su patrimonio?|¿Responde la sociedad en formación de los honorarios del notario por la constitución?|Sí, con su patrimonio
+¿Cuál de estos defectos permite declarar nula una SA ya inscrita?|Los estatutos de una SA ya inscrita no expresan su objeto social. ¿Se puede declarar nula?|Sí
+¿Qué compra queda fuera del control de las adquisiciones onerosas?|Una distribuidora inscrita hace un año compra mercancía para revender. ¿Necesita la aprobación de la junta como adquisición onerosa?|No, es una operación ordinaria de la sociedad
+¿Cuál de estos derechos es político?|¿Qué derechos del socio son políticos?|Asistencia, voto, impugnación de acuerdos e información
+¿Qué acciones NO puede crear una SA?|¿Qué acciones están prohibidas?|Las que den derecho a un interés y las que alteren la proporción entre el nominal y el voto o la preferencia
+¿Qué puede acordar la junta aunque no conste en el orden del día?|¿Qué puede acordar la junta aunque no conste en el orden del día?|La separación de los administradores y el ejercicio de la acción social de responsabilidad
+¿Qué acuerdo NO necesita quórum reforzado en la SA?|¿Qué quórum necesita en una SA el nombramiento de un administrador?|El ordinario: al menos el 25 % en primera convocatoria y cualquiera en segunda
+¿Qué acuerdo puede impugnar cualquiera y sin plazo?|¿Qué acuerdos puede impugnar cualquiera y sin plazo?|Los contrarios al orden público, como el que fija un objeto social delictivo
+¿Quién puede ser administrador de una SA?|¿Puede ser administrador de una SA un menor emancipado?|Sí
+¿Qué facultad NO puede delegar el consejo?|¿Puede el consejo delegar la formulación de las cuentas anuales?|No, es una facultad indelegable
+¿Qué acuerdo NO da derecho de separación por ley?|¿Es el cambio de denominación una causa legal de separación?|No
+¿Qué figura existe en la SA y no en la SL?|¿Qué dos formas de nombrar consejeros de la SA no existen en la SL?|La cooptación y la representación proporcional
+¿Quién NO puede ser declarado en concurso?|¿Se puede declarar en concurso a un ayuntamiento?|No
+¿Qué crédito se paga a su vencimiento, fuera del reparto concursal?|¿Cómo se pagan en el concurso los salarios de los últimos 30 días de trabajo?|A su vencimiento y con preferencia, hasta el doble del SMI
+Los estatutos callan. ¿A quién puede vender libremente un socio de una SL?|Los estatutos callan. ¿A quién puede vender libremente un socio de una SL?|A otros socios, a su cónyuge, a sus ascendientes y descendientes, y a sociedades de su grupo
+¿Qué rasgo distingue a un colaborador independiente?|¿Qué distingue a un colaborador independiente de uno dependiente?|Tiene un contrato mercantil y no está subordinado

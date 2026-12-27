@@ -1,0 +1,69 @@
+# LSC|LSC · APORTACIONES Y DESEMBOLSO
+58|Objeto de la aportación|1. Bienes o derechos patrimoniales susceptibles de {valoración económica}. 2. Nunca trabajo o servicios
+59|Desembolso efectivo|1. Nula la emisión que no responda a una {efectiva aportación patrimonial}. 2. Prohibido emitir por debajo del nominal ({bajo la par})
+60|Título de la aportación|Se entiende hecha en {propiedad}, salvo que se estipule expresamente otra cosa
+61|Dinerarias|1. En {euros}. 2. Si es en otra moneda, se determina su equivalencia según la ley
+62|Acreditar las dinerarias|Ante el notario de la constitución, del aumento o de los desembolsos sucesivos: {certificación del depósito} a nombre de la sociedad en entidad de crédito, o entrega para que él lo constituya
+63|No dinerarias|La escritura las describe con sus {datos registrales}, su {valoración en euros} y la numeración de las acciones o participaciones que se dan en pago
+64|Bienes muebles o inmuebles|El aportante responde de la {entrega} y {saneamiento} como en la compraventa del Código Civil; el riesgo, según el Código de Comercio
+65|Aportar un crédito|Responde de la {legitimidad} del crédito y de la {solvencia} del deudor
+67|Informe del experto|1. SA, en la constitución y en los aumentos: uno o varios {expertos independientes} designados por el registrador mercantil. 2. Describe y valora la aportación, con sus criterios, y dice si se corresponde con el nominal y la prima. 3. El valor de la escritura no puede superar el del experto
+68|Responsabilidad del experto|1. Frente a la sociedad, los accionistas y los acreedores, salvo que acredite la diligencia debida. 2. Prescribe a los {4 años} de la fecha del informe
+72|Adquisiciones onerosas|1. SA, desde la escritura hasta {2 años} después de inscribirse: las aprueba la JG si importan ≥ {1/10} del capital. 2. Con informe de los administradores y de experto. 3. No en operaciones ordinarias, mercado secundario oficial ni subasta pública
+73|No dinerarias en la SL|1. Responden solidariamente de su {realidad} y {valor} los fundadores (y aquellos por cuya cuenta actuaron), los socios al acordar el aumento y quienes adquieran esas participaciones. 2. Exentos los que hicieron constar en acta su oposición. 3. En el aumento, también los administradores por la diferencia con el valor real
+75|Prescripción|La responsabilidad del art. 73, a los {5 años} desde que se hizo la aportación
+76|Valoración voluntaria|No hay responsabilidad si la aportación se sometió a {valoración pericial} como en la SA
+78|Desembolso en la SL|Participaciones íntegramente asumidas y desembolsadas ({100%}) al otorgar la escritura de constitución o de aumento
+79|Desembolso en la SA|Acciones íntegramente suscritas ({100%}) y desembolsada ≥ {1/4} del nominal de cada una al otorgar la escritura
+81|Dividendos pasivos|1. El accionista desembolsa lo pendiente en la forma y plazo de los estatutos. 2. Se notifica o se anuncia en el BORME con ≥ {1 mes} hasta el pago
+82|Mora|Al vencer el plazo fijado en los estatutos o por los administradores
+83|Efectos de la mora|1. Sin {voto}; sus acciones se restan del capital para el quórum. 2. Sin {dividendos} ni {suscripción preferente}. Si paga con intereses recupera los dividendos no prescritos, pero no la preferencia ya vencida
+84|Reintegración|1. La sociedad puede {reclamar} el pago + interés legal + daños, o {enajenar} las acciones por cuenta y riesgo del moroso. 2. Se venden en el mercado secundario oficial o ante fedatario público. Si no se venden, se {amortizan}, se reduce el capital y la sociedad se queda lo desembolsado
+85|Acciones no liberadas|1. El adquirente responde {solidariamente} con los transmitentes anteriores, a elección de los administradores. 2. Los transmitentes, durante {3 años}; el pacto en contra es nulo. 3. Quien paga puede reclamar todo a los adquirentes posteriores
+86|Prestaciones accesorias|1. En los estatutos, con contenido concreto, {gratuitas} o {retribuidas} y con cláusulas penales. 2. Nunca integran el capital. 3. Para todos o algunos socios, o ligadas a determinadas participaciones o acciones
+89|Modificarlas|Crearlas, modificarlas o extinguirlas antes de tiempo: requisitos de la modificación de estatutos + {consentimiento individual} de los obligados
+# LSC|LSC · PARTICIPACIONES Y ACCIONES
+90|Naturaleza|Partes {alícuotas, indivisibles y acumulables} del capital
+91|Condición de socio|La atribuye cada acción o participación a su titular legítimo, con los derechos de la ley y los estatutos
+92|Representación|1. Acciones: {títulos} o {anotaciones en cuenta}; siempre son valores mobiliarios. 2. Las participaciones no se representan así, no se llaman acciones ni son valores
+93|Derechos mínimos del socio|a) {Beneficios} y patrimonio de la liquidación. b) {Suscripción o asunción preferente}. c) {Asistir, votar e impugnar}. d) {Información}
+94|Clases y series|1. Mismos derechos, salvo las excepciones legales. {Clase}: mismo contenido de derechos. {Serie}: mismo nominal dentro de una clase. 2. Crear privilegiadas exige los requisitos de la modificación de estatutos
+95|Dividendo preferente|1. Los demás no cobran hasta que se pague el privilegiado del ejercicio. 2. Hay obligación de repartirlo si hay beneficios, salvo estatutos. 3. Los estatutos dicen qué pasa si no se paga, si es {acumulativo} y su derecho al resto de dividendos
+96|Privilegios prohibidos|1. Derecho a un {interés}, sea cual sea su forma. 2. Alterar la {proporción} entre nominal y voto o preferencia
+106|SL: forma de transmitir|1. La transmisión y la prenda de participaciones, en {documento público}. 2. Otros derechos reales, en escritura pública
+107|SL: transmisión inter vivos|1. {Libre}, salvo estatutos, entre socios, a cónyuge, ascendiente o descendiente y a sociedades del grupo. 2. Si los estatutos callan: a) comunicar por escrito a los administradores nº, comprador, precio y condiciones; b) consentimiento de la JG por mayoría ordinaria; c) solo se deniega comunicando {por notario} quién compra la totalidad, con preferencia de los socios concurrentes a prorrata y, en último término, la propia sociedad; d) precio comunicado, con garantía si se aplaza, o valor razonable de experto distinto del auditor; e) documento público en {1 mes}; f) {3 meses} sin respuesta: el socio puede transmitir. 3. El auditor nunca fija el valor
+108|SL: cláusulas|1. Nulas las que hagan {prácticamente libre} la transmisión. 2. Nulas las que obliguen a transmitir un número distinto del ofrecido. 3. Prohibirla solo vale con derecho de separación en cualquier momento y consentimiento de {todos}. 4. Impedirla, o separarse, hasta {5 años} desde la constitución o la escritura del aumento
+110|SL: mortis causa|1. El heredero o legatario es socio. 2. Los estatutos pueden dar a los socios sobrevivientes y, en su defecto, a la sociedad un derecho de adquisición: valor razonable al fallecer, {al contado} y en ≤ {3 meses} desde la comunicación
+113|Nominativas o al portador|1. Obligatoriamente {nominativas} si no están desembolsadas del todo, si su transmisión está restringida, si llevan prestaciones accesorias o si lo exige una norma. 2. Derecho a recibir los títulos gratis
+114|Contenido de los títulos|1. Numerados y en libros talonarios: a) denominación, domicilio, datos del RM y NIF; b) nominal, número, serie y derechos especiales; c) si es nominativa o al portador; d) restricciones a la transmisión; e) suma desembolsada; f) prestaciones accesorias; g) firma de un administrador, que puede ser mecánica con acta notarial inscrita. 2. Las acciones sin voto lo indican de forma destacada
+115|Resguardos provisionales|1. Siempre {nominativos}. 2. Se rigen por las reglas de los títulos
+118|Anotaciones en cuenta|1. Según la normativa del {mercado de valores}. 2. Caben aunque la acción deba ser nominativa; se anota si no está desembolsada o si lleva prestaciones accesorias
+119|Modificar sus características|Escritura inscrita + anuncio en el {BORME} y en un {diario} de gran circulación en la provincia
+120|Transmisión de acciones|1. Sin títulos impresos: como la {cesión de créditos}; si son nominativas, se inscribe en el libro-registro. 2. Con títulos: al portador, por {entrega} (art. 545 CCom); nominativas, también por {endoso}, exhibiendo el título e inscribiéndolo en el libro-registro
+123|Restricciones|1. Solo valen si las acciones son {nominativas} y constan en los {estatutos}. Si se introducen después, quien no votó a favor no queda sometido durante {3 meses} desde el BORME. 2. Nulas si hacen la acción prácticamente intransmisible. 3. Autorización de la sociedad: solo por causas previstas en los estatutos; deciden los administradores; {2 meses} sin respuesta = concedida
+134|Adquisición originaria|Prohibido {siempre} suscribir las propias acciones o participaciones o las de la sociedad dominante
+140|Autocartera en la SL|Solo: patrimonio adquirido a título universal, gratuita o por adjudicación judicial; en ejecución de una reducción de capital; o, con autorización de la JG y cargo a beneficios o reservas libres, las de un socio separado o excluido, por una cláusula restrictiva o transmitidas mortis causa
+144|Autocartera libre en la SA|a) En ejecución de una {reducción de capital}. b) Patrimonio a título {universal}. c) Liberadas y a título {gratuito}. d) Liberadas y por {adjudicación judicial} para cobrar un crédito
+145|Obligación de enajenar|Las de las letras b) y c), en {3 años}, salvo que se amorticen o que, sumadas a las que ya tiene el grupo, no pasen del {20%} del capital
+146|Autocartera condicionada|a) Autorización de la JG: modalidades, nº máximo, precio mínimo y máximo y duración ≤ {5 años}. b) El PN no baja del capital + reservas indisponibles. c) Acciones íntegramente desembolsadas. Cotizadas: ≤ {10%} del capital
+# LSC|LSC · JUNTA GENERAL
+159|Junta general|1. Los socios deciden por la mayoría legal o estatutaria en los asuntos de su competencia. 2. {Todos} quedan sometidos, incluso los disidentes y los ausentes
+160|Competencias|a) Cuentas, resultado y gestión social. b) Nombrar y separar administradores, liquidadores y auditores; acción social de responsabilidad. c) Modificar los estatutos. d) Aumentar y reducir el capital. e) Suprimir o limitar la preferencia. f) {Activos esenciales}: se presume si la operación > {25%} de los activos del último balance. g) Transformación, fusión, escisión, cesión global y traslado al extranjero. h) Disolución. i) Balance final de liquidación. j) Lo que digan la ley o los estatutos
+163|Clases|{Ordinarias} o {extraordinarias}
+164|Ordinaria|1. En los {6 primeros meses} del ejercicio: gestión social, cuentas del ejercicio anterior y aplicación del resultado. 2. Es válida aunque se convoque o celebre fuera de plazo
+165|Extraordinaria|Cualquiera que no sea la ordinaria
+166|Quién convoca|Los {administradores} o, en su caso, los {liquidadores}
+167|Cuándo|Siempre que lo consideren necesario o conveniente y, en todo caso, cuando lo digan la ley y los estatutos
+168|A petición de la minoría|Socios con ≥ {5%} del capital, indicando los asuntos. Se convoca para celebrarla en los {2 meses} siguientes al requerimiento notarial, con esos asuntos en el orden del día
+169|Por el LAJ o el registrador|1. Ordinaria no convocada en plazo: a petición de {cualquier socio}. 2. Petición de la minoría no atendida. En ambos casos se oye antes a los administradores
+173|Forma|1. En la {web} de la sociedad; si no hay, {BORME} + un diario de gran circulación en la provincia. 2. Los estatutos pueden sustituirlo por comunicación {individual y escrita} que asegure la recepción
+174|Contenido|Nombre de la sociedad, fecha y hora, {orden del día} y cargo de quien convoca
+175|Lugar|En el {término municipal} del domicilio, salvo estatutos. Si no se indica, en el domicilio social
+176|Antelación|1. SA ≥ {1 mes}; SL ≥ {15 días}. 2. Si es individual, cuenta desde el envío al último socio
+177|Segunda convocatoria|1. SA: puede constar en el anuncio. 2. Entre ambas, ≥ {24 horas}. 3. Si no se previó: se anuncia en los {15 días} siguientes a la junta no celebrada y con ≥ {10 días} de antelación
+178|Junta universal|1. Sin convocatoria: {todo el capital} presente o representado + aceptan celebrarla por {unanimidad}. 2. En cualquier lugar, también en el extranjero
+179|Asistencia|1. SL: no se puede exigir un mínimo de participaciones. 2. SA: los estatutos pueden exigir un mínimo de acciones ≤ {1 por mil} del capital. 3. Y legitimación anticipada, sin impedirlo a quien tenga las acciones inscritas con {5 días} de antelación
+180|Administradores|Deben asistir a las juntas
+182|Asistencia telemática|Si la prevén los estatutos y garantiza la {identidad}. La convocatoria describe plazos, formas y modos. Las intervenciones pueden pedirse por adelantado. Se responde en la junta o por escrito en {7 días}
+184|Representación|1. Por otra persona, aunque no sea accionista; los estatutos pueden limitarlo. 2. Por {escrito} o a distancia y con carácter {especial para cada junta}
+186|Solicitud pública|1. SA, si la piden administradores, depositarios o encargados del registro, o de forma pública: orden del día + petición de instrucciones + sentido del voto si no las hay. 2. Puede votar distinto por circunstancias ignoradas y riesgo para el representado; se lo explica por escrito. 3. Hay solicitud pública si una persona representa a {más de 3} accionistas

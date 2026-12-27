@@ -1,0 +1,62 @@
+# LSC|LSC · DISOLUCIÓN
+360|De pleno derecho|1. a) {Vence el plazo} de los estatutos sin prórroga inscrita. b) {1 año} desde que se acuerda reducir el capital por debajo del mínimo por cumplir una ley, sin inscribir la transformación, la disolución o el aumento; los administradores responden personal y solidariamente. 2. El registrador la hace constar de oficio o a instancia de cualquier interesado
+361|Disolución y concurso|1. La declaración de concurso no disuelve por sí sola. 2. Sí, de pleno derecho, abrir la {fase de liquidación}; lo hace constar el juez del concurso
+362|Por constatación de causa|La causa legal o estatutaria la constata la {JG} o una {resolución judicial}
+363|Causas|a) {Cese} de la actividad (> 1 año de inactividad). b) Conclusión de la empresa. c) Imposibilidad manifiesta del fin. d) {Paralización} de los órganos. e) Pérdidas: PN < {1/2} del capital, salvo aumento o reducción suficientes y si no procede el concurso. f) Reducción por debajo del {mínimo legal} que no venga de una ley. g) Acciones {sin voto} > 1/2 del capital desembolsado sin restablecer en 2 años. h) Otra de los {estatutos}
+364|Acuerdo por causa legal|SL, mayoría {ordinaria} (art. 198); SA, quórum del art. {193} y mayorías del art. {201}
+365|Deber de convocar|1. En {2 meses}, para disolver o, si es insolvente, instar el concurso. Cualquier socio puede pedirlo. 2. La JG disuelve o, si consta en el orden del día, {remueve la causa}
+367|Responsabilidad|1. {Solidaria} por las deudas {posteriores} a la causa si no convocan en 2 meses o no piden la disolución judicial o el concurso en {2 meses} desde la junta (prevista o contraria). 2. Las deudas se presumen posteriores, salvo prueba de los administradores
+368|Voluntad de los socios|{Sin causa}: acuerdo de la JG con los requisitos y la mayoría de la modificación de estatutos
+370|Reactivación|La JG, si desaparece la causa, el patrimonio contable ≥ {capital} y no ha empezado el pago de la cuota de liquidación. No si fue de pleno derecho. Los acreedores pueden oponerse como en la fusión
+# LSC|LSC · LIQUIDACIÓN Y EXTINCIÓN
+371|Apertura|1. La abre la disolución. 2. Conserva la {personalidad jurídica} y añade «{en liquidación}». 3. Sigue habiendo juntas; los liquidadores informan de la marcha
+374|Cese de administradores|1. {Cesan} y pierden la representación. 2. Colaboran si se les requiere
+375|Liquidadores|1. Velan por la {integridad} del patrimonio. 2. Se les aplican las normas de los administradores que sean compatibles
+376|Su nombramiento|1. {Estatutos}; si no, la {JG} que disuelve; si no, los {antiguos administradores}. 2. En la liquidación concursal no se nombran
+381|Interventores|SA: los accionistas con el {5%} (vigésima parte) piden al LAJ o al registrador uno que fiscalice la liquidación
+382|Intervención del Gobierno|SA: si el patrimonio es cuantioso, los títulos están muy repartidos o la liquidación es importante, designa a quien la intervenga y presida
+383|Deber inicial|{Inventario y balance} en {3 meses} desde la apertura, referidos al día de la disolución
+385|Cobros y pagos|1. Perciben los créditos y pagan las deudas. 2. SA: cobran los desembolsos pendientes ya acordados y, si hace falta para los acreedores, el resto hasta el {nominal}
+387|Enajenar|Deben vender los bienes sociales
+391|División del patrimonio|1. Según los estatutos o, en su defecto, la JG. 2. Antes hay que {pagar a los acreedores} o {consignar} en una entidad de crédito del municipio del domicilio
+392|Cuota de liquidación|1. {Proporcional} al capital, salvo estatutos. 2. SA con desembolsos desiguales: primero se devuelve el {exceso} a quien desembolsó más; el resto, según el nominal
+395|Escritura de extinción|1. Los liquidadores manifiestan: a) balance final no impugnado o sentencia firme; b) acreedores pagados o consignados; c) cuota de los socios pagada o consignada. 2. Incorpora el {balance final} y la {relación de socios} con su cuota
+396|Inscripción|1. En el RM. 2. Transcribe el balance, los socios y sus cuotas y {cancela todos los asientos}. 3. Se depositan los libros y documentos
+399|Responsabilidad posterior|Los antiguos socios, {solidariamente} y hasta lo que {recibieron} como cuota, sin perjuicio de la de los liquidadores
+# TRLC|LEY CONCURSAL (TRLC)
+1|Presupuesto subjetivo|Cualquier deudor, persona {física o jurídica}. No el Estado y sus entes territoriales, organismos ni entes públicos
+2|Presupuesto objetivo|Insolvencia {actual}: no puede cumplir regularmente sus obligaciones exigibles. {Inminente}: prevé que no podrá en los {3 meses} siguientes. El acreedor se funda en hechos externos: sobreseimiento general de pagos, embargos generalizados, alzamiento o liquidación apresurada, impago de tributos, SS o salarios
+3|Legitimación|El {deudor} (voluntario) y {cualquier acreedor} (necesario), salvo quien compró el crédito ya vencido en los {6 meses} anteriores. En personas jurídicas, también los socios responsables de sus deudas
+5|Deber de solicitarlo|{2 meses} desde que conoció o debió conocer la insolvencia actual. Se presume si se da un hecho que permitiría pedirlo a un acreedor
+24|Resolución|El juez de lo mercantil resuelve por {auto}: declara el concurso o desestima
+28|Contenido del auto|Carácter voluntario o necesario; facultades del deudor ({intervención} o {suspensión}); administración concursal; llamamiento a los acreedores; publicidad (RM); medidas cautelares
+44|Competencia objetiva|Los jueces de lo {mercantil}
+45|Competencia territorial|El del {centro de intereses principales}; también el del domicilio en España, si no coincide y lo elige el acreedor
+57|Administración concursal|{Un único} miembro, persona física o jurídica
+66|Aceptación|El nombrado debe aceptar el cargo
+80|Deberes|{Diligencia}, eficiencia para el interés del concurso, {imparcialidad e independencia} frente al deudor y los acreedores. La supervisa el juez, que puede pedir información o una memoria
+84|Retribución|Con cargo a la {masa}, según arancel
+111|Actividad|La declaración {no interrumpe} la actividad del deudor
+142|Ejecuciones nuevas|{Prohibidas} las singulares, judiciales o extrajudiciales, y seguir los apremios administrativos o tributarios
+143|Ejecuciones en trámite|En {suspenso} desde la declaración. El juez puede cancelar embargos que dificulten gravemente la actividad
+198|Inventario|La administración concursal relaciona y valora los bienes y derechos de la {masa activa}
+226|Acción rescisoria|Actos {perjudiciales} para la masa activa de los {2 años} anteriores a la declaración, aunque no haya fraude
+227|Presunción absoluta|Sin prueba en contra: actos {gratuitos} (salvo liberalidades de uso) y pagos de obligaciones que vencían después, sin garantía real
+228|Presunción relativa|Con prueba en contra: actos {onerosos} con personas especialmente relacionadas, {garantías reales} para obligaciones preexistentes o que las sustituyan, y pagos anticipados con garantía real
+242|Créditos contra la masa|Salarios de los últimos {30 días} hasta el {doble del SMI}; gastos judiciales y de publicación; administración concursal; responsabilidad civil anterior por muerte o daños personales; actividad tras la declaración. Se pagan a su {vencimiento}, con preferencia
+251|Masa pasiva|Créditos contra el deudor a la fecha de la declaración que {no son contra la masa}
+259|Lista de acreedores|La administración concursal {incluye o excluye} cada crédito. Se impugna por {incidente concursal}
+269|Clases de créditos|{Privilegiados} (especial: bienes determinados; general: todo el patrimonio), {ordinarios} y {subordinados}
+270|Privilegio especial|Hipoteca, prenda o anticresis, sobre los {bienes gravados}
+280|Privilegio general|Salarios hasta el {triple del SMI} e indemnizaciones laborales; {retenciones} tributarias y de SS; profesionales, {6 meses} anteriores; {50%} de los demás créditos tributarios y de SS
+281|Subordinados|Comunicados {tarde}; por pacto; recargos e {intereses} sin garantía real; {multas} y sanciones; de personas {especialmente relacionadas}
+289|Inventario|Relación y valoración de los bienes y derechos de la masa activa (ver también el art. 198)
+315|Propuesta de convenio|El concursado y los acreedores, por {escrito}. La admite a trámite el juez del concurso
+317|Contenido|{Quita}, {espera} (≤ {10 años}) o ambas, con un {plan de pagos}
+376|Mayorías|{Más a favor que en contra}: pago íntegro en ≤ 3 años o inmediato con quita < 20%. {> 50%} del pasivo ordinario: quitas ≤ 1/2 o esperas ≤ 5 años. {65%}: contenido más gravoso
+381|Aprobación judicial|Aceptado por los acreedores, lo {aprueba el juez} para que produzca efectos
+406|Incumplimiento|Declarado, se abre la {liquidación}
+441|Clases de concurso|{Fortuito} o {culpable}
+442|Culpable|{Dolo o culpa grave} al generar o agravar la insolvencia, del deudor o de sus representantes, administradores, liquidadores (de hecho o de derecho) o directores generales, también los de los {2 años} anteriores
+443|Siempre culpable|{Alzamiento} de bienes; salida fraudulenta en los {2 años} anteriores; simular la situación patrimonial; inexactitud grave o {falsedad} documental; incumplir la {contabilidad} o llevar doble; liquidación por incumplir el convenio por causa imputable
+455|Sentencia|Personas {afectadas} y cómplices; {inhabilitación} de {2 a 15 años}; pérdida de sus créditos; {devolver} lo obtenido indebidamente; {indemnizar} los daños

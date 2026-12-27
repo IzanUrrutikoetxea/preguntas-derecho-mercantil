@@ -1,0 +1,209 @@
+1 F 3|Voluntarias: solo obligan a quien está de acuerdo con ellas|1,2,4
+2 F 3|Relación: igualdad en el público frente a dependencia en el privado|1,2,4
+3 F 4|La jurisprudencia es la segunda fuente y se aplica antes que la costumbre|1,2,3
+4 F 5|Una norma posterior vale aunque contradiga a otra de rango superior|2,3,4
+5 F 4|Es retroactiva, salvo que disponga lo contrario|2,3,5
+6 F 4|Quién lo aplica: Juzgados de lo Contencioso-administrativo|1,2,3
+7 F 1|Actúa en nombre ajeno: el riesgo lo soporta la persona a la que representa|2,3,4
+8 F 4|El menor que hereda un negocio no es su titular hasta que cumple los 18 años|1,2,3
+9 F 3|Es revocable mientras el menor no cumpla los 18 años|1,2,4
+10 F 5|Representación: es la regla general, y el curador decide según su propio criterio|1,3,6
+11 F 3|Curatela: la propia persona, en documento privado, para un apoyo ocasional|1,2,4
+12 F 2|Registro Mercantil: obligatorio para los dos, sin excepciones|1,3,4
+13 F 4|Privativos del otro cónyuge: sí, salvo que se oponga expresamente|1,2,3
+14 F 2|Se indemniza solo el daño emergente, nunca el lucro cesante|1,3,4
+15 F 3|Prohibición de competencia: el administrador puede competir con la sociedad si lo comunica al Registro|1,2,4
+16 F 4|Independientes: contrato de trabajo y permanencia en la empresa|2,3,5
+17 F 4|Excepción: ningún empresario individual está obligado a inscribirse, ni siquiera el naviero|1,2,3
+18 F 5|Conservación: 4 años desde el último asiento, y solo mientras dure la actividad|1,3,6
+19 F 2|Interés de terceros: ninguno, porque la contabilidad solo sirve para uso interno|1,3,4
+20 P ¿Quién aprueba las cuentas anuales y cuándo?
++ La junta ordinaria, en los 6 primeros meses del ejercicio
+- El órgano de administración, en los 3 primeros meses del ejercicio
+- El auditor, antes de 4 meses desde el cierre
+- El registrador mercantil, cuando se depositan
+= Aprobar las cuentas es competencia de la junta [160 LSC], que se reúne con ese fin en los 6 primeros meses [164 LSC]. Los administradores las formulan [249bis LSC].
+21 F 2|Lo nombra siempre el órgano de administración|1,4,5
+22 F 4|Exhibición: alcanza a toda la contabilidad, tenga o no relación con el asunto|1,2,3
+23 F 3|Revisar y auditar las cuentas anuales que recibe|1,2,5
+24 F 4|El empresario individual no inscrito puede inscribir los actos posteriores que le interesen|1,2,3
+25 F 6|Se inscriben en virtud de documento privado, salvo excepciones|1,3,4
+26 F 3|Para consultarlo hay que justificar un interés legítimo|1,2,4
+27 F 4|Exactitud y validez: lo inscrito es definitivo y ni un juez puede dejarlo sin efecto|1,3,5
+28 P ¿Qué diferencia a la inscripción constitutiva de la declarativa?
++ Sin la constitutiva, el acto no produce su efecto propio
+- La constitutiva solo hace oponible un acto que ya existe
+- La constitutiva es la regla general y la declarativa, la excepción
+- La constitutiva es voluntaria y la declarativa, obligatoria
+= La declarativa, que es la regla general, hace oponible un acto que ya existe [21 CCom]. Constitutiva es la de la SA y la SL, que con ella adquieren personalidad jurídica [33 LSC].
+29 F 3|Los socios responden personalmente si la sociedad no paga sus deudas|1,2,4
+30 F 5|Traslado dentro de España: lo decide siempre la junta, con quórum reforzado|2,4,6
+31 F 2|La crea el órgano de administración, sin pasar por la junta|1,3,4
+32 F 4|Capital: basta con suscribir la mitad y desembolsar un cuarto de ella|1,2,5
+33 F 5|Identidad del auditor de cuentas de los tres primeros ejercicios|1,3,4|¿Qué dato NO es obligatorio en la escritura de constitución?|La escritura identifica a los administradores iniciales, no al auditor [22 LSC].
+34 F 1|Identidad de los socios fundadores|2,4,6|¿Qué mención va en la escritura, pero NO en los estatutos sociales?|La identidad de los socios consta en la escritura [22 LSC]; los estatutos son la norma de funcionamiento y obligan también a los socios futuros [23 LSC].
+35 P ¿A quién obligan los estatutos sociales?
++ A todos los socios, también a los que entren después
+- Solo a los socios que firmaron la escritura
+- Solo a los administradores
+- Solo a los socios que votaron a favor de ellos
+= Son la norma básica de funcionamiento [23 LSC]. Los pactos reservados, en cambio, solo obligan a quienes los firman [29 LSC].
+36 F 5|6 meses desde la escritura sin pedir la inscripción: sociedad irregular|2,3,4
+37 F 3|Los socios: con todo su patrimonio personal desde el primer contrato|1,2,4
+38 P ¿Qué puede hacer un socio de una sociedad irregular?
++ Pedir la disolución al juez de lo mercantil y exigir su cuota
+- Nada, hasta que la sociedad se inscriba
+- Limitar su responsabilidad a lo que aportó
+- Exigir que respondan solo los administradores
+= Artículo [40 LSC]. Mientras tanto se aplican las normas de la sociedad colectiva o civil [39 LSC].
+39 P ¿De qué responden solidariamente los fundadores en la fundación simultánea?
++ De las menciones de la escritura y de la adecuada inversión de los gastos de constitución
+- De todas las deudas que la sociedad contraiga en el futuro
+- Cada uno, solo del valor de sus propias acciones
+- De que la sociedad obtenga beneficios el primer año
+= Responden frente a la sociedad, los socios y los terceros [30 LSC].
+40 F 1|En la SA y en la SL, si constan en la escritura|2,3,4
+41 F 2|2.ª Suscripción y desembolso del 100 % en el acto, sin boletín|1,3,4
+42 F 3|Quórum: suscriptores con ≥ 25 % del capital suscrito|1,2,5
+43 F 2|Incapacidad de alguno de los fundadores|1,3,4|¿Cuál de estas NO es causa de nulidad de la sociedad inscrita?|La incapacidad solo es causa de nulidad si afecta a todos los fundadores [56 LSC].
+44 F 4|IV. Administración: quórum y mayorías de la junta general|1,2,6
+45 F 3|Patrimonio: cifra fija que consta en los estatutos|4,5,6
+46 F 4|Desembolso mínimo: ≥ 1/2 de cada acción en la SA y 25 % en la SL|2,3,6
+47 F 1|Objeto: bienes, derechos o trabajo, si un experto los valora|2,3,4
+48 F 3|Integran el capital si están retribuidas|1,2,6
+49 F 5|SL en línea: hace falta siempre la certificación bancaria de cada aportación|1,2,4
+50 F 3|El valor de la escritura puede superar el del experto hasta en un 20 %|1,2,4
+51 F 2|Qué: importe de al menos 1/4 del capital|1,3,4
+52 F 2|Mora: solo empieza cuando un juez la declara|1,3,6
+53 F 3|El pacto que libera a los transmitentes es válido si consta en escritura|1,2,4
+54 F 3|Crédito del socio contra la sociedad|1,2,4|¿Cuál NO es una función de la acción?|Las cuatro funciones son: parte del capital [90 LSC], condición de socio [91 LSC], valor mobiliario [92 LSC] y objeto de transmisión [120 LSC].
+55 P La sociedad acumula reservas sin tocar el capital. ¿Qué valor de la acción sube?
++ El valor real
+- El valor nominal
+- El nominal y el real
+- Ninguno de los dos
+= El real reparte el patrimonio neto entre las acciones; el nominal solo cambia si se modifica el capital en los estatutos [23 LSC].
+56 F 5|Lesionar los derechos de una clase: basta el acuerdo de la junta|1,3,4
+57 F 4|Se desembolsa en un cuarto al suscribir, igual que el nominal|1,2,3
+58 F 1|Percibir un interés fijo por lo aportado|2,3,4|¿Qué derecho NO reconoce la ley al socio?|Está prohibido crear acciones o participaciones con derecho a interés [96 LSC]. Los derechos mínimos están en el artículo [93 LSC].
+59 F 2|Si hay beneficios distribuibles, la sociedad puede negarse libremente a repartirlo|1,3,4
+60 P ¿Cuándo puede el socio exigir el pago de un dividendo?
++ Cuando la junta ha acordado su reparto
+- Cuando el ejercicio cierra con beneficios
+- Cuando el auditor firma las cuentas
+- Cuando pasan 5 años sin repartir
+= La junta decide la aplicación del resultado [160 LSC]. Desde el acuerdo es un crédito que se reclama en 5 años [947 CCom].
+61 F 4|Hubo pérdidas en los 3 ejercicios anteriores|1,2,3
+62 F 4|No se deniega si la apoya ≥ 1 % del capital|1,2,5
+63 F 2|10 %: exigir que un notario levante acta de la junta|1,3,4
+64 F 2|Títulos al portador: por endoso, con inscripción en el libro-registro|1,3,4
+65 F 1|Cuando están totalmente desembolsadas|2,3,4|¿En qué caso NO tienen que ser nominativas las acciones?|La ley lo exige mientras falte desembolso; una vez liberadas pueden ser al portador [113 LSC].
+66 F 2|Valor de mercado el día de la emisión|3,4,5|¿Qué dato NO figura en el título de una acción?|El título indica el valor nominal, no la cotización [114 LSC].
+67 F 5|2 meses sin respuesta: autorización denegada|1,2,3
+68 F 1|Suscribir las propias acciones: permitido con autorización de la junta|2,3,4
+69 F 2|Órgano de administración: gestiona, pero ante terceros representa la junta|1,3,4
+70 F 1|Formular las cuentas anuales|2,3,6|¿Qué NO es competencia de la junta general?|Formular las cuentas corresponde a los administradores [249bis LSC]; la junta las aprueba [160 LSC].
+71 P La junta, convocada en forma, se reúne en marzo solo para ampliar el capital. ¿Qué clase de junta es?
++ Extraordinaria
+- Ordinaria
+- Universal
+- Constituyente
+= Ordinaria es la que trata la gestión, las cuentas y el resultado [164 LSC]; cualquier otra es extraordinaria [165 LSC].
+q: ref
+72 F 4|El juez de lo social: a petición del 1 % del capital|1,2,3
+73 F 5|Antelación: SA 15 días, SL 1 mes|1,3,4
+74 F 4|Solo puede celebrarse en el domicilio social|1,2,3
+75 F 2|15 días antes: límite para pedir información por escrito|1,3,4
+76 F 2|Lista de asistentes al terminar la reunión, después de votar|1,3,4
+77 F 1|SA y SL: los estatutos pueden exigir para asistir hasta el 5 % del capital|2,3,4
+78 F 2|Primera convocatoria: ≥ 50 % del capital suscrito con voto|1,3,4
+79 F 3|Segunda convocatoria: cualquiera|1,2,4
+80 F 5|Notarial: necesita la aprobación de la junta y la paga quien la pide|2,3,4
+81 F 3|Plazo: 3 meses en todas las sociedades|1,2,5
+82 F 2|Solidarios: tienen que firmar todos juntos|1,4,5
+83 F 2|Limitarlo es eficaz frente a terceros desde que se inscribe|1,3,4
+84 F 3|Decisiones de negocio: el administrador responde siempre que causen pérdidas|1,2,4
+85 F 3|Guardar secreto solo mientras dure el cargo|1,2,4
+86 F 1|Contratar con la sociedad en operaciones ordinarias y de escasa relevancia|2,3,4
+87 F 6|Quien no tiene acciones, si los estatutos no exigen ser socio|2,3,5|¿Quién SÍ puede ser administrador?|No hace falta ser socio, salvo que lo digan los estatutos [212 LSC]. Las prohibiciones están en el artículo [213 LSC].
+88 F 5|Cese: solo con justa causa y si consta en el orden del día|1,3,4
+89 P ¿Qué diferencia a la cooptación de la representación proporcional?
++ En la cooptación elige el consejo; en la proporcional, los accionistas que agrupan acciones
+- En la cooptación elige la junta; en la proporcional, el consejo de administración
+- La cooptación existe en la SA y en la SL; la proporcional, solo en la SL
+- La cooptación dura todo el mandato; la proporcional, hasta la primera junta
+= La cooptación cubre una vacante hasta la primera junta [244 LSC]; la proporcional da puestos a quien reúne el capital dividido entre el número de consejeros [243 LSC]. Ninguna existe en la SL.
+q: cons
+90 F 1|Cargo retribuido, salvo que los estatutos digan que es gratuito|2,3,5
+91 F 3|Quórum en la SA: 1/3 de los vocales, presentes o representados|1,4,5
+92 F 2|Permanente: mayoría simple de los asistentes, con efecto inmediato|1,3,4
+93 F 3|La autorización o la ratificación de la junta exonera al administrador|1,2,4
+94 F 2|2.º La minoría del 1 %, desde el día siguiente al acuerdo|1,3,4
+95 F 3|La indemnización va siempre al socio o tercero que demanda|1,2,4
+96 F 4|Acta notarial y anuncio en la web, sin necesidad de inscripción|1,2,5
+97 F 1|Nuevas obligaciones: basta la mayoría de dos tercios de la junta|3,4,5
+98 F 8|Quién: solo los que votaron en contra y lo hicieron constar en acta|4,5,6
+99 F 4|Elevar el nominal con nuevas aportaciones en dinero exige solo la mayoría ordinaria|1,3,5
+100 F 5|No dinerarias: también hay derecho de preferencia|1,3,4
+101 F 1|Todos los créditos deben estar vencidos y ser exigibles|3,4,5
+102 F 4|Hace falta el consentimiento de todos si se eleva el nominal|1,2,3
+103 F 4|Capital autorizado: con cualquier clase de aportación y en 10 años como máximo|1,2,3
+104 F 3|El acuerdo se inscribe primero y la ejecución, un año después|1,2,4
+105 F 2|Plazo: ≥ 15 días desde el día de la junta|1,3,4
+106 F 3|SA: informe del auditor de la propia sociedad|1,2,4
+107 F 4|Modos: solo cabe amortizar acciones|1,2,3
+108 F 2|Puede servir para devolver aportaciones a los socios|1,3,4
+109 F 4|Los acreedores no pueden oponerse|1,2,3
+110 F 5|Efecto: la reducción se ejecuta igual y el acreedor solo puede reclamar daños|1,2,3
+111 F 1|Disolución: la sociedad pierde su personalidad ese mismo día|2,3,4
+112 F 4|Quórum por causa legal: el reforzado|1,2,3
+113 F 5|La declaración de concurso disuelve la sociedad de forma automática|1,2,4
+114 F 5|Pérdidas: patrimonio neto < 2/3 del capital|1,4,6|¿Cuál NO es una causa legal de disolución?|La causa es que el patrimonio neto baje de la mitad del capital [363 LSC]. Por debajo de 2/3, la SA debe reducir el capital si pasa un ejercicio sin recuperarse [327 LSC].
+115 F 5|Si no lo hacen: responden de todas las deudas, también de las anteriores a la causa|1,2,3
+116 F 2|Dejan de celebrarse juntas hasta la extinción|1,3,4
+117 F 4|Interventor (SA): lo piden accionistas con el 1 % para fiscalizar|1,2,3
+118 F 1|Inventario y balance en 6 meses, referidos al día de la extinción|2,3,4
+119 F 2|A partes iguales entre los socios, tengan lo que tengan|1,3,4
+120 P ¿Qué NO declaran los liquidadores en la escritura de extinción?
++ Que los acreedores cobrarán después de la inscripción
+- Que los socios han cobrado su cuota o está consignada
+- Que el balance final no se impugnó o la sentencia es firme
+- La relación de los socios y su cuota de liquidación
+= Los acreedores tienen que estar pagados, o sus créditos consignados, antes de extinguir la sociedad [395 LSC].
+121 F 3|El patrimonio contable puede ser inferior al capital|1,2,4
+122 F 3|Flexible: más normas imperativas que la SA|1,2,4
+123 F 2|Desembolso del 25 % al otorgar la escritura|1,3,4
+124 F 3|Sobrevenida sin inscribir en 6 meses: la sociedad se disuelve de pleno derecho|1,2,4
+125 F 1|SA y SL, con cualquier clase de aportación|2,3,4
+126 F 1|El informe de experto es obligatorio, como en la SA|2,4,6
+127 F 2|La asistencia a la junta se puede limitar a quien tenga el 5 % del capital|1,3,4
+128 F 6|2 meses sin respuesta: la venta queda prohibida|1,2,3
+129 F 4|Impedirla temporalmente: hasta 10 años sin derecho de separación|1,2,3
+130 F 3|Precio: valor nominal, aplazado a 5 años|1,2,4
+131 F 2|Quórum del 25 % en primera convocatoria, como en la SA|1,3,4
+132 F 3|Cargo de 6 años como máximo|2,4,5
+133 F 7|Administradores: indefinido frente a máximo 6 años|2,5,6
+134 P ¿Cuál es la finalidad del concurso?
++ Dar una respuesta ordenada a la insolvencia y conservar la actividad si es posible
+- Disolver cuanto antes la sociedad insolvente y cancelar su inscripción
+- Que cobre primero el acreedor que antes reclame
+- Sancionar a todo deudor que tenga pérdidas
+= La declaración no interrumpe la actividad del deudor [111 TRLC].
+135 F 5|Deber del deudor: pedirlo en 6 meses desde que deja de pagar|1,2,3
+136 F 1|Aprobación del convenio con los acreedores|2,3,4|¿Qué NO contiene el auto de declaración de concurso?|El convenio llega después y lo aprueba el juez [381 TRLC]. El contenido del auto está en el artículo [28 TRLC].
+137 F 1|Tres miembros: un abogado, un economista y un acreedor|3,4,5
+138 F 1|Interrumpe la actividad del deudor hasta que haya convenio|2,3,5
+139 F 2|Solo proceden si se prueba el fraude|1,3,4
+140 F 6|Se pagan al final, después de los créditos ordinarios|2,3,4
+141 F 2|El acreedor no tiene que hacer nada: el deudor comunica todos los créditos|1,3,4
+142 F 3|Ordinarios: cobran los últimos y no votan el convenio|1,2,4
+143 F 2|Quita, espera o ambas, sin límite de plazo y sin plan de pagos|1,3,4
+144 P Un convenio ofrece pagar todas las deudas completas en 2 años. ¿Qué mayoría necesita?
++ Más pasivo a favor que en contra
+- Más del 50 % del pasivo ordinario
+- El 65 % del pasivo ordinario
+- La unanimidad de los acreedores
+= Es la regla del pago íntegro en un plazo de hasta 3 años [376 TRLC].
+q: No es un quórum de junta: se calcula sobre el pasivo ordinario [376 TRLC].
+145 F 4|La doble contabilidad solo es culpable si la junta lo declara|2,3,5
+146 F 2|Inhabilitación de 1 a 5 años para administrar bienes ajenos|1,3,4

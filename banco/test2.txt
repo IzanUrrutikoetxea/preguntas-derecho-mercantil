@@ -1,0 +1,528 @@
+6.1|¿Qué son las acciones y las participaciones según la LSC?
++ Partes alícuotas, indivisibles y acumulables del capital
+- Partes iguales, divisibles y embargables del patrimonio neto
+- Créditos del socio contra la sociedad
+- Títulos que se representan siempre en papel
+= Artículo [90 LSC].
+6.2|Una SA tiene 100.000 € de capital, 10.000 acciones y 250.000 € de patrimonio neto. ¿Cuál es el valor real de cada acción?
++ 25 €
+- 10 €
+- 15 €
+- 35 €
+= Patrimonio neto entre número de acciones: 250.000 ÷ 10.000. El nominal es 10 €.
+6.2|Acciones con los mismos derechos, unas de 10 € y otras de 20 € de nominal. ¿Qué forman?
++ Dos series de una misma clase
+- Dos clases distintas
+- Una sola serie
+- Dos clases de una misma serie
+= La clase la da el contenido de derechos; la serie, el nominal [94 LSC].
+6.2|Una acción de 10 € de nominal se emite por 25 €. ¿Cuánto hay que pagar como mínimo al suscribirla?
++ 17,50 €
+- 6,25 €
+- 10 €
+- 25 €
+= La prima, 15 €, se paga íntegra [298 LSC]; del nominal basta un cuarto, 2,50 € [79 LSC].
+6.3|¿Cuál de estos derechos es político?
++ El de impugnar acuerdos
+- El dividendo
+- La cuota de liquidación
+- El de recibir la prima de emisión
+= Los políticos son asistencia, voto, impugnación e información [93 LSC].
+6.3|¿Qué acciones NO puede crear una SA?
++ Las que den derecho a un interés
+- Las que den un dividendo preferente
+- Las acciones sin voto
+- Las que tengan distinto nominal
+= Tampoco las que alteren la proporción entre nominal y voto o preferencia [96 LSC].
+6.3|Si hay beneficios distribuibles, ¿está obligada la sociedad a repartir el dividendo preferente?
++ Sí, salvo que los estatutos digan otra cosa
+- No, nunca
+- Solo si lo acuerda la junta por unanimidad
+- Solo si es acumulativo
+= Artículo [95 LSC].
+6.3|La junta acordó un dividendo y un socio no lo cobró. ¿Cuánto tiempo tiene para reclamarlo?
++ 5 años
+- 1 año
+- 4 años
+- 6 años
+= Prescriben a los 5 años las acciones entre socios y sociedad [947 CCom].
+6.3|Los beneficios distribuibles son 400.000 € y la junta reparte 60.000 €. ¿Se cumple el umbral que evita la separación por falta de dividendos?
++ No, harían falta al menos 100.000 €
+- Sí, porque se ha repartido algo
+- No, harían falta al menos 200.000 €
+- Sí, porque supera el 10 %
+= Hay que repartir al menos el 25 % [348bis LSC]. Además deben darse los demás requisitos: 5.º ejercicio, protesta en acta y 3 años con beneficios.
+q: ord
+6.3|¿Qué debe hacer el socio en la junta para poder separarse por falta de dividendos?
++ Hacer constar en el acta su protesta
+- Abandonar la reunión
+- Votar en blanco
+- Exigir la presencia de un notario
+= Es uno de los requisitos [348bis LSC].
+6.3|¿Cuándo no pueden los administradores negar la información pedida?
++ Cuando la apoya al menos el 25 % del capital
+- Cuando la pide cualquier socio por escrito
+- Cuando la pide el 1 % del capital
+- Cuando la pide un acreedor
+= Los estatutos pueden bajar ese porcentaje, siempre por encima del 5 % [197 LSC].
+6.3|Los administradores no contestan en plena junta a una pregunta. ¿Qué puede exigir el socio?
++ El cumplimiento y los daños, pero no impugnar la junta
+- La nulidad de la junta
+- El cese inmediato de los administradores presentes en la junta
+- La separación de la sociedad
+= Lo establece el apartado 5 del artículo [197 LSC].
+6.3|Capital de una SA: 1.000.000 €. ¿Cuál es el mínimo más alto que los estatutos pueden exigir para asistir a la junta?
++ Acciones por 1.000 €
+- Acciones por 10.000 €
+- Acciones por 50.000 €
+- Acciones por 100 €
+= El límite es el uno por mil del capital [179 LSC].
+6.4|¿Cuándo pueden ser al portador las acciones?
++ Cuando están totalmente desembolsadas y sin restricciones
+- Cuando llevan prestaciones accesorias
+- Cuando está pendiente la mitad del nominal
+- Cuando su transmisión está restringida en los estatutos
+= Son nominativas si falta desembolso, si hay restricciones, si llevan prestaciones accesorias o si lo exige una norma [113 LSC].
+6.4|¿Cómo se transmite una acción al portador?
++ Por la entrega del título
+- Por endoso inscrito en el Registro Mercantil
+- Por escritura pública
+- Por transferencia contable
+= Artículos [120 LSC] y [545 CCom].
+6.4|¿Qué forma de representación usan las sociedades cotizadas?
++ Anotaciones en cuenta
+- Títulos al portador
+- Resguardos provisionales
+- Títulos nominativos en papel
+= Se rigen por la normativa del mercado de valores [118 LSC].
+6.4|¿Quién firma los títulos de las acciones?
++ Un administrador, aunque sea de forma mecánica
+- El registrador mercantil, al inscribir la sociedad
+- Todos los accionistas
+- El auditor de cuentas
+= La firma mecánica exige un acta notarial inscrita [114 LSC].
+6.5|Los estatutos dicen: «la transmisión requiere autorización del consejo», sin más. ¿Es válida la cláusula?
++ No, porque no indica las causas para denegarla
+- Sí, porque la autorización siempre se puede exigir
+- No, porque solo puede autorizar la junta
+- Sí, si las acciones son al portador
+= La autorización solo cabe por causas previstas en los estatutos [123 LSC].
+6.5|Itziar pide autorización para vender sus acciones el 1 de marzo y nadie contesta. ¿Qué pasa el 1 de mayo?
++ Se entiende concedida
+- Se entiende denegada
+- Debe volver a pedirla
+- Decide el registrador mercantil
+= Son 2 meses de silencio positivo [123 LSC].
+6.5|Se introduce una restricción a la transmisión y Aitor votó en contra. ¿Cuánto tiempo queda libre de ella?
++ 3 meses desde la publicación en el BORME
+- 1 mes desde la junta
+- 6 meses desde la inscripción en el Registro Mercantil
+- Siempre
+= Artículo [123 LSC].
+q: ref
+6.6|¿Puede una SA suscribir sus propias acciones en un aumento de capital?
++ No, nunca
+- Sí, con autorización de la junta
+- Sí, hasta el 20 % del capital
+- Sí, si las paga con reservas
+= La adquisición originaria está prohibida siempre [134 LSC]: el capital sería ficticio.
+6.6|Una SA recibe por herencia un patrimonio con acciones suyas. ¿En cuánto tiempo debe venderlas?
++ En 3 años
+- En 1 año
+- En 5 años
+- No tiene que venderlas nunca
+= Salvo que se amorticen o que, sumadas a las que ya tiene, no pasen del 20 % del capital [145 LSC].
+6.6|¿Cuánto puede durar la autorización de la junta para comprar acciones propias?
++ 5 años como máximo
+- 18 meses como máximo
+- 1 año como máximo
+- 10 años como máximo
+= Artículo [146 LSC].
+q: ord
+7.1|¿Es el auditor un órgano social?
++ No, controla las cuentas desde fuera
+- Sí, es el tercer órgano necesario
+- Sí, pero solo en las cotizadas
+- No, es un miembro del consejo
+= Los órganos son la junta general [159 LSC] y el órgano de administración [209 LSC].
+7.1|Un socio votó en contra de un acuerdo válido. ¿Le obliga?
++ Sí, igual que a los ausentes
+- No, por haber votado en contra
+- Solo si lo ratifica después
+- Solo si tiene menos del 5 % del capital
+= Todos los socios quedan sometidos a los acuerdos [159 LSC].
+7.2|La sociedad quiere vender una nave que supone el 30 % de sus activos. ¿Quién decide?
++ La junta general
+- El consejero delegado
+- El auditor
+- El órgano de administración, sin más
+= Se presume activo esencial si la operación supera el 25 % de los activos del último balance [160 LSC].
+q: ord
+7.2|¿Qué puede acordar la junta aunque no conste en el orden del día?
++ La separación de un administrador
+- Un aumento de capital
+- Una modificación de estatutos
+- La fusión con otra sociedad
+= También el ejercicio de la acción social de responsabilidad [223 LSC] [238 LSC].
+q: ord
+7.3|La junta ordinaria se celebra en septiembre. ¿Es válida?
++ Sí, aunque esté fuera de plazo
+- No, porque pasaron los 6 primeros meses
+- Solo como junta universal
+- Solo si la convoca el registrador
+= La ley la salva expresamente [164 LSC].
+q: ord
+7.3|¿De qué se ocupa la junta ordinaria?
++ De la gestión, las cuentas del año anterior y el resultado
+- De las modificaciones de estatutos
+- De los asuntos que pida por escrito el 5 % del capital suscrito
+- De la disolución y la fusión
+= Puede tratar además otros asuntos si se cumplen sus requisitos [164 LSC].
+q: ord
+7.4|¿Qué porcentaje de capital puede pedir que se convoque una junta?
++ El 5 %
+- El 1 %
+- El 3 %
+- El 10 %
+= Se convoca para celebrarla en los 2 meses siguientes al requerimiento notarial [168 LSC].
+7.4|Los administradores no convocan la junta ordinaria en plazo. ¿Quién puede pedir la convocatoria al registrador?
++ Cualquier socio
+- Solo los socios con el 5 % del capital
+- Solo los acreedores
+- Solo el auditor
+= Artículo [169 LSC]. El 5 % hace falta para las demás juntas [168 LSC].
+7.4|¿Con cuánta antelación se convoca la junta en una SA?
++ Con un mes al menos
+- Con quince días al menos
+- Con dos meses al menos
+- Con diez días al menos
+= En la SL bastan 15 días [176 LSC].
+7.4|¿Cuánto tiempo debe pasar entre la primera y la segunda convocatoria?
++ Al menos 24 horas
+- Al menos 48 horas
+- Al menos 10 días
+- Al menos 1 hora
+= Artículo [177 LSC].
+q: mix
+7.4|La sociedad no tiene web. ¿Cómo se anuncia la convocatoria?
++ En el BORME y en un diario de gran circulación en la provincia
+- Solo en el BOE
+- Con un cartel en el domicilio social durante los 15 días anteriores
+- En el BORME y en el BOE
+= Los estatutos pueden sustituirlo por comunicación individual y escrita [173 LSC].
+7.4|Los cuatro socios coinciden en Biarritz y todos aceptan celebrar junta. ¿Es válida?
++ Sí, es una junta universal
+- No, porque está fuera de España
+- No, porque falta la convocatoria
+- Sí, pero solo para acuerdos ordinarios
+= Exige todo el capital y aceptación unánime; puede reunirse en cualquier lugar [178 LSC].
+q: uni
+7.4|Asiste el 99 % del capital, que acepta celebrar la junta sin convocatoria. ¿Hay junta universal?
++ No, falta el 1 % restante
+- Sí, supera el quórum reforzado
+- Sí, si se acepta por unanimidad de los presentes
+- No, porque hace falta notario
+= Debe estar presente o representado todo el capital [178 LSC].
+q: uni
+7.5|¿Quién preside la junta si los estatutos no dicen nada y hay consejo?
++ El presidente del consejo de administración
+- El accionista que tenga más capital desembolsado
+- El notario
+- El auditor
+= Y es secretario el del consejo; en su defecto, los que elijan los socios [191 LSC].
+7.6|¿Puede representar a un accionista en la junta alguien que no lo es?
++ Sí, salvo que los estatutos lo limiten
+- No, nunca
+- Solo si es administrador de la propia sociedad
+- Solo si es su cónyuge
+= Por escrito o a distancia y con carácter especial para cada junta [184 LSC].
+7.6|Una persona representa a cuatro accionistas. ¿Qué hay?
++ Una solicitud pública de representación
+- Un pacto parasocial
+- Una representación nula
+- Un sistema de representación proporcional
+= Se entiende que la hay cuando se representa a más de tres accionistas [186 LSC].
+7.7|Capital con voto: 1.000.000 €. En primera convocatoria asisten 200.000 € para aprobar las cuentas. ¿Se constituye la junta?
++ No, hacen falta al menos 250.000 €
+- Sí, porque hay más de un socio
+- No, hacen falta al menos 500.000 €
+- Sí, porque basta cualquier capital
+= El quórum ordinario es del 25 % en primera convocatoria [193 LSC].
+q: ord
+7.7|Se quiere modificar los estatutos. En primera convocatoria asiste el 45 % del capital con voto. ¿Qué pasa?
++ No hay quórum: hace falta al menos el 50 %
+- Hay quórum y basta la mayoría simple
+- Hay quórum y hacen falta 2/3
+- No hay quórum: hace falta al menos el 75 %
+= Es un acuerdo del artículo [194 LSC]. En segunda convocatoria bastaría el 25 %.
+q: ref
+7.7|Se modifican los estatutos en segunda convocatoria. Asisten 400.000 € de 1.000.000 € y votan a favor 250.000 €. ¿Se aprueba?
++ No, hacen falta 2/3 de los asistentes: 266.667 €
+- Sí, porque hay más votos a favor que en contra
+- Sí, porque es más de la mitad de los asistentes
+- No, porque no hay quórum
+= Si en segunda concurre entre el 25 % y el 50 %, se exigen dos tercios del capital presente [201 LSC].
+q: ref
+7.7|Se modifican los estatutos en primera convocatoria con 600.000 € asistentes de 1.000.000 €. ¿Cuántos votos hacen falta?
++ Más de 300.000 €
+- Más de 500.000 €
+- Al menos 400.000 €
+- Más de los que haya en contra
+= Si concurre más del 50 %, basta la mayoría absoluta de los asistentes [201 LSC].
+q: ref
+7.7|¿Qué quórum hace falta en segunda convocatoria para aprobar las cuentas?
++ Cualquiera
+- El 10 %
+- El 25 %
+- El 50 %
+= Salvo que los estatutos fijen uno, siempre inferior al de la primera [193 LSC].
+q: ord
+7.7|¿Qué acuerdo NO necesita quórum reforzado en la SA?
++ Nombrar a un administrador
+- Reducir el capital
+- Emitir obligaciones
+- Suprimir el derecho de preferencia
+= No está en la lista del artículo [194 LSC]; va con el quórum ordinario [193 LSC].
+q: ord
+7.7|En un acuerdo por mayoría simple, ¿cómo influyen las abstenciones?
++ No influyen: solo se comparan síes y noes
+- Se suman a los votos en contra al hacer el recuento
+- Se suman a los votos a favor
+- Obligan a repetir la votación
+= En la mayoría absoluta y en la de 2/3 sí pesan, porque se calcula sobre todo el capital presente [201 LSC].
+q: ord
+7.8|La junta no aprueba el acta al terminar. ¿Quién la aprueba y en qué plazo?
++ El presidente y dos interventores, en 15 días
+- El secretario, en 8 días
+- El consejo de administración, en el plazo de 1 mes
+- El registrador, en 10 días
+= Un interventor por la mayoría y otro por la minoría [202 LSC].
+7.8|¿Quién puede exigir que un notario levante acta de la junta de una SA?
++ Los socios con el 1 % del capital, con 5 días de antelación
+- Los socios con el 5 % del capital, con 1 mes de antelación
+- Cualquier socio, el mismo día
+- Los acreedores con créditos vencidos
+= En la SL hace falta el 5 % [203 LSC]. Si se pide, los acuerdos solo son eficaces si constan en ella.
+7.8|¿Qué diferencia al acta notarial del acta ordinaria?
++ No necesita aprobación
+- Solo vale para acuerdos unánimes
+- La paga quien la pide
+- La firman todos los asistentes
+= Se ejecuta desde su cierre y la paga la sociedad [203 LSC].
+7.8|¿Cuántos días hay para presentar en el Registro los acuerdos inscribibles?
++ 8 días
+- 5 días
+- 10 días
+- 15 días
+= Lo presenta el órgano de administración. No lo confundas con los 10 días para inscribir el nombramiento de administradores [215 LSC].
+7.9|¿Qué plazo hay para impugnar un acuerdo contrario a los estatutos?
++ 1 año
+- 3 meses
+- 4 años
+- No caduca
+= Artículo [205 LSC]. Solo los contrarios al orden público no caducan.
+7.9|Un socio con el 0,5 % quiere impugnar un acuerdo lesivo que no afecta al orden público. ¿Puede?
++ No, necesita al menos el 1 %, salvo que los estatutos lo bajen
+- Sí, puede cualquier socio
+- No, necesita al menos el 5 %
+- Sí, siempre que estuviera presente en la junta y votara en contra
+= Puede pedir el resarcimiento del daño [206 LSC].
+7.9|¿Contra quién se dirige la impugnación de un acuerdo de la junta?
++ Contra la sociedad
+- Contra los socios que votaron a favor
+- Contra los administradores
+- Contra el presidente de la junta
+= Artículo [206 LSC].
+7.9|¿Qué acuerdo puede impugnar cualquiera y sin plazo?
++ El que fija un objeto social delictivo
+- El que aprueba unas cuentas discutidas
+- El que cambia la denominación
+- El que nombra a un consejero sin experiencia
+= Es contrario al orden público [205 LSC] [206 LSC].
+8.1|¿Qué dos funciones tiene el órgano de administración?
++ Gestión y representación
+- Gestión y auditoría
+- Representación y aprobación de cuentas
+- Asesoramiento y control de la junta
+= Artículo [209 LSC].
+8.2|Una SA confía la administración conjunta a tres personas. ¿Qué debe hacer?
++ Formar un consejo de administración
+- Actuar con dos firmas cualesquiera
+- Nombrar un administrador único
+- Repartir las funciones en los estatutos
+= Con dos actúan mancomunadamente; con más de dos forman consejo [210 LSC].
+8.2|Los estatutos exigen autorización del consejo para gastos de más de 100.000 €. El delegado firma por 300.000 € con un proveedor de buena fe. ¿Queda obligada la SA?
++ Sí, el límite es ineficaz frente a terceros
+- No, porque el límite estaba inscrito en el Registro Mercantil
+- No, salvo que la junta lo ratifique
+- Solo hasta 100.000 €
+= Vale aunque esté inscrito [234 LSC]. La sociedad puede exigirle responsabilidad a él.
+8.2|Hay dos administradores solidarios que se reparten las tareas por acuerdo interno. ¿Afecta ese reparto a terceros?
++ No, tiene alcance interno
+- Sí, si se publica en la web
+- Sí, siempre
+- Solo si el tercero es un socio
+= Cada uno representa a la sociedad por sí solo [233 LSC].
+8.2|Una sociedad es administradora de otra. ¿Cómo ejerce el cargo?
++ Por medio de una sola persona física que ella designa
+- Por medio de todo su consejo de administración, reunido en sesión
+- Por medio de dos representantes mancomunados
+- No puede ser administradora
+= Artículo [212bis LSC].
+8.3|El consejo abre una filial tras estudios de mercado y un debate documentado, y fracasa. ¿Responden los consejeros?
++ No, está protegido por la discrecionalidad empresarial
+- Sí, porque causaron una pérdida al patrimonio de la sociedad
+- Sí, salvo que la junta lo autorizara
+- No, porque los consejeros nunca responden
+= Actuaron de buena fe, sin interés personal, con información y con un procedimiento adecuado [226 LSC].
+8.3|Una consejera vota la adjudicación de un contrato a la empresa de su hermano. ¿Qué deber infringe?
++ El de lealtad
+- El de diligencia
+- El de asistencia
+- Ninguno, si el precio es de mercado
+= Debía abstenerse [228 LSC]. Indemniza el daño y devuelve el enriquecimiento injusto [227 LSC].
+8.3|¿Quién puede dispensar a un administrador de la prohibición de recibir una ventaja de un tercero?
++ La junta general
+- El presidente del consejo
+- El auditor
+- El consejero delegado
+= También decide la junta en transacciones de más del 10 % de los activos [230 LSC].
+q: ord
+8.3|¿Hasta cuándo dura el deber de secreto del administrador?
++ Sigue después de cesar en el cargo
+- Hasta que cesa en el cargo
+- Hasta 1 año después de cesar
+- Hasta que se aprueban las cuentas
+= Es una de las obligaciones básicas de lealtad [228 LSC].
+8.4|¿Quién puede ser administrador de una SA?
++ Un menor emancipado
+- Un menor no emancipado
+- Un inhabilitado por concurso culpable
+- Un juez en activo
+= La prohibición solo alcanza a los menores no emancipados [213 LSC].
+8.4|¿Hace falta ser socio para ser administrador?
++ No, salvo que lo exijan los estatutos
+- Sí, siempre
+- Sí, en la SL
+- No, y los estatutos no pueden exigirlo
+= Artículo [212 LSC].
+8.5|¿Cuánto puede durar como máximo el cargo de administrador en una SA?
++ 6 años, con reelección posible
+- 4 años, sin reelección
+- 5 años, con reelección posible
+- Tiempo indefinido
+= Igual para todos [221 LSC]. En la SL es indefinido, salvo estatutos.
+8.5|¿Desde cuándo surte efecto el nombramiento de un administrador?
++ Desde que lo acepta
+- Desde que se inscribe
+- Desde que lo acuerda la junta
+- Desde que se publica en el BORME
+= Artículo [214 LSC]. Se presenta a inscripción en 10 días [215 LSC].
+q: ord
+8.5|En una junta sobre las cuentas, un socio propone cesar al administrador, y no estaba en el orden del día. ¿Se puede?
++ Sí, en cualquier momento
+- No, hay que convocar otra junta
+- Sí, pero solo con justa causa
+- No, salvo que lo apoye el 25 %
+= Artículo [223 LSC].
+q: ord
+8.5|Capital de 1.000.000 € y consejo de 5 miembros. Un grupo reúne 400.000 €. ¿Cuántos consejeros designa por el sistema proporcional?
++ 2
+- 1
+- 3
+- 4
+= Cada 200.000 € dan un puesto (capital entre número de consejeros) [243 LSC].
+8.5|Un consejero dimite y no hay suplente. ¿Quién puede cubrir la vacante hasta la primera junta?
++ El consejo, eligiendo entre los accionistas
+- El presidente, eligiendo a cualquiera
+- El registrador mercantil, a petición de cualquier socio
+- Los acreedores
+= Es la cooptación, propia de la SA [244 LSC].
+q: cons
+8.5|Los estatutos no dicen nada sobre la retribución. ¿Cobran los administradores?
++ No, el cargo es gratuito
+- Sí, lo que fije el consejo
+- Sí, el salario mínimo
+- Sí, el 10 % de los beneficios
+= Hace falta que los estatutos fijen el sistema [217 LSC].
+8.5|En una SA, ¿qué hay que cubrir antes de pagar a los administradores con beneficios?
++ Las reservas y un dividendo del 4 % a los accionistas
+- Solo la reserva legal
+- Las deudas que venzan durante todo el ejercicio siguiente
+- Un dividendo del 25 % a los accionistas
+= Artículo [218 LSC]. En la SL el límite es el 10 % de los beneficios repartibles.
+8.6|Un consejo de una SA tiene 9 miembros. ¿Cuántos deben concurrir para constituirse?
++ 5
+- 3
+- 6
+- 9
+= La mayoría de los vocales, presentes o representados [247 LSC].
+q: cons
+8.6|El presidente no convoca el consejo sin causa justificada. ¿Quién puede hacerlo?
++ Un tercio de los consejeros
+- Cualquier consejero
+- La mitad de los consejeros
+- El 5 % del capital
+= Si el presidente no convoca en 1 mes [246 LSC].
+8.6|¿Qué voto hace falta para nombrar a un consejero delegado con delegación permanente?
++ Dos tercios de los componentes del consejo
+- Mayoría absoluta de los consejeros asistentes a la sesión
+- Unanimidad del consejo
+- Mayoría simple de la junta
+= Y no surte efecto hasta que se inscribe [249 LSC].
+q: Se cuenta sobre todos los componentes del consejo, no sobre los asistentes [249 LSC].
+8.6|¿Qué facultad NO puede delegar el consejo?
++ Formular las cuentas anuales
+- Contratar a un proveedor
+- Firmar un alquiler
+- Gestionar los cobros
+= La lista de facultades indelegables está en el artículo [249bis LSC].
+8.6|¿Cuántos miembros puede tener como máximo el consejo de una SL?
++ 12
+- 3
+- 9
+- 15
+= El mínimo es 3 en los dos tipos de sociedad [242 LSC].
+8.7|La junta autorizó un acto del administrador que dañó a la sociedad. ¿Queda exonerado?
++ No, la autorización de la junta no exonera
+- Sí, porque la junta es soberana
+- Sí, si votó a favor más del 50 %
+- No, salvo que la junta lo ratifique después
+= Tampoco exonera la ratificación [236 LSC].
+8.7|El administrador vende maquinaria de la sociedad a un amigo por la mitad de su valor. ¿Qué acción procede?
++ La acción social, porque el daño es de la sociedad
+- La acción individual de cada socio, porque todos pierden valor
+- La acción de impugnación de acuerdos
+- La acción rescisoria del concurso
+= El daño recae en el patrimonio social [238 LSC].
+q: ord
+8.7|Un inversor compra acciones engañado por unas cuentas falseadas por el administrador. ¿Qué acción tiene?
++ La acción individual
+- La acción social
+- La acción de nulidad de la sociedad
+- Ninguna, porque no era socio
+= El daño es propio y directo [241 LSC]. La indemnización va a su patrimonio.
+8.7|La junta acordó demandar al administrador, pero la sociedad no lo hace. ¿Cuándo puede actuar la minoría del 5 %?
++ Pasado 1 mes desde el acuerdo
+- Pasados 6 meses desde el acuerdo
+- Pasado 1 año desde el daño
+- Nunca, solo puede la sociedad
+= También si los administradores no convocan la junta pedida o si el acuerdo fue contrario [239 LSC].
+8.7|¿Cuándo pueden ejercer los acreedores la acción social?
++ Si no la ejercen la sociedad ni los socios y el patrimonio es insuficiente
+- En cualquier momento, aunque la sociedad pueda pagar todas sus deudas
+- Solo si tienen el 5 % de los créditos
+- Solo si la junta los autoriza por mayoría absoluta
+= Es una legitimación subsidiaria [240 LSC].
+8.7|¿En cuánto tiempo prescriben la acción social y la individual?
++ En 4 años
+- En 1 año
+- En 5 años
+- En 10 años
+= Desde que pudieron ejercitarse [241bis LSC].
+8.7|Un consejero no participó en el acuerdo lesivo, pero lo conocía y no hizo nada. ¿Responde?
++ Sí, solidariamente
+- No, porque no votó
+- No, porque solo responde el presidente
+- Sí, pero solo de su parte
+= Para librarse tendría que desconocerlo, haber intentado evitar el daño o haberse opuesto expresamente [237 LSC].

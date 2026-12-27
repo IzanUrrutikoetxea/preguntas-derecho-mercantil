@@ -1,0 +1,666 @@
+9.1|¿Qué documentos preparan los administradores de una SA para proponer una modificación de estatutos?
++ El texto íntegro y un informe escrito que la justifique
+- El texto íntegro y un informe de auditoría
+- Un informe de experto independiente y un balance
+- Solo el orden del día de la junta
+= Artículo [286 LSC].
+9.1|¿Qué derecho debe mencionar el anuncio de la junta que modifica los estatutos?
++ El de todos los socios a examinar el texto y el informe o a pedir su envío gratuito
+- El de los socios con el 5 % del capital a vetar la propuesta antes de la reunión
+- El de los acreedores a oponerse
+- El de los socios ausentes a votar en los 15 días siguientes
+= Artículo [287 LSC].
+9.1|Asiste a la primera convocatoria el 60 % del capital con voto para cambiar la denominación. ¿Qué mayoría hace falta?
++ Mayoría absoluta de los asistentes
+- Dos tercios de los asistentes
+- Mayoría simple
+- Unanimidad
+= Con más del 50 % de asistencia basta la mayoría absoluta [201 LSC].
+q: ref
+9.2|La junta quiere imponer nuevas obligaciones a los socios. ¿Qué hace falta además del acuerdo?
++ El consentimiento de los afectados
+- La autorización del registrador
+- Un informe de experto
+- El acuerdo del 75 % del capital
+= Ni el quórum ni la mayoría bastan [291 LSC].
+q: ref
+9.2|Una modificación lesiona los derechos de las acciones de la clase B. ¿Qué se exige?
++ El acuerdo de la junta y el de la mayoría de las acciones de la clase B
+- Solo el acuerdo de la junta por dos tercios
+- El consentimiento individual de cada socio de la clase B
+- La unanimidad de los accionistas presentes en la junta que lo acuerda
+= Si hay varias clases afectadas, un acuerdo separado por cada una [293 LSC].
+q: ref
+9.2|Una SA de muebles pasa a la promoción inmobiliaria. Garazi votó en contra y Mikel no asistió. ¿Quién puede separarse?
++ Los dos
+- Solo Garazi
+- Solo Mikel
+- Ninguno
+= Pueden separarse los que no votaron a favor de sustituir el objeto [346 LSC].
+q: ref
+9.2|¿Qué acuerdo NO da derecho de separación por ley?
++ El cambio de denominación
+- La prórroga de la sociedad
+- La reactivación de la sociedad
+- La sustitución del objeto social
+= Las causas legales están en el artículo [346 LSC].
+9.3|Se aumenta el capital elevando el nominal con nuevas aportaciones en dinero. ¿Qué hace falta además de los requisitos de la modificación de estatutos?
++ El consentimiento de todos los accionistas
+- El consentimiento de los acreedores anteriores al acuerdo
+- Un informe de experto independiente
+- La autorización de la CNMV
+= Obliga a todos a poner más dinero. No hace falta si se hace íntegramente con beneficios o reservas [296 LSC].
+q: ref
+9.3|Capital de 1.000.000 € con 25.000 € pendientes de desembolso. ¿Se puede aumentar con aportaciones dinerarias?
++ Sí, porque lo pendiente no supera el 3 % del capital
+- No, porque hay que desembolsar todo antes
+- Sí, porque lo pendiente no supera el 10 % del capital
+- No, porque lo pendiente supera el 2 % del capital
+= Se tolera un pendiente de hasta 30.000 € [299 LSC].
+q: ref
+9.3|Un proveedor tiene créditos por 400.000 € contra una SA, de los que 80.000 € están vencidos. ¿Se pueden compensar los 400.000 € para aumentar capital?
++ No, deben estar vencidos y ser exigibles al menos 100.000 €
+- Sí, porque hay una parte vencida
+- No, deben estar vencidos y ser exigibles los 400.000 €
+- Sí, si lo aprueba la junta por unanimidad
+= Hace falta al menos el 25 % líquido, vencido y exigible, y que el resto venza en 5 años como máximo [301 LSC].
+q: ref
+9.3|Una SA con 500.000 € de capital y 90.000 € de reserva legal quiere subirlo a 600.000 € con reservas. ¿Cuánta reserva legal puede usar?
++ 30.000 €
+- 40.000 €
+- 60.000 €
+- 90.000 €
+= Solo lo que exceda del 10 % del capital ya aumentado: 90.000 − 60.000 [303 LSC].
+q: ref
+9.3|¿Qué antigüedad máxima puede tener el balance de un aumento con cargo a reservas?
++ 6 meses
+- 3 meses
+- 9 meses
+- 1 año
+= Aprobado por la junta y verificado por un auditor [303 LSC].
+q: ref
+9.3|Con un capital de 2.000.000 €, la junta autoriza a los administradores a aumentarlo. ¿Hasta cuánto pueden aumentar y en qué plazo?
++ Hasta 1.000.000 € en 5 años
+- Hasta 2.000.000 € en 5 años
+- Hasta 1.000.000 € en 1 año
+- Hasta 500.000 € en 10 años
+= El capital autorizado llega a la mitad del capital y solo con aportaciones dinerarias [297 LSC].
+q: ref
+9.3|La junta acuerda un aumento y delega fijar la fecha. ¿Qué plazo máximo tienen los administradores?
++ 1 año
+- 6 meses
+- 3 años
+- 5 años
+= Salvo en la conversión de obligaciones [297 LSC]. Los 5 años son los del capital autorizado.
+q: ref
+9.3|No se suscribe todo el aumento y el acuerdo no preveía ese caso. ¿Qué pasa?
++ El aumento queda sin efecto
+- El capital aumenta en lo suscrito
+- Los administradores suscriben el resto
+- El resto se paga con reservas
+= Solo aumenta en lo suscrito si así se previó [311 LSC].
+9.3|¿Cómo se inscriben el acuerdo de aumento y su ejecución?
++ A la vez
+- Primero el acuerdo y al año la ejecución
+- Solo se inscribe la ejecución
+- Solo se inscribe el acuerdo
+= Artículo [315 LSC].
+9.4|Hay 10.000 acciones y se emiten 2.000 nuevas con aportación dineraria. Un socio tiene 500. ¿Cuántas puede suscribir con preferencia?
++ 100
+- 50
+- 250
+- 500
+= En proporción a lo que tiene: 500 ÷ 10.000 × 2.000 [304 LSC].
+9.4|¿En qué aumento hay derecho de suscripción preferente?
++ En uno con aportaciones dinerarias
+- En uno por absorción de otra sociedad
+- En uno por conversión de obligaciones
+- En uno con la aportación de un inmueble
+= Artículo [304 LSC].
+9.4|¿Cuál es el plazo mínimo para ejercer la preferencia?
++ 1 mes
+- 15 días
+- 2 meses
+- 3 meses
+= Desde el anuncio en el BORME [305 LSC].
+9.4|¿Qué informes exige excluir el derecho de preferencia en una SA?
++ El de los administradores y el de un experto distinto del auditor
+- El del auditor de la sociedad y el de la Comisión Nacional del Mercado de Valores
+- Solo el de los administradores
+- El del registrador mercantil
+= Artículo [308 LSC].
+q: ref23
+9.4|Un socio no quiere ejercer su derecho de preferencia. ¿Puede venderlo?
++ Sí, en las mismas condiciones que las acciones
+- No, es personal e intransmisible
+- Sí, pero solo a otro socio de su misma clase de acciones
+- Solo con autorización de la junta
+= Artículo [306 LSC].
+9.5|¿Cuándo está obligada una SA a reducir su capital?
++ Si el patrimonio neto baja de 2/3 del capital y pasa un ejercicio sin recuperarse
+- Si el patrimonio neto baja de la mitad del capital en cualquier momento
+- Si tiene pérdidas dos años seguidos
+- Si el patrimonio neto baja del capital durante un mes
+= Por debajo de la mitad hay causa de disolución [363 LSC]; la reducción obligatoria está en el artículo [327 LSC].
+q: ref
+9.5|Una SA quiere reducir capital por pérdidas y tiene reservas voluntarias. ¿Puede?
++ No, primero debe aplicar las reservas
+- Sí, si lo aprueba la junta por dos tercios
+- Sí, si devuelve aportaciones
+- No, salvo que lo autorice el juez
+= Tampoco si la reserva legal excede del 10 % del capital tras reducir [322 LSC].
+q: ref
+9.5|Tras reducir el capital por pérdidas, ¿cuándo se pueden repartir dividendos?
++ Cuando la reserva legal alcance el 10 % del nuevo capital
+- En cuanto haya beneficios
+- Pasados 5 años
+- Cuando la reserva legal alcance el 20 % del nuevo capital
+= Artículo [326 LSC].
+9.5|¿En qué reducción pueden oponerse los acreedores?
++ En la que devuelve aportaciones a los socios
+- En la que compensa pérdidas
+- En la que dota la reserva legal
+- En la que se hace con cargo a reservas libres
+= Solo cuando sale patrimonio de la sociedad [334 LSC] [335 LSC].
+9.5|¿Qué crédito permite oponerse a una reducción?
++ Uno anterior al último anuncio, no vencido y sin garantía
+- Uno ya vencido
+- Uno anterior al último anuncio y garantizado con hipoteca suficiente
+- Uno nacido después del último anuncio
+= Artículo [334 LSC].
+9.5|Un acreedor se opone a la reducción. ¿Qué debe hacer la sociedad para ejecutarla?
++ Darle garantía o una fianza solidaria de una entidad de crédito
+- Esperar 1 año
+- Pagarle el crédito con un recargo del doble de los intereses
+- Pedir la autorización del registrador mercantil
+= Artículo [337 LSC].
+9.5|Una reducción devuelve aportaciones solo a algunos accionistas de una SA. ¿Qué hace falta?
++ El acuerdo separado de la mayoría de los accionistas interesados
+- El consentimiento individual de cada accionista, en escritura pública
+- Solo el acuerdo ordinario de la junta
+- La unanimidad de los acreedores
+= El consentimiento individual es el requisito de la SL [329 LSC] [293 LSC].
+q: ref
+9.5|¿Cómo se reparte lo que se devuelve en una reducción de capital?
++ A prorrata del valor desembolsado, salvo acuerdo unánime
+- A partes iguales entre los socios, sea cual sea su aportación
+- Según la antigüedad de cada socio
+- Como decida la mayoría simple
+= Artículo [330 LSC].
+q: Para apartarse de la prorrata no basta ningún quórum ni mayoría: hace falta unanimidad [330 LSC].
+10.1|Una sociedad está disuelta y en liquidación. ¿Tiene personalidad jurídica?
++ Sí, hasta la inscripción de la extinción
+- No, la perdió al acordarse la disolución en la junta
+- Solo si sigue vendiendo
+- Solo si lo autoriza el juez
+= Conserva la personalidad y añade «en liquidación» a su nombre [371 LSC].
+10.1|¿En qué orden se suceden las fases del fin de una sociedad?
++ Disolución, liquidación y extinción
+- Liquidación, disolución y extinción
+- Extinción, liquidación y disolución
+- Disolución, extinción y liquidación
+= La disolución abre la liquidación [371 LSC]; la extinción llega con la inscripción [396 LSC].
+10.2|La junta de una SA quiere disolverla sin que haya ninguna causa. ¿Qué quórum necesita en primera convocatoria?
++ El 50 % del capital con voto
+- El 25 % del capital con voto
+- Cualquiera
+- El 100 % del capital con voto
+= Se acuerda con los requisitos de la modificación de estatutos [368 LSC].
+q: ref
+10.2|Hay una causa legal de disolución en una SA. ¿Qué quórum necesita el acuerdo en primera convocatoria?
++ El 25 % del capital con voto
+- El 50 % del capital con voto
+- Dos tercios del capital con voto
+- La mitad de los socios
+= Con causa legal, la ley lo facilita: quórum ordinario [364 LSC] [193 LSC].
+q: ord
+10.2|Una SA con 120.000 € de capital tiene un patrimonio neto de 55.000 €. ¿Qué ocurre?
++ Hay causa legal de disolución
+- Está disuelta de pleno derecho
+- No pasa nada mientras pague sus deudas
+- Debe declararse en concurso
+= El patrimonio neto es inferior a la mitad del capital (60.000 €). Se evita aumentándolo o reduciéndolo lo suficiente [363 LSC].
+q: ord
+10.2|El plazo de duración de los estatutos vence sin prórroga inscrita. ¿Qué pasa?
++ La sociedad se disuelve automáticamente
+- La junta debe acordar la disolución
+- Se prorroga un año
+- La disuelve el juez a petición de un socio
+= Es disolución de pleno derecho; la hace constar el registrador [360 LSC].
+q: No hace falta acuerdo de la junta, así que no hay quórum [360 LSC].
+10.2|¿Qué efecto tiene la declaración de concurso sobre la sociedad?
++ Por sí sola no la disuelve
+- La disuelve de pleno derecho
+- La extingue de inmediato
+- Obliga a la junta a disolverla en 2 meses
+= La disuelve la apertura de la fase de liquidación del concurso [361 LSC].
+10.2|¿Cuándo se entiende que hay cese de la actividad?
++ Tras más de 1 año de inactividad
+- Tras más de 3 meses de inactividad
+- Tras más de 6 meses de inactividad
+- Tras más de 2 años de inactividad
+= Es una causa legal de disolución [363 LSC].
+10.2|Dos socios al 50 % están enfrentados y la junta nunca alcanza acuerdos. ¿Qué causa de disolución es?
++ La paralización de los órganos sociales
+- La conclusión de la empresa
+- El cese de la actividad
+- La imposibilidad de conseguir el fin social
+= Artículo [363 LSC].
+q: ord
+10.3|Las cuentas muestran una causa de disolución. ¿Qué plazo tienen los administradores para convocar la junta?
++ 2 meses
+- 1 mes
+- 3 meses
+- 6 meses
+= Artículo [365 LSC].
+10.3|Nerea, administradora, no convoca la junta y cinco meses después la sociedad compra madera a crédito. ¿Quién responde de esa deuda?
++ La sociedad y Nerea, solidariamente
+- Solo la sociedad
+- Los socios, en proporción a su capital
+- Solo Nerea
+= Responde de las deudas posteriores a la causa de disolución [367 LSC].
+10.3|Se discute si una deuda es anterior a la causa de disolución. ¿Quién debe probarlo?
++ Los administradores
+- El acreedor
+- El registrador
+- La junta general
+= Las deudas reclamadas se presumen posteriores [367 LSC].
+10.3|La junta vota en contra de disolver pese a la causa legal. ¿Qué deben hacer los administradores?
++ Pedir la disolución judicial en 2 meses
+- Acatar el acuerdo y seguir con la actividad
+- Dimitir en 10 días
+- Volver a convocar la junta en 1 año
+= Los 2 meses se cuentan desde el día de la junta [367 LSC].
+10.4|Los estatutos callan y la junta no nombra liquidadores. ¿Quién liquida?
++ Los antiguos administradores
+- El registrador mercantil
+- Los socios mayoritarios
+- El auditor de cuentas
+= Quedan convertidos en liquidadores [376 LSC].
+10.4|¿Quién puede pedir un interventor que fiscalice la liquidación de una SA?
++ Los accionistas con el 5 % del capital
+- Cualquier accionista
+- Los accionistas con el 10 % del capital
+- Los accionistas con el 1 % del capital
+= Lo piden al letrado de la Administración de Justicia o al registrador [381 LSC].
+10.5|¿En qué plazo formulan los liquidadores el inventario y el balance iniciales?
++ En 3 meses desde la apertura de la liquidación
+- En 1 mes desde la disolución
+- En 6 meses desde la apertura de la liquidación
+- Al terminar la liquidación
+= Con referencia al día de la disolución [383 LSC].
+10.5|Queda un crédito sin vencer. ¿Se puede pagar ya la cuota a los socios?
++ Sí, si antes se consigna su importe en una entidad de crédito
+- No, hay que esperar siempre al vencimiento
+- Sí, porque aún no es exigible
+- Sí, si todos los socios lo aprueban en la junta de liquidación
+= Artículo [391 LSC].
+10.5|Aitor desembolsó 10.000 € y Leire 2.500 €, con el mismo nominal. Quedan 30.000 € para repartir. ¿Cuánto recibe Aitor?
++ 18.750 €
+- 15.000 €
+- 22.500 €
+- 24.000 €
+= Primero se le devuelve el exceso (7.500 €); los 22.500 € restantes se reparten a medias [392 LSC].
+10.5|Aparece una deuda después de cancelar los asientos. ¿Quién responde?
++ Los antiguos socios, hasta lo que recibieron como cuota
+- Nadie, porque la sociedad ya no existe
+- Los antiguos administradores, con todo su patrimonio
+- El Registro Mercantil
+= Responden solidariamente, sin perjuicio de la responsabilidad de los liquidadores [399 LSC].
+10.6|¿Cuándo no se puede reactivar una sociedad disuelta?
++ Cuando se disolvió de pleno derecho
+- Cuando un socio vota en contra
+- Cuando se disolvió por acuerdo de la junta
+- Cuando tiene deudas pendientes
+= Tampoco si ha empezado el pago de la cuota de liquidación [370 LSC].
+q: ref
+10.6|¿Quién otorga la escritura de extinción?
++ Los liquidadores
+- Los socios fundadores
+- El registrador
+- Los administradores
+= Los administradores cesaron al abrirse la liquidación [374 LSC] [395 LSC].
+11.1|¿Por qué se dice que la SL es una sociedad cerrada?
++ Porque se limita la transmisión de participaciones
+- Porque no se inscribe en el Registro Mercantil
+- Porque no admite más de 12 socios
+- Porque sus cuentas son secretas
+= Los estatutos no pueden hacerla prácticamente libre [108 LSC].
+11.2|¿Puede cotizar en Bolsa una SL?
++ No, porque sus participaciones no son valores
+- Sí, si supera los 60.000 € de capital
+- Sí, si representa las participaciones con anotaciones en cuenta
+- Solo si lo autoriza la CNMV
+= No se pueden representar con títulos ni con anotaciones [92 LSC].
+11.2|Una SL con 500 € de capital se liquida y faltan 4.000 € para pagar a los acreedores. ¿De cuánto responden los socios?
++ De 2.500 €, solidariamente
+- De 4.000 €, solidariamente
+- De 500 €
+- De nada
+= Responden de la diferencia entre 3.000 € y el capital suscrito [4 LSC].
+11.2|Una SL de 1.000 € de capital gana 10.000 € el primer año. ¿Cuánto debe destinar a la reserva legal?
++ 2.000 €
+- 1.000 €
+- 3.000 €
+- 10.000 €
+= El 20 % del beneficio hasta que reserva y capital sumen 3.000 € [4 LSC].
+11.2|¿Cuánto hay que desembolsar al constituir una SL?
++ El 100 % de las participaciones
+- El 25 % de cada participación
+- El 50 % del capital
+- Nada hasta el primer año
+= Artículo [78 LSC].
+11.3|¿Se puede constituir una SL íntegramente en línea si un socio aporta un local?
++ No, porque es una aportación no dineraria
+- Sí, con un informe de experto
+- Sí, si el local está inscrito
+- No, porque la SL siempre exige ir al notario
+= Artículo [22bis LSC].
+11.3|¿Qué plazo de inscripción tiene una SL constituida en línea con modelos estándar?
++ 6 horas hábiles
+- 24 horas hábiles
+- 5 días laborables
+- 15 días laborables
+= Los 5 días laborables son para los demás casos [40quater LSC].
+11.3|¿Admite la SL la fundación sucesiva?
++ No, es exclusiva de la SA
+- Sí, si supera los 3.000 € de capital
+- Sí, con autorización de la CNMV
+- Solo en línea
+= La fundación sucesiva supone suscripción pública de acciones [19 LSC] [41 LSC].
+11.3|Un socio compra todas las participaciones y no inscribe la unipersonalidad en 6 meses. ¿Qué consecuencia tiene?
++ Responde personalmente de las deudas de ese periodo
+- La sociedad se disuelve
+- La compra es nula y las participaciones se devuelven
+- Paga una multa del 20 % del capital
+= De forma personal, ilimitada y solidaria [14 LSC].
+11.3|¿Cómo toma el socio único las decisiones de la junta?
++ Las consigna en acta, bajo su firma o la de su representante
+- Las comunica verbalmente al administrador, que las ejecuta
+- Las publica en el BORME
+- Necesita el visto bueno del registrador
+= Ejerce las competencias de la junta general [15 LSC].
+q: No hay quórum ni mayoría: decide el socio único [15 LSC].
+11.4|Un socio sin mandato contrata en nombre de una SL aún no inscrita. ¿Quién responde?
++ Él, salvo que la SL lo acepte en 3 meses desde la inscripción
+- La SL, desde el primer día
+- Todos los socios, de forma ilimitada, aunque no lo conocieran
+- Nadie, hasta que se inscriba
+= Las reglas de la sociedad en formación son comunes a la SA y la SL [36 LSC] [38 LSC].
+11.5|Unai aporta a una SL una furgoneta valorada en 15.000 € que vale 9.000 €. ¿Quién responde de la diferencia ante un acreedor?
++ Todos los fundadores, solidariamente
+- Solo Unai
+- El experto independiente
+- Nadie, porque la escritura la aceptó
+= Responden de la realidad y del valor [73 LSC]. Se habrían librado con una valoración pericial [76 LSC].
+11.5|¿Cuándo prescribe la responsabilidad por las aportaciones no dinerarias en la SL?
++ A los 5 años
+- A los 3 años
+- A los 4 años
+- A los 10 años
+= Artículo [75 LSC]. Los 4 años son los del experto en la SA [68 LSC].
+11.6|¿Pueden los estatutos de una SL exigir un mínimo de participaciones para asistir a la junta?
++ No, nunca
+- Sí, hasta el uno por mil
+- Sí, hasta el 1 %
+- Sí, hasta el 5 %
+= Ese límite solo existe en la SA [179 LSC].
+11.7|Los estatutos callan. ¿A quién puede vender libremente un socio de una SL?
++ A su hija
+- A un amigo
+- A un proveedor
+- A un competidor
+= Es libre entre socios, a cónyuge, ascendientes y descendientes, y a sociedades del grupo [107 LSC].
+11.7|Ane quiere vender a un tercero y la junta se niega. ¿Qué debe hacer la SL para denegarlo?
++ Comunicarle por notario quién compra todas las participaciones
+- Comunicarle por escrito los motivos en el plazo de un mes
+- Pedir autorización al juez
+- Pagarle una indemnización por el valor de las participaciones
+= Artículo [107 LSC].
+q: sl
+11.7|Un socio comunica que quiere vender y la SL no contesta. ¿Cuándo puede vender al tercero?
++ A los 3 meses
+- Al mes
+- A los 2 meses
+- A los 6 meses
+= Artículo [107 LSC]. Los 2 meses son los de las acciones de la SA [123 LSC].
+11.7|Los estatutos de una SL declaran libre toda transmisión. ¿Es válida la cláusula?
++ No, es nula
+- Sí, si la aprueban todos los socios
+- Sí, durante 5 años
+- Sí, si el capital supera 3.000 €
+= Son nulas las cláusulas que hacen prácticamente libre la transmisión inter vivos [108 LSC].
+11.7|¿Durante cuánto tiempo pueden los estatutos de una SL impedir la transmisión sin dar derecho de separación?
++ 5 años como máximo
+- 2 años como máximo
+- 10 años como máximo
+- Sin límite
+= Desde la constitución o desde la escritura del aumento [108 LSC].
+11.7|Muere un socio de una SL y los estatutos no dicen nada. ¿Qué pasa con sus participaciones?
++ El heredero adquiere la condición de socio
+- Las compra obligatoriamente la sociedad
+- Se amortizan
+- Se reparten entre los demás socios
+= Los estatutos pueden dar un derecho de adquisición a los sobrevivientes [110 LSC].
+11.8|Capital de 900 participaciones. Hay 280 votos a favor y 150 en contra en un acuerdo ordinario de una SL. ¿Se aprueba?
++ No, faltan 20 votos para llegar a un tercio
+- Sí, porque hay más votos a favor
+- No, porque no hay quórum
+- No, hacen falta más de la mitad de los votos del capital
+= La mayoría debe representar al menos un tercio de los votos del capital: 300 [198 LSC].
+q: sl
+11.8|Capital de 900 participaciones. ¿Cuántos votos hacen falta para modificar los estatutos de una SL?
++ Más de 450
+- Al menos 300
+- Al menos 600
+- Más de los que haya en contra
+= Más de la mitad de los votos del capital [199 LSC].
+q: sl
+11.8|¿Qué mayoría exige excluir a un socio de una SL?
++ Dos tercios de los votos del capital
+- Un tercio de los votos del capital
+- Más de la mitad de los votos del capital
+- La unanimidad
+= Es una de las materias de la mayoría más alta [199 LSC].
+q: sl
+11.8|¿Qué quórum de constitución necesita la junta de una SL?
++ Ninguno: la ley solo fija mayorías
+- El 25 % en primera convocatoria
+- El 50 % en primera convocatoria
+- Un tercio del capital
+= Tampoco hay segunda convocatoria [198 LSC] [199 LSC].
+q: sl
+11.8|En una SL, ¿cuánto dura el cargo de administrador si los estatutos callan?
++ Tiempo indefinido
+- 5 años
+- 6 años
+- 10 años, renovables
+= El máximo de 6 años es de la SA [221 LSC].
+11.9|¿Qué figura existe en la SA y no en la SL?
++ La cooptación
+- La junta universal
+- El consejo de administración
+- Las prestaciones accesorias
+= Tampoco existe en la SL la representación proporcional ni la fundación sucesiva [244 LSC] [243 LSC].
+11.9|¿Es obligatorio el informe de experto para aportar un local?
++ En la SA sí; en la SL no
+- En la SL sí; en la SA no
+- En las dos
+- En ninguna
+= En la SL lo sustituye la responsabilidad solidaria [67 LSC] [73 LSC].
+12.1|¿A qué procedimientos sustituyó la Ley 22/2003?
++ A la quiebra y la suspensión de pagos
+- A la disolución y la liquidación
+- Al embargo y la subasta
+- Al convenio y la calificación
+= Hoy el concurso se regula en el Real Decreto Legislativo 1/2020.
+12.2|¿Quién NO puede ser declarado en concurso?
++ Un ayuntamiento
+- Una persona física sin empresa
+- Una sociedad limitada
+- Un empresario individual
+= Quedan fuera las entidades territoriales del Estado, los organismos y los entes públicos [1 TRLC].
+12.2|Una empresa prevé que dentro de dos meses no podrá pagar. ¿Qué insolvencia es?
++ Inminente
+- Actual
+- Culpable
+- Ninguna, hasta que deje de pagar
+= Es inminente si se prevé dentro de los 3 meses siguientes [2 TRLC].
+12.2|Una sociedad tiene pérdidas, pero sigue pagando todas sus deudas. ¿Es insolvente?
++ No, insolvencia es no poder pagar
+- Sí, si las pérdidas superan la mitad del capital
+- Sí, siempre que haya pérdidas
+- No, salvo que lleve un año con pérdidas
+= Puede haber causa de disolución [363 LSC], que es distinta de la insolvencia [2 TRLC].
+12.2|Un acreedor pide el concurso de su deudor. ¿Cómo es ese concurso?
++ Necesario
+- Voluntario
+- Culpable
+- Fortuito
+= Es voluntario si lo pide el deudor [3 TRLC]. Fortuito o culpable es la calificación [441 TRLC].
+12.2|¿Qué plazo tiene el deudor para pedir el concurso desde que conoce su insolvencia actual?
++ 2 meses
+- 1 mes
+- 3 meses
+- 6 meses
+= Con insolvencia inminente puede pedirlo, pero no está obligado [5 TRLC].
+12.2|¿Qué juez es competente para declarar el concurso?
++ El de lo mercantil del centro de los intereses principales del deudor
+- El de lo mercantil del domicilio del mayor acreedor
+- El de primera instancia de la capital de provincia
+- El de lo social del centro de trabajo principal, si hay empleados
+= Artículos [44 TRLC] y [45 TRLC].
+12.3|¿Con qué resolución se declara el concurso?
++ Con un auto
+- Con una sentencia
+- Con una providencia
+- Con un acta notarial
+= Artículo [24 TRLC]. La calificación, en cambio, se resuelve por sentencia [455 TRLC].
+12.3|El deudor conserva la gestión de su patrimonio, pero la administración concursal lo supervisa. ¿Cómo se llama esa situación?
++ Intervención
+- Suspensión
+- Inhabilitación
+- Liquidación
+= En la suspensión, la administración concursal sustituye al deudor [28 TRLC].
+12.4|¿Cuántos miembros tiene la administración concursal?
++ Uno
+- Dos
+- Tres
+- Los que decida la junta de acreedores
+= Persona física o jurídica [57 TRLC].
+12.5|Se declara el concurso de una fábrica. ¿Debe parar la producción?
++ No, la declaración no interrumpe la actividad
+- Sí, desde el día del auto
+- Sí, salvo que la mitad de los acreedores se oponga
+- Solo durante los primeros 3 meses
+= Artículo [111 TRLC].
+12.5|Un banco había iniciado un embargo antes del concurso. ¿Qué pasa con él?
++ Queda en suspenso
+- Sigue adelante con preferencia
+- Se convierte en crédito contra la masa
+- Se extingue la deuda
+= Artículo [143 TRLC]. No se pueden iniciar ejecuciones nuevas [142 TRLC].
+12.6|Un año antes de pedir el concurso, la sociedad regaló una furgoneta al hermano del administrador. ¿Qué pasa?
++ Se rescinde y no cabe probar que no hubo perjuicio
+- Se rescinde solo si hubo fraude
+- Se presume el perjuicio, pero cabe prueba en contrario
+- No se puede tocar porque el regalo ya se entregó
+= Es un acto gratuito dentro de los 2 años [226 TRLC] con presunción absoluta [227 TRLC].
+12.6|Meses antes del concurso, la sociedad vendió un camión a su socio mayoritario por un precio normal. ¿Puede el socio defender la venta?
++ Sí, probando que no hubo perjuicio
+- No, la presunción no admite prueba
+- Sí, pero solo si no había fraude
+- No, porque era socio
+= Es un acto oneroso con persona especialmente relacionada: presunción relativa [228 TRLC].
+12.6|¿Hace falta que haya fraude para rescindir un acto anterior al concurso?
++ No, basta el perjuicio para la masa activa
+- Sí, siempre
+- Sí, salvo entre familiares
+- No, si el acto es de más de 5 años antes
+= Artículo [226 TRLC].
+12.7|¿Qué crédito se paga a su vencimiento, fuera del reparto concursal?
++ Los salarios de los últimos 30 días, hasta el doble del SMI
+- Los intereses de un préstamo sin garantía
+- Las facturas que un proveedor emitió seis meses antes del concurso
+- Las multas de tráfico de la empresa
+= Son créditos contra la masa [242 TRLC].
+12.7|Un banco tiene un préstamo con hipoteca sobre la nave. ¿Qué crédito es?
++ Con privilegio especial
+- Con privilegio general
+- Ordinario
+- Contra la masa
+= Está garantizado con un bien concreto [270 TRLC].
+12.7|La asesora fiscal autónoma tiene facturas de los 4 meses anteriores al concurso. ¿Qué crédito es?
++ Con privilegio general
+- Con privilegio especial
+- Ordinario
+- Subordinado
+= El trabajo personal no dependiente de los 6 meses anteriores tiene privilegio general [280 TRLC].
+12.7|El socio mayoritario prestó dinero a la sociedad concursada. ¿Qué crédito es?
++ Subordinado
+- Ordinario
+- Con privilegio general
+- Contra la masa
+= Es una persona especialmente relacionada con el deudor [281 TRLC].
+12.7|¿En qué orden cobran los créditos concursales?
++ Privilegiados, ordinarios y subordinados
+- Ordinarios, privilegiados y subordinados
+- Subordinados, ordinarios y privilegiados
+- Todos a prorrata
+= Artículo [269 TRLC].
+12.7|Un salario pendiente anterior a los últimos 30 días, ¿hasta qué límite tiene privilegio general?
++ Hasta el triple del SMI
+- Hasta el doble del SMI
+- Hasta el SMI
+- Sin límite
+= Artículo [280 TRLC]. El doble del SMI es el límite del crédito contra la masa [242 TRLC].
+12.8|¿Cuál es la espera máxima de un convenio?
++ 10 años
+- 3 años
+- 5 años
+- 15 años
+= Artículo [317 TRLC].
+12.8|Un convenio propone una quita del 45 % y una espera de 3 años. ¿Qué mayoría necesita?
++ Más del 50 % del pasivo ordinario
+- El 65 % del pasivo ordinario
+- Más pasivo a favor que en contra
+- La unanimidad de los acreedores
+= La quita no pasa de la mitad ni la espera de 5 años [376 TRLC].
+q: No es un quórum de junta: se calcula sobre el pasivo ordinario [376 TRLC].
+12.8|Un convenio propone una quita del 70 %. El pasivo ordinario es de 1.000.000 €. ¿Cuánto apoyo necesita?
++ 650.000 €
+- 500.001 €
+- 700.000 €
+- 750.000 €
+= El contenido más gravoso exige el 65 % del pasivo ordinario [376 TRLC].
+q: No es un quórum de junta: se calcula sobre el pasivo ordinario [376 TRLC].
+12.8|El deudor incumple el convenio y así se declara. ¿Qué se abre?
++ La fase de liquidación
+- Un nuevo convenio
+- Una segunda calificación
+- El concurso necesario
+= Artículo [406 TRLC]. Si es una sociedad, se disuelve de pleno derecho [361 LSC].
+12.9|¿Cuándo es culpable un concurso?
++ Cuando hubo dolo o culpa grave al generar o agravar la insolvencia
+- Cuando lo pide un acreedor
+- Cuando el deudor tiene pérdidas dos años seguidos
+- Cuando los acreedores rechazan el convenio propuesto por el deudor
+= Artículo [442 TRLC].
+12.9|El deudor llevaba doble contabilidad. ¿Cómo se califica el concurso?
++ Culpable en todo caso
+- Fortuito, si no hubo perjuicio
+- Culpable solo si la junta lo acuerda
+- Fortuito, si lo pidió el propio deudor
+= Es uno de los supuestos especiales del artículo [443 TRLC].
+12.9|¿Cuánto puede durar la inhabilitación por concurso culpable?
++ De 2 a 15 años
+- De 1 a 5 años
+- De 5 a 10 años
+- De 6 meses a 3 años
+= Artículo [455 TRLC].
+12.9|¿En qué se diferencian la responsabilidad por no disolver y la del concurso culpable?
++ La primera no exige culpa; la segunda exige dolo o culpa grave
+- La primera la fija el juez del concurso; la segunda, la junta
+- La primera es de los socios; la segunda, de los acreedores
+- Son la misma responsabilidad con dos nombres
+= Artículos [367 LSC] y [455 TRLC]. Pueden concurrir las dos.

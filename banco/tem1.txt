@@ -1,0 +1,329 @@
+@1.1|Rasgos de las normas jurídicas
+- Generales: se dirigen a todos o a un colectivo, no a una persona concreta
+- Las dictan los poderes públicos: Cortes, Gobierno, Parlamentos autonómicos, Unión Europea
+- Obligatorias: no dependen de que el destinatario esté de acuerdo [6 CC]
+- Con sanción: su incumplimiento tiene consecuencia
+@1.2|Diferencias entre Derecho público y Derecho privado: sujetos, objeto, relación y naturaleza
+- Sujetos: en el público interviene un poder público; en el privado, particulares entre sí
+- Objeto: interés público frente a interés privado
+- Relación: dependencia frente a igualdad
+- Naturaleza: norma obligatoria (imperativa) frente a norma dispositiva, que admite pacto
+- Ramas: público (constitucional, penal, administrativo, procesal, fiscal); privado (civil, mercantil, laboral)
+@1.3|Fuentes del Derecho español: cuáles son y en qué orden se aplican
+- 1.º Ley, en sentido amplio [1 CC]
+- 2.º Costumbre: solo si no hay ley aplicable, no es contraria a la moral ni al orden público y resulta probada [1 CC]
+- 3.º Principios generales: si no hay ley ni costumbre; además informan todo el ordenamiento [1 CC]
+- La jurisprudencia no es fuente: complementa el ordenamiento con la doctrina reiterada del Tribunal Supremo [1 CC]
+@1.3|Jerarquía de la norma escrita, de mayor a menor rango
+- Constitución: norma suprema [1 CE]
+- Tratados internacionales y directivas de la Unión Europea; los tratados se aplican tras publicarse íntegros en el BOE [1 CC]
+- Leyes orgánicas (mayoría reforzada)
+- Leyes ordinarias (mayoría simple) y Real Decreto-ley (Gobierno, por urgencia)
+- No vale la norma que contradiga a otra de rango superior [1 CC]
+@1.4|Vida de una norma: publicación, entrada en vigor y derogación
+- Publicación en el BOE o en el boletín autonómico
+- Entrada en vigor: a los {20 días}, salvo que la norma diga otra cosa [2 CC]
+- Desde entonces obliga a todos: la ignorancia de la ley no excusa de cumplirla [6 CC]
+- No es retroactiva, salvo que lo disponga [2 CC]
+- Derogación: por otra norma posterior de igual o superior rango; un reglamento no puede derogar una ley [2 CC]
+@2.1|El Derecho mercantil: qué regula, sus fuentes y quién lo aplica
+- Qué: los empresarios y los actos de su actividad; es Derecho privado y especial
+- Ley: Código de Comercio de 1885 y leyes complementarias (LSC, Ley Concursal, Reglamento del Registro Mercantil, Ley Cambiaria y del Cheque)
+- Después, costumbre y principios generales; la jurisprudencia complementa
+- Quién lo aplica: Juzgados de lo Mercantil y de Primera Instancia
+@2.2|Elementos del concepto de empresario
+- Actúa en nombre propio: soporta el riesgo, aunque se sirva de representantes [1 CCom]
+- Habitualidad: actividad repetida; se presume al anunciar un establecimiento [3 CCom]
+- Actividad económica comercial, industrial o de servicios, organizada y profesional, con ánimo de lucro
+- Capacidad legal: edad y libre disposición de los bienes [4 CCom]
+- Excluidos tradicionalmente: los profesionales independientes (abogados, médicos, arquitectos)
+@2.3|Capacidad para ser empresario individual: qué hace falta y cuándo se adquiere
+- Capacidad jurídica: ser titular de derechos; se tiene al nacer con vida [29 CC] [30 CC]
+- Capacidad de obrar: ejercitarlos por uno mismo; a los {18 años} o con la emancipación [12 CE] [246 CC] [239 CC]
+- Para ejercer el comercio no basta la capacidad jurídica: edad exigida y libre disposición de los bienes [4 CCom]
+- El menor que hereda un negocio es su titular, pero lo gestionan sus representantes [5 CCom]
+@2.3|La emancipación: causas, requisitos, efectos y límites
+- Causas: mayoría de edad, concesión de quienes ejercen la patria potestad y concesión judicial [239 CC]
+- Por concesión: {16 años} cumplidos y consentimiento del menor, en escritura pública o ante el Registro Civil [241 CC]
+- Es irrevocable y se inscribe en el Registro Civil; hasta entonces no afecta a terceros [242 CC]
+- Efecto: rige su persona y sus bienes como un mayor [247 CC]
+- Límite: necesita consentimiento para préstamos y para gravar o vender inmuebles, establecimientos y objetos de extraordinario valor [247 CC]
+@2.4|Principios de las medidas de apoyo a la persona con discapacidad
+- Finalidad: que desarrolle plenamente su personalidad y ejerza su capacidad jurídica en igualdad [249 CC]
+- Dignidad y derechos fundamentales [249 CC]
+- Prioridad de la voluntad: las medidas legales o judiciales solo proceden en defecto o insuficiencia de ella [249 CC]
+- Necesidad y proporcionalidad [249 CC]
+- Representación: solo excepcionalmente, decidiendo como ella habría decidido [249 CC]
+- No puede prestar apoyo quien le presta servicios asistenciales o residenciales por contrato [250 CC]
+@2.4|Compara las cuatro medidas de apoyo: quién las establece y cuándo proceden
+- Voluntaria: la propia persona, en escritura pública, en previsión del futuro [255 CC]
+- Guarda de hecho: nadie la nombra; es informal, si no se aplican otras eficazmente [263 CC]
+- Curatela: el juez, en resolución motivada, para un apoyo continuado [269 CC]
+- Defensor judicial: el juez, para un apoyo ocasional, un conflicto de intereses o si el apoyo habitual no puede actuar [295 CC]
+@2.5|Empresario individual frente a empresario social: constitución, Registro, riesgo y fiscalidad
+- Constitución: sencilla frente a escritura pública e inscripción [20 LSC]
+- Registro Mercantil: potestativo (salvo el naviero) frente a obligatorio [19 CCom]
+- Riesgo: responde con todo su patrimonio personal frente a responder la sociedad con el suyo; los socios de la SA y la SL no responden personalmente [1911 CC] [1 LSC]
+- Fiscalidad: IRPF e IVA frente a Impuesto sobre Sociedades e IVA
+@2.6|Empresario casado en gananciales: ¿qué bienes responden de las deudas del negocio?
+- Privativos del cónyuge empresario: sí, siempre [6 CCom]
+- Comunes obtenidos con las resultas del comercio: sí, siempre [6 CCom]
+- Resto de bienes comunes: sí con el consentimiento de ambos, que se presume si el otro lo conoce y no se opone [6 CCom]
+- Privativos del otro cónyuge: no, salvo consentimiento expreso [6 CCom]
+- Consentimiento, oposición y revocación: en escritura pública inscrita en el Registro Mercantil [6 CCom]
+n: El artículo 6 del articulario agrupa los arts. 6 a 12 del Código de Comercio. Si el empresario no está inscrito, el cónyuge no puede inscribir su oposición (art. 19 CCom).
+@2.6|Responsabilidad contractual y extracontractual: origen, qué se indemniza y qué exonera
+- Contractual: por incumplir con dolo, negligencia o morosidad [1101 CC]
+- Se indemniza el daño emergente y el lucro cesante [1106 CC]
+- Exonera el caso fortuito o la fuerza mayor [1105 CC]
+- Extracontractual: sin contrato con la víctima; los dueños de la empresa responden de sus dependientes [1903 CC]
+- Cesa si prueban la diligencia de un buen padre de familia [1903 CC]
+@2.7|Prohibiciones, incompatibilidades y pérdida de la condición de empresario individual
+- Prohibición: los inhabilitados por la Ley Concursal, mientras dure la inhabilitación [13 CCom]
+- Incompatibilidad por cargo, en su territorio: magistrados, jueces y fiscales en activo, jefes gubernativos, recaudadores [14 CCom]
+- Prohibición de competencia: el administrador de una sociedad no puede competir con ella [229 LSC]
+- Se pierde por muerte, cese voluntario, transmisión de la empresa, concurso, discapacidad o incompatibilidad sobrevenidas
+@2.8|Colaboradores del empresario: clases y ejemplos
+- Dependientes: contrato de trabajo, subordinación y permanencia
+- Apoderado general (gerente o factor): poder para el giro normal, inscrito, con prohibición de competencia
+- Apoderado especial: facultades restringidas, como solo cobrar o solo comprar
+- Independientes: contrato mercantil, sin subordinación
+- Agente comercial: promueve contratos. Mediador: acerca a las partes
+@2b.0|Las tres obligaciones del estatuto jurídico del empresario
+- Publicidad registral: datos de inscripción en toda la documentación [24 CCom]
+- Contabilidad ordenada y cuentas anuales [25 CCom] [34 CCom]
+- Concurso de acreedores si es insolvente [1 TRLC] [2 TRLC]
+- Excepción: el empresario individual no está obligado a inscribirse, salvo el naviero [19 CCom]
+@2b.1|Los libros de contabilidad: cuáles, legalización, redacción, conservación y secreto
+- Obligatorios: Inventarios y Cuentas anuales, y Diario [25 CCom] [28 CCom]
+- Especiales, según el empresario: libro de actas, registro de socios, de acciones nominativas
+- Legalización en el Registro Mercantil antes de {4 meses} desde el cierre (requisito extrínseco) [27 CCom]
+- Redacción clara, por fechas, sin huecos ni tachaduras (requisito intrínseco) [29 CCom]
+- Conservación: {6 años} desde el último asiento, también tras cesar [30 CCom]
+- Secreto, salvo comunicación o exhibición [32 CCom]
+@2b.1|Interés y normativa de la contabilidad
+- Interés del propio empresario: organizar el negocio y decidir
+- Interés de terceros: bancos, proveedores y clientes
+- Interés del Estado: fiscalidad, estadística y control
+- Normativa: Código de Comercio [25 CCom], LSC, Plan General de Contabilidad (RD 1514/2007) y resoluciones del ICAC
+@2b.1|Las cuentas anuales: documentos y características
+- Balance [34 CCom]
+- Cuenta de pérdidas y ganancias [34 CCom]
+- Estado de cambios en el patrimonio neto [34 CCom]
+- Estado de flujos de efectivo [34 CCom]
+- Memoria [34 CCom]
+- Forman una unidad, son claras y muestran la imagen fiel; los pequeños empresarios pueden formular cuentas abreviadas [34 CCom]
+- Las aprueba la junta ordinaria en los 6 primeros meses del ejercicio [160 LSC] [164 LSC]
+q: ord
+@2b.1|La auditoría: qué es, quién nombra al auditor y tipos de informe
+- Un auditor independiente comprueba si las cuentas muestran la imagen fiel; no es un órgano social
+- Lo nombra la junta [160 LSC]
+- Si no lo hace, el registrador, a petición de los administradores o de cualquier socio [265 LSC]
+- Si no hay obligación de auditar: socios con ≥ {5 %}, antes de {3 meses} desde el cierre [265 LSC]
+- Informes: favorable, con salvedades, desfavorable y opinión denegada
+q: ord
+@2b.1|¿Es compatible el secreto contable con el depósito público de las cuentas?
+- Secreto: los libros y la contabilidad interna [32 CCom]
+- Público: las cuentas anuales, un resumen que la ley obliga a depositar en el Registro [16 CCom]
+- Comunicación general de los libros: sucesión universal, concurso, liquidaciones, ERE [32 CCom]
+- Exhibición: solo los puntos relacionados con el asunto [32 CCom]
+@3.2|Funciones del Registro Mercantil
+- Publicidad legal de los empresarios y de sus actos: es la esencial [16 CCom]
+- Legalizar los libros [27 CCom]
+- Recibir el depósito de las cuentas anuales y publicarlas [16 CCom]
+- Nombrar auditores [265 LSC]
+- Nombrar expertos independientes [67 LSC]
+@3.3|Quién se inscribe en el Registro Mercantil
+- Obligatoria: sociedades mercantiles, entidades de crédito y de seguros, sociedades de garantía recíproca, agrupaciones de interés económico [19 CCom] [16 CCom]
+- Potestativa: el empresario individual [19 CCom]
+- Excepción: el naviero, obligado [19 CCom]
+- Si no se inscribe, no puede inscribir ningún acto posterior ni aprovechar sus efectos [19 CCom]
+@3.4|Actos inscribibles del empresario individual y de la sociedad
+- Individual: medidas de apoyo, régimen económico matrimonial y oposición del cónyuge, poderes generales, sucursales, concurso
+- Sociedad: constitución (1.ª inscripción) [20 LSC]
+- Sociedad: nombramiento y cese de administradores, auditores y liquidadores [215 LSC]
+- Sociedad: poderes generales, delegación de facultades [249 LSC], modificación de estatutos [290 LSC]
+- Sociedad: fusión, escisión, disolución, liquidación [396 LSC], sucursales y concurso
+- Se inscriben en virtud de documento público, salvo excepciones [18 CCom]
+@3.5|Organización del Registro Mercantil y formas de consultarlo
+- Territoriales: uno en cada capital de provincia; cada sujeto, en el de su domicilio
+- Central: informativo; centraliza datos, publica el BORME y lleva la sección de denominaciones
+- Es público: no hay que justificar interés
+- Nota simple: informa. Certificación: da fe y sirve como prueba
+@3.6|Principios registrales
+- Publicidad material: lo publicado en el BORME es oponible; lo no inscrito no perjudica a terceros de buena fe [21 CCom]
+- Operaciones en los {15 días} siguientes: no es oponible a quien pruebe que no pudo conocerlo [21 CCom]
+- Legalidad: el registrador califica formas, capacidad, legitimación y contenido [18 CCom]
+- Exactitud y validez: se presumen hasta que se inscriba una declaración judicial en contra [20 CCom]
+- La buena fe del tercero se presume [21 CCom]
+@3.6|Inscripción declarativa y constitutiva: efecto y ejemplos
+- Declarativa (regla general): el acto ya existe; la inscripción lo hace oponible [21 CCom]
+- Ejemplo: el nombramiento de un administrador, que surte efecto desde la aceptación [214 LSC]
+- Constitutiva (excepción): sin inscripción no hay efecto propio
+- Ejemplo: la SA y la SL adquieren personalidad jurídica al inscribirse [33 LSC]
+@4.2|Notas que caracterizan a la sociedad anónima
+- Capital mínimo de {60.000 €} [4 LSC]
+- Dividido en acciones, transmisibles, que dan la condición de socio [1 LSC] [91 LSC]
+- Los socios no responden personalmente de las deudas; la sociedad sí, con todo su patrimonio [1 LSC] [1911 CC]
+- Mercantil por la forma, sea cual sea su objeto [2 LSC]
+- Normativa: Real Decreto Legislativo 1/2010 (LSC) y Reglamento del Registro Mercantil
+@4.2|Denominación, nacionalidad, domicilio y sucursales de la sociedad
+- Denominación: incluye el tipo social y no puede ser idéntica a otra [6 LSC] [7 LSC]
+- Nacionalidad: española si tiene el domicilio en España [8 LSC]
+- Domicilio: centro de la administración y dirección efectivas o principal establecimiento [9 LSC]
+- Si el registral y el real no coinciden, el tercero elige cualquiera [10 LSC]
+- Traslado dentro de España: lo decide el órgano de administración, salvo estatutos [285 LSC]
+- Sucursales: las crea, suprime o traslada el órgano de administración, salvo estatutos [11 LSC]
+@4.2|La web corporativa: quién la crea, quién la modifica y qué publicidad tiene
+- Obligatoria en las cotizadas; voluntaria en las demás [11bis LSC]
+- La crea la junta general, con mención expresa en el orden del día [11bis LSC]
+- La modifican, trasladan o suprimen los administradores, salvo estatutos [11bis LSC]
+- Consta en el Registro y se publica gratis en el BORME; hasta entonces no produce efectos [11bis LSC]
+- Modificación, traslado o supresión: también en la propia web durante {30 días} [11bis LSC]
+q: ord
+@4.3|Requisitos comunes para constituir una sociedad de capital
+- Contrato entre dos o más personas o acto unilateral del socio único [19 LSC]
+- Escritura pública: contrato de sociedad y estatutos [20 LSC] [22 LSC] [23 LSC]
+- La otorgan todos los fundadores, por sí o por representante [21 LSC]
+- Capital suscrito y desembolsado: SA, todo suscrito y ≥ 1/4 de cada acción; SL, el 100 % [79 LSC] [78 LSC]
+- Inscripción en el Registro Mercantil: nace la personalidad jurídica [33 LSC]
+@4.3|Contenido de la escritura de constitución
+- Identidad de los socios [22 LSC]
+- Voluntad de constituir la sociedad y tipo elegido [22 LSC]
+- Aportaciones y numeración de las participaciones o acciones [22 LSC]
+- Estatutos [22 LSC]
+- Identidad de los administradores iniciales [22 LSC]
+- SL: modo inicial de organizar la administración, si los estatutos prevén varios. SA: cuantía aproximada de los gastos de constitución [22 LSC]
+- Pactos lícitos que los socios estimen convenientes
+@4.3|Contenido de los estatutos sociales
+- Denominación [23 LSC]
+- Objeto social [23 LSC]
+- Domicilio [23 LSC]
+- Capital, participaciones o acciones, nominal y numeración; en la SA, clases, series, desembolso y representación [23 LSC]
+- Organización de la administración: número, duración y retribución [23 LSC]
+- Modo de deliberar y adoptar acuerdos [23 LSC]
+- Si los hay: restricciones a la transmisión, prestaciones accesorias y ventajas de los fundadores [123 LSC] [86 LSC] [27 LSC]
+@4.3|Contrato, estatutos y pactos parasociales: función y a quién obligan
+- Contrato: crea la sociedad y la relación entre los fundadores [22 LSC]
+- Estatutos: norma básica de funcionamiento; obligan también a los socios futuros [23 LSC]
+- Pactos reservados: obligan solo a quienes los firman y no son oponibles a la sociedad [29 LSC]
+@4.4|Línea de tiempo de la constitución: plazos desde la escritura
+- Escritura: empieza la sociedad en formación
+- {2 meses}: plazo para presentarla a inscripción; si no, daños y perjuicios [32 LSC]
+- Inscripción: nace la personalidad jurídica [33 LSC]
+- {3 meses} desde la inscripción: la sociedad puede aceptar actos anteriores [38 LSC]
+- {1 año} desde la escritura sin pedir la inscripción: sociedad irregular [39 LSC]
+@4.4|¿Quién responde de los actos anteriores a la inscripción?
+- Regla general: quienes los celebraron, solidariamente, salvo que se condicionaran a la inscripción y asunción [36 LSC]
+- La sociedad en formación: actos indispensables, actos de los administradores según la escritura y mandato específico de todos los socios [37 LSC]
+- Los socios: hasta lo que se obligaron a aportar [37 LSC]
+- La sociedad inscrita: los del art. 37 y los que acepte en {3 meses} [38 LSC]
+- Si el patrimonio más los gastos de inscripción es inferior al capital, los socios cubren la diferencia [38 LSC]
+@4.4|La sociedad irregular: cuándo existe y qué consecuencias tiene
+- Consta la voluntad de no inscribir o pasa {1 año} desde la escritura sin pedirlo [39 LSC]
+- Y ha iniciado o continuado sus operaciones [39 LSC]
+- Normas de la sociedad colectiva o civil: responsabilidad ilimitada de los socios [39 LSC]
+- Cualquier socio puede pedir la disolución al juez de lo mercantil del domicilio y exigir su cuota [40 LSC]
+@4.5|Fundación simultánea: cómo se hace y de qué responden los fundadores
+- Todos los fundadores otorgan la escritura y suscriben la totalidad de las acciones [21 LSC] [19 LSC]
+- Responden solidariamente frente a la sociedad, los socios y los terceros [30 LSC]
+- De las menciones de la escritura y la exactitud de sus declaraciones [30 LSC]
+- De la adecuada inversión de los fondos para gastos de constitución [30 LSC]
+- También responden aquellos por cuya cuenta actuaron [30 LSC]
+@4.5|Ventajas de los fundadores: tipo de sociedad, límites y requisitos
+- Solo en la SA y en los estatutos [27 LSC]
+- Máximo {10 %} del beneficio neto, una vez deducida la reserva legal [27 LSC]
+- Máximo {10 años} [27 LSC]
+- Los estatutos prevén cómo se liquidan si se extinguen antes [27 LSC]
+@4.6|Fases de la fundación sucesiva de la SA
+- 1.ª Programa y folleto: comunicación a la CNMV, informe de viabilidad y depósito en el Registro antes de cualquier publicidad [42 LSC] [43 LSC]
+- 2.ª Suscripción y desembolso de ≥ {25 %}, en boletín por duplicado; lista de suscriptores ante notario en {1 mes} [44 LSC] [46 LSC]
+- 3.ª Junta constituyente: ≤ {6 meses} desde el depósito y {15 días} de antelación [47 LSC]
+- 4.ª Escritura en el {mes} siguiente a la junta e inscripción en {2 meses} [51 LSC]
+q: const
+@4.6|La junta constituyente: convocatoria, mesa, quórum, votos y mayorías
+- Convocatoria por carta certificada, con {15 días}, y orden del día en el BORME [47 LSC]
+- Preside el primer promotor firmante; secretario, un suscriptor elegido [48 LSC]
+- Quórum: suscriptores con ≥ {1/2} del capital suscrito [48 LSC]
+- Voto según la aportación [49 LSC]
+- Mayoría: ≥ {1/4} de los suscriptores concurrentes que representen ≥ {1/4} del capital suscrito [49 LSC]
+- Modificar el programa: unanimidad de los concurrentes [49 LSC]
+- Quien tiene un interés no vota sus derechos especiales ni sus aportaciones no dinerarias [49 LSC]
+- Acta firmada por el secretario con el visto bueno del presidente [50 LSC]
+q: const
+@4.7|Causas y efectos de la nulidad de la sociedad inscrita
+- Falta de voluntad efectiva de al menos dos fundadores, o del único [56 LSC]
+- Incapacidad de {todos} los fundadores [56 LSC]
+- Escritura sin aportaciones; estatutos sin denominación, sin objeto (o ilícito) o sin cifra de capital [56 LSC]
+- Falta de desembolso: íntegro en la SL, mínimo legal en la SA [56 LSC]
+- No hay otras causas [56 LSC]
+- Efecto: liquidación, sin afectar a las obligaciones o créditos con terceros [57 LSC]
+@4.8|Los capítulos de unos estatutos de SA y el tema al que corresponden
+- I. Disposiciones generales: denominación, objeto, domicilio, duración, web (T4)
+- II. Capital y acciones: transmisión y límites (T5 y T6)
+- III. Junta general: clases, convocatoria, quórum y mayorías (T7)
+- IV. Administración: organización, duración, retribución (T8)
+- V. Ejercicio, cuentas y beneficios (T2)
+- VI. Disolución y liquidación (T10)
+@5.1|Capital y patrimonio: diferencias y función de cada uno
+- Capital: suma de los nominales, cifra fija en los estatutos [23 LSC]
+- Solo cambia por aumento o reducción [296 LSC] [318 LSC]
+- Patrimonio: bienes, derechos y obligaciones reales; cambia cada día
+- El capital es cifra de retención: no se reparte si el patrimonio neto queda por debajo
+- Patrimonio neto < {2/3} del capital un ejercicio entero: reducción obligatoria en la SA [327 LSC]
+- Patrimonio neto < {1/2} del capital: causa de disolución [363 LSC]
+@5.2|Principios del capital social
+- Capital mínimo: SA {60.000 €}, SL {1 €} [4 LSC]
+- Determinación: la cifra consta en los estatutos [23 LSC]
+- Suscripción íntegra: todo el capital comprometido [79 LSC]
+- Desembolso mínimo: ≥ {1/4} de cada acción en la SA; 100 % en la SL [79 LSC] [78 LSC]
+- Estabilidad: solo cambia por aumento o reducción [296 LSC] [318 LSC]
+- Realidad: aportaciones efectivas [59 LSC]
+@5.3|Reglas generales de las aportaciones
+- Objeto: bienes o derechos con valoración económica; nunca trabajo o servicios [58 LSC]
+- Efectividad: nula la emisión sin aportación patrimonial efectiva [59 LSC]
+- No se puede emitir por debajo del nominal [59 LSC]
+- Título: en propiedad, salvo que se pacte otra cosa [60 LSC]
+@5.3|Prestaciones accesorias: régimen completo
+- Constan en los estatutos, con contenido concreto y determinado [86 LSC]
+- Gratuitas o retribuidas; pueden llevar cláusulas penales [86 LSC]
+- Nunca integran el capital [86 LSC]
+- Para todos o algunos socios, o ligadas a determinadas acciones [86 LSC]
+- Crearlas, modificarlas o extinguirlas: modificación de estatutos y consentimiento individual [89 LSC]
+- Obligan a que las acciones sean nominativas [113 LSC]
+- Quien no votó a favor puede separarse, salvo estatutos [346 LSC]
+q: ref
+@5.4|Aportaciones dinerarias: moneda y prueba
+- En euros; si es otra moneda, se fija su equivalencia [61 LSC]
+- Se acreditan al notario con la certificación del depósito a nombre de la sociedad [62 LSC]
+- O entregándole el dinero para que él lo deposite [62 LSC]
+- Vale para la constitución, los aumentos y los desembolsos sucesivos [62 LSC]
+- SL en línea: basta que los fundadores declaren que responden solidariamente [40ter LSC]
+@5.5|Aportaciones no dinerarias en la SA: escritura, experto y responsabilidades
+- Escritura: descripción, datos registrales, valor en euros y numeración de las acciones [63 LSC]
+- Informe de experto independiente que designa el registrador mercantil [67 LSC]
+- El valor de la escritura no puede superar el del experto [67 LSC]
+- El experto responde frente a sociedad, accionistas y acreedores; prescribe a los {4 años} [68 LSC]
+- Aportante de muebles o inmuebles: entrega y saneamiento [64 LSC] [1474 CC]
+- Aportante de un crédito: legitimidad y solvencia del deudor [65 LSC]
+@5.6|Adquisiciones onerosas de la SA en los dos primeros años
+- Cuándo: desde la escritura hasta {2 años} después de la inscripción [72 LSC]
+- Qué: importe de al menos {1/10} del capital [72 LSC]
+- Requisitos: aprobación de la junta, informe de los administradores e informe de experto [72 LSC]
+- Excepciones: operaciones ordinarias, mercado secundario oficial y subasta pública [72 LSC]
+- Para qué: evita esquivar el control de las aportaciones no dinerarias
+q: ord
+@5.7|Dividendos pasivos: cómo se exigen y qué pasa si no se pagan
+- Forma y plazo de los estatutos; aviso con al menos {1 mes} [81 LSC]
+- Mora al vencer el plazo [82 LSC]
+- Pierde el voto; sus acciones se restan del capital para el quórum [83 LSC]
+- Pierde los dividendos y la suscripción preferente [83 LSC]
+- Si paga con intereses recupera los dividendos no prescritos, no la preferencia vencida [83 LSC]
+- La sociedad reclama el pago con interés y daños, o vende las acciones [84 LSC]
+- Si no se venden: se amortizan y la sociedad se queda lo desembolsado [84 LSC]
+q: Las acciones del moroso se restan del capital antes de calcular el 25 % o el 50 % de los arts. [193 LSC] y [194 LSC]. Ejemplo: capital de 1.000.000 € con 200.000 € en mora → el 25 % se calcula sobre 800.000 €.
+@5.7|Transmisión de acciones no liberadas: quién responde del desembolso pendiente
+- El adquirente, solidariamente con los transmitentes anteriores, a elección de los administradores [85 LSC]
+- Los transmitentes, durante {3 años} desde cada transmisión [85 LSC]
+- El pacto en contra es nulo [85 LSC]
+- Quien paga puede reclamar todo a los adquirentes posteriores [85 LSC]
