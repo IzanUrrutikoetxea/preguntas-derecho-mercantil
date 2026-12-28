@@ -1,0 +1,55 @@
+// Estudio: sesión completa, repasos por días, estados y filtros por estado
+(async()=>{const T=require('./t.cjs');const t=await T.start();const S=ms=>new Promise(r=>setTimeout(r,ms));const fs=require('fs'),os=require('os'),path=require('path');let mal=0;const ok=(c,m)=>{console.log((c?'✓ ':'✗ ')+m);c||mal++};
+const B=JSON.parse(fs.readFileSync(__dirname+'/../web/preguntas.json')),I=new Map(B.map(i=>[i.id,i]));
+const p=await t.pag(1360,900,'sin');const tx=(s,q=p)=>q.$eval(s,e=>e.innerText);const num=async(s,q=p)=>+(await tx(s,q)).replace(/\D/g,'');
+const fija=(n,q=p)=>q.$eval('#n',(e,n)=>{e.value=n;e.dispatchEvent(new Event('input',{bubbles:true}))},n);
+const ses=(q=p)=>q.evaluate(()=>Object.keys(localStorage).filter(k=>k.startsWith('mercantil-estudio-')).map(k=>JSON.parse(localStorage[k])).sort((a,b)=>b.mod-a.mod));
+const foto=async(n,q=p,fullPage=!/lista|claro|preguntas/.test(n))=>{await q.evaluate(()=>document.fonts.ready);await q.screenshot({path:`pruebas/capturas/${n}.png`,fullPage})};
+// 1. Sesión de 7: conocer 5, recordar 5, conocer 2, recordar 2, repaso final de 7
+await p.click('[data-ir="estudio"]');await p.waitForSelector('#modos');ok(await num('#n-de')===992,'de entrada, las 992 pendientes');
+await p.click('[data-tema="7"]');await fija(7);await foto('g_conf');await p.click('#empezar');await p.waitForSelector('[data-paso]');
+let x=(await ses())[0];const o={d:0,m:1,x:2,a:3},oc=x.p.map(c=>o[I.get(c).c]);ok(x.p.length===7&&x.p.every(c=>I.get(c).t.includes(7))&&oc.every((v,i)=>!i||v>=oc[i-1])&&oc[0]===0,'7 del tema 7, empezando por las definiciones');
+ok(!!await p.$('.res')&&/Conocer · 1 de 7/.test(await tx('.avance')),'pregunta y respuesta juntas');await foto('g_conocer');
+await p.keyboard.press('ArrowRight');await p.keyboard.press('ArrowLeft');ok(/1 de 7/.test(await tx('.avance')),'flechas: siguiente y anterior');
+for(let i=0;i<5;i++)await p.click('[data-paso="1"]');ok(/Recordar · quedan 5/.test(await tx('.avance'))&&!await p.$('.res'),'tras 5, pide recordarlas sin enseñar la respuesta');await foto('g_recordar');
+const gira=async()=>{await p.waitForSelector('.frente');await p.click('.frente');await p.waitForSelector('[data-sabe]');await S(200)},sabe=async v=>{await gira();await p.click(`[data-sabe="${v}"]`)};
+await sabe(1);ok(/quedan 4/.test(await tx('.avance')),'la sabía: quedan 4');await p.click('#deshacer');ok(/quedan 5/.test(await tx('.avance')),'deshacer la última respuesta');
+await sabe(0);ok(/quedan 5/.test(await tx('.avance')),'la que no sabía vuelve a la cola');for(let i=0;i<4;i++)await sabe(1);ok(/queda 1/.test(await tx('.avance')),'la fallada sale otra vez');
+await p.abre('#sesion');await S(150);ok(/queda 1/.test(await tx('.avance')),'al recargar sigue por donde iba');await sabe(1);
+ok(/Conocer · 6 de 7/.test(await tx('.avance')),'siguiente bloque');await p.click('[data-paso="1"]');await p.click('[data-paso="1"]');await sabe(1);await sabe(1);ok(/Repaso final · quedan 7/.test(await tx('.avance')),'repaso final de las 7');
+x=(await ses())[0];const falla=x.p[x.cola[0]];await sabe(0);for(let i=0;i<7;i++)await sabe(1);await p.waitForSelector('[data-es-test]');x=(await ses())[0];
+ok(x.estado==='hecho'&&x.r.split('f').length===2&&x.r[x.p.indexOf(falla)]==='f','cuenta la primera respuesta del repaso final');ok(/Mañana/.test(await tx('.kpis')),'próximo repaso: mañana');await foto('g_fin');
+// 2. Estados y lista
+await p.click('[data-ir="estudio"]');ok(await num('#n-de')===B.filter(i=>i.t.includes(7)).length-7,'las 7 dejan de estar pendientes');ok(/No te toca|no te toca/.test(await tx('#repaso'))&&/mañana, 7/.test(await tx('#repaso')),'avisa de cuándo es el próximo repaso');
+ok(await num('[data-estado="e"] small')===7,'7 en estado Estudiando');await p.click('[data-ir="realizados"]');ok(/Todavía no has hecho/.test(await tx('#zona')),'el estudio no aparece como examen ni cambia porcentajes');
+// 3. Test de lo estudiado
+await p.click('[data-ir="estudio"]');await p.goBack();await p.goBack();await p.goBack();await p.waitForSelector('[data-es-test]');await p.click('[data-es-test]');await p.waitForSelector('.op');const e=await p.evaluate(()=>JSON.parse(localStorage[Object.keys(localStorage).find(k=>k.startsWith('mercantil-examen-'))]));
+ok(e.p.length===7&&e.p.every(q=>q.endsWith('.t')&&x.p.includes(q.slice(0,-2))),'el test pregunta justo lo estudiado');
+// 4. Solo leer y elegir una a una
+await p.click('[data-ir="estudio"]');await p.click('[data-modo="leer"]');await p.click('#su-ver');await p.type('#su-b','junta');const el=await p.$$eval('[data-suelta]',l=>l.slice(0,3).map(b=>b.dataset.suelta));for(const c of el)await p.click(`[data-suelta="${c}"]`);ok(/Estudiar 3 preguntas elegidas/.test(await tx('#empezar')),'elegir 3 sueltas');await foto('g_sueltas');await p.click('#empezar');await p.waitForSelector('[data-paso]');for(let i=0;i<3;i++)await p.click('[data-paso="1"]');await p.waitForSelector('[data-es-test]');x=(await ses())[0];ok(el.every(c=>x.p.includes(c))&&x.p.length===3&&x.r==='...','solo leer termina sin preguntar');
+// 5. Copia con el estudio
+const dir=fs.mkdtempSync(path.join(os.tmpdir(),'merg-')),c=await p.createCDPSession();await c.send('Browser.setDownloadBehavior',{behavior:'allow',downloadPath:dir,browserContextId:p.browserContext().id});await p.click('[data-ir="realizados"]');await p.click('#copia-g');let f;for(let i=0;i<40&&!f;i++){await S(50);f=fs.readdirSync(dir).find(n=>n.endsWith('.json'))}
+const b=await t.pag(1200,850,'sin');await b.click('[data-ir="realizados"]');await(await b.$('#copia-f')).uploadFile(path.join(dir,f));await S(200);ok(/2 sesiones de estudio añadidas/.test(await tx('#zona',b))&&require('util').isDeepStrictEqual(await ses(b),await ses()),'la copia lleva el estudio idéntico');fs.rmSync(dir,{recursive:true});
+// 6. Estados sembrados: comparar con un cálculo aparte
+const ids=B.map(i=>i.id),D=864e5,hoy=Date.now(),pre='data/users/u_123/mercantil/',docs={};let s=11;const rnd=()=>(s=s*16807%2147483647)/2147483647;const hist={};
+for(let k=0;k<8;k++){const l=[...new Set(Array.from({length:60},()=>ids[Math.floor(rnd()*150)]))],r=l.map(()=>rnd()<.7?'a':'f').join('');l.forEach((c,i)=>(hist[c]??=[]).push(r[i]));docs[`${pre}examenes/e${k}`]={v:1,inicio:hoy-(20-k)*D,fin:hoy-(20-k)*D+1e5,estado:'hecho',mod:1,p:l.map((c,i)=>c+(i%2?'.t':'.c')),r,o:'.'.repeat(l.length),filtros:{}}}
+const est=h=>!h?'p':h.length<3?'e':h.slice(-3).every(v=>v==='a')?'s':'r';
+const se=(id,dias,p,r,mas={})=>docs[`${pre}estudio/${id}`]={v:1,inicio:hoy-dias*D,fin:1,estado:'hecho',mod:1,modo:'todo',p,vis:p.length,i:0,b:0,fase:'f',cola:[],rep:[],r,h:p.map(()=>hoy-dias*D),...mas};
+const N=ids.slice(900,906);// A aprendida hace 1 día; B hace 4 y repasada bien hace 3 (toca hoy); C repasada bien hace 2 (toca mañana); D fallada hoy; E solo leída; F repasada antes de tiempo
+se('s1',1,[N[0]],'a');se('s2',4,[N[1],N[2]],'aa');se('s3',3,[N[1]],'a');se('s4',2,[N[2]],'a');se('s5',5,[N[3]],'a');se('s6',0,[N[3]],'f');se('s7',3,[N[4]],'.',{h:[0]});se('s8',2,[N[5]],'a');se('s9',2,[N[5]],'a',{h:[hoy-2*D+9e4]});
+hist[N[0]]=['a'];hist[N[1]]=['a','a'];hist[N[2]]=['a','a'];hist[N[3]]=['a','f'];hist[N[4]]=[];hist[N[5]]=['a','a'];
+const q=await t.pag();await q.evaluate(d=>sessionStorage.setItem('MOCKDB',JSON.stringify(d)),docs);await q.abre();await S(300);const cuenta=k=>ids.filter(c=>est(hist[c])===k).length;
+ok(/repasar 3 preguntas/.test(await tx('#repaso',q)),'hoy tocan las 3 previstas: '+(await tx('#repaso',q)).split('\n')[0]);
+for(const k of'pers')ok(await num(`[data-estado="${k}"] small`,q)===2*cuenta(k)&&cuenta(k)>0,`examen, estado ${k}: ${2*cuenta(k)}`);
+const exam=async()=>{await q.click('#empezar');await q.waitForSelector('#carta');const e=await q.evaluate(()=>Object.keys(localStorage).filter(k=>k.startsWith('mercantil-examen-')).map(k=>JSON.parse(localStorage[k])).sort((a,b)=>b.mod-a.mod)[0]);await q.click('[data-terminar]');await q.waitForSelector('#empezar');await S(200);return e.p.map(c=>est(hist[c.slice(0,-2)]))};
+await q.click('[data-estado="r"]');await q.click('[data-estado="s"]');ok(await num('#n-de',q)===2*(cuenta('r')+cuenta('s')),'dos estados a la vez');await q.click('[data-n="todas"]');ok((await exam()).every(k=>k==='r'||k==='s'),'el examen solo lleva esos estados');await foto('g_examen',q);
+await q.click('[data-estado="todos"]');for(const k of'pers'){await q.select('#prio','e'+k);const n=Math.min(2*cuenta(k),900)+10;await fija(n,q);const l=await exam(),m=l.filter(v=>v===k).length;ok(l.slice(0,m).every(v=>v===k)&&m===Math.min(n,2*cuenta(k)),`prioridad ${k}: salen primero las ${m}`)}
+await q.click('[data-ir="preguntas"]');for(const k of'pers'){await q.select('#f-est',k);const fs=await q.$$eval('tr[data-fila] .est',(l,k)=>l.every(e=>e.classList.contains('e-'+k)),k);ok(await num('#l-n',q)===2*cuenta(k)&&fs,`lista filtrada por ${k}`)}
+const col=await q.evaluate(()=>['p','e','r','s'].map(k=>{const d=document.querySelector(`.leye .e-${k}>i`),c=getComputedStyle(d);return c.backgroundColor+c.boxShadow}));ok(new Set(col).size===4,'cada estado tiene su color');
+await q.click('#l-lim');await q.select('#f-ord','e1');ok(await q.$eval('tr[data-fila] .est',e=>e.classList.contains('e-s')),'ordenar por estado');await foto('g_lista',q);await q.click('#modo');await foto('g_claro',q);await q.click('#modo');
+await q.click('[data-ir="estudio"]');await foto('g_estudio',q);await q.click('[data-repasar]');ok(/Repaso · quedan 3/.test(await tx('.avance',q))&&!await q.$('.res'),'el repaso pregunta directamente');for(let i=0;i<3;i++){await q.waitForSelector('.frente');await q.click('.frente');await q.waitForSelector('[data-sabe]');await S(200);await q.click('[data-sabe="1"]')}await q.waitForSelector('[data-es-test]');await S(400);
+await q.click('[data-ir="examen"]');ok(await q.$eval('#repaso',e=>e.hidden),'tras repasar no queda nada para hoy');const db=await q.evaluate(()=>Object.keys(JSON.parse(sessionStorage.MOCKDB)));ok(db.filter(k=>k.includes('/estudio/s')).length===10&&await q.evaluate(()=>!Object.keys(localStorage).some(k=>k.startsWith('mercantil-estudio-'))),'en el artefacto se guarda en la cuenta');
+await q.click('[data-ir="estudio"]');await fija(10,q);await q.click('#fall');ok(await q.$eval('#empezar',b=>b.getAttribute('aria-disabled')==='true'),'sin preguntas no deja empezar');await q.click('[data-estado="todos"]');ok(await q.$eval('#n',e=>e.value)==='10','al quitar un filtro vacío vuelve el número pedido');ok(await num('#n-de',q)===ids.filter(c=>hist[c]?.includes('f')).length,'solo las falladas alguna vez');
+// 7. Móvil
+await q.setViewport({width:390,height:844});for(const h of['examen','estudio','preguntas']){await q.click(`[data-ir="${h}"]`);await S(80);ok(await q.evaluate(()=>document.documentElement.scrollWidth<=innerWidth&&document.querySelector('#nav').scrollWidth<=document.querySelector('#nav').clientWidth),'móvil sin desbordar: '+h);if(h!=='examen')await foto('g_m_'+h,q)}
+console.log('errores de consola:',p.errs,b.errs,q.errs,'· fallos:',mal);await t.fin()})().catch(e=>{console.log('✗ '+e.stack);process.exit(1)});

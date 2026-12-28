@@ -9,7 +9,8 @@ Repositorio público. Un `push` a `main` publica https://izanurrutikoetxea.githu
 4. El mismo `web/` se sube al artefacto de Claude.
 
 ## Reglas
-- **No perder historiales.** Los exámenes están en el `localStorage` de cada persona (`mercantil-examen-<id>`) y guardan ids de preguntas. No cambiar ni reutilizar ids, ni la clave, ni el formato sin leer también el anterior. `comprobar.cjs` impide publicar si desaparece un id de `banco/ids.txt`.
+- **No perder historiales.** Los exámenes están en el `localStorage` de cada persona (`mercantil-examen-<id>`) y las sesiones de estudio también (`mercantil-estudio-<id>`); guardan ids de preguntas. No cambiar ni reutilizar ids, ni la clave, ni el formato sin leer también el anterior. `comprobar.cjs` impide publicar si desaparece un id de `banco/ids.txt`.
+- Estado de cada contenido (tarjeta y test comparten el mismo), calculado siempre del historial: Pendiente (sin empezar), Estudiando (menos de 3 veces), Por reforzar (algún fallo en las 3 últimas), Estudiada (3 últimas bien). Una sesión de estudio cuenta una vez y no entra en los porcentajes de los exámenes. Sus cuatro colores los pidió Izan: son la excepción a «sin verde» de Cabina, solo en el punto y con su nombre.
 - Todo contenido existe como tarjeta (`.c`) y como test (`.t`), con su quórum si lo tiene.
 - Manda el articulario; si el BOE vigente difiere, se avisa en «Texto vigente» (`banco/ojo.txt`).
 - El texto no se selecciona y lleva el cursor normal; solo los campos donde se escribe llevan el cursor de texto.
