@@ -90,6 +90,7 @@ select.campo option{background:var(--p);color:var(--tx)}
 .tema b{font-size:13.5px;line-height:18px;font-weight:600;font-stretch:108%}
 .tema small{font-size:12px;color:var(--mu);text-align:right;line-height:16px}
 .temas.algunos .tema[aria-pressed=false] b{color:var(--mu)}
+.clases{margin-bottom:26px}.clases .tema:nth-child(-n+2){border-top:0!important}
 
 /* Número de preguntas */
 .num{display:flex;align-items:baseline;gap:12px;color:var(--mu)}
@@ -211,7 +212,7 @@ dialog :focus-visible{outline:2px solid var(--tx);outline-offset:2px}
   .rejilla{padding:0 8px}.pie{padding:16px 18px 28px}.marcha{padding:0 8px}
   .mod{padding:18px 16px}.btn,.campo{min-height:44px}.campo,.filtros .campo,.num input{font-size:16px}.num input{font-size:34px}
   .segc button{padding:14px 12px}.chip{min-height:44px;padding:0 16px}
-  .temas{grid-template-columns:minmax(0,1fr)}.tema{min-height:50px}
+  .temas{grid-template-columns:minmax(0,1fr)}.tema{min-height:50px}.clases .tema:nth-child(2){border-top:1px solid var(--ln)!important}
   .kpis{grid-template-columns:repeat(2,minmax(0,1fr))}.kpi:nth-child(odd){border-color:transparent;padding-left:0}
   .carta{padding:18px 16px 20px;min-height:320px}.frente.lg b{font-size:38px}.enun{font-size:18px}
   .ex{grid-template-columns:repeat(2,minmax(0,1fr))}.ex>div:nth-child(3){order:-1}.ex>div:first-child{order:-2}.ex>div:nth-child(2),.ex .n,.tira{grid-column:1/-1;text-align:left}
@@ -273,7 +274,11 @@ const baraja=(a,r=Math.random)=>{a=[...a];for(let i=a.length-1;i>0;i--){const j=
 
 /* ───────── Datos ───────── */
 const LEY={CE:['Constitución Española','de la'],CC:['Código Civil','del'],CCom:['Código de Comercio','del'],LSC:['Ley de Sociedades de Capital','de la'],TRLC:['Ley Concursal','de la']};
-const CLASE={a:'Artículo',d:'Definición',m:'Tema concreto'}, clase=i=>CLASE[i.c==='x'?'m':i.c];
+const CLASE={a:'Artículo',d:'Definición',m:'Tema concreto'}, grupo=i=>i.c==='x'?'m':i.c, clase=i=>CLASE[grupo(i)];
+const CLASES={a:'Artículos',d:'Definiciones',m:'Temas concretos'};
+/* Tipos elegidos, en su orden; ninguno o los tres es lo mismo que todos: [] */
+const sanoCl=l=>{const r=Object.keys(CLASES).filter(k=>Array.isArray(l)&&l.includes(k));return r.length===3?[]:r};
+const clasesTxt=l=>l.length?cap(l.map(k=>CLASES[k].toLowerCase()).join(' y ')):'Todos los tipos';
 const MODO={c:'Tarjeta',t:'Test'}, TIPO={todo:'Cualquiera',c:'Tarjetas',t:'Test'};
 const PRIO={azar:'Aleatorio',menos:'Menos veces hechas',fallo:'Más veces falladas'};
 const PRIO_AYUDA={azar:'Sin orden: cualquiera de las preguntas elegidas puede salir.',menos:'Primero las que has hecho menos veces.',fallo:'Primero las que más has fallado. Si no llegan al número pedido, se completa con el resto.'};
@@ -309,7 +314,7 @@ const temaTxt=q=>q.i.t.length>1?'Temas '+q.i.t.join(', '):'Tema '+q.i.t[0];
 const temaLargo=q=>{const i=q.i;if(!i.s)return temaTxt(q);const t=TEMAS[i.t[0]-1],k=i.s.slice(String(i.t[0]).length).replace(/^\./,'');return`Tema ${i.t[0]}: ${t.s[k]||t.t}`};
 
 /* ───────── Historial: un documento por examen, privado de quien lo hace ─────────
-   {v,inicio,fin,estado,filtros:{max,temas,prio,tipo},p:[ids],r:'a' acertada 'f' fallada '.' sin responder,o:opción marcada,mod}
+   {v,inicio,fin,estado,filtros:{max,temas,clases,prio,tipo},p:[ids],r:'a' acertada 'f' fallada '.' sin responder,o:opción marcada,mod}
    Las veces hechas, acertadas y falladas se calculan sumando estos documentos: no se guardan contadores. */
 const EX=new Map(), ST=new Map(), LS='mercantil-examen-';
 const nube={db:null,base:null,estado:'cargando',primera:false};
@@ -317,7 +322,7 @@ const cadena=new Map(), reloj=new Map(), fallos=new Set(), borrados=new Set();
 function sano(id,d){if(!d||typeof d!=='object'||!Array.isArray(d.p))return null;const p=d.p.filter(x=>typeof x==='string');const f=d.filtros||{};
   const s=(v,re)=>(String(v??'').replace(re,'.')+'.'.repeat(p.length)).slice(0,p.length);
   return{id,v:1,inicio:+d.inicio||0,fin:+d.fin||0,estado:d.estado==='curso'?'curso':'hecho',mod:+d.mod||0,p,r:s(d.r,/[^af.]/g),o:s(d.o,/[^0-3.]/g),
-    filtros:{max:+f.max||p.length,temas:Array.isArray(f.temas)?f.temas.map(Number).filter(n=>n>=1&&n<=12):[],prio:PRIO[f.prio]?f.prio:'azar',tipo:TIPO[f.tipo]?f.tipo:'todo'}}}
+    filtros:{max:+f.max||p.length,temas:Array.isArray(f.temas)?f.temas.map(Number).filter(n=>n>=1&&n<=12):[],clases:sanoCl(f.clases),prio:PRIO[f.prio]?f.prio:'azar',tipo:TIPO[f.tipo]?f.tipo:'todo'}}}
 function suma(){ST.clear();for(const x of EX.values())x.p.forEach((id,i)=>{const r=x.r[i];if(r==='.')return;let s=ST.get(id);if(!s)ST.set(id,s={n:0,a:0,f:0});s.n++;s[r]++})}
 const st=id=>ST.get(id)||{n:0,a:0,f:0};
 const cuenta=x=>{let a=0,f=0;for(const c of x.r)c==='a'?a++:c==='f'&&f++;return{a,f,n:a+f,t:x.p.length}};
@@ -376,9 +381,10 @@ $('nueva').onclick=e=>e.target.closest('button')&&location.reload();
 if(WEB){document.addEventListener('visibilitychange',()=>!document.hidden&&mira());setInterval(mira,6e5)}
 
 /* ───────── Configurar el examen ───────── */
-const cfg=Object.assign({n:20,temas:[],tipo:'todo',prio:'azar'},(c=>c&&typeof c==='object'?c:{})(lee('mercantil-filtros')));
-if(!Array.isArray(cfg.temas))cfg.temas=[];if(!TIPO[cfg.tipo])cfg.tipo='todo';if(!PRIO[cfg.prio])cfg.prio='azar';cfg.n=Math.max(0,Math.floor(+cfg.n||0));
-const fondo=()=>Q.filter(q=>(cfg.tipo==='todo'||q.m===cfg.tipo)&&(!cfg.temas.length||q.i.t.some(t=>cfg.temas.includes(t))));
+const cfg=Object.assign({n:20,temas:[],clases:[],tipo:'todo',prio:'azar'},(c=>c&&typeof c==='object'?c:{})(lee('mercantil-filtros')));
+if(!Array.isArray(cfg.temas))cfg.temas=[];cfg.clases=sanoCl(cfg.clases);if(!TIPO[cfg.tipo])cfg.tipo='todo';if(!PRIO[cfg.prio])cfg.prio='azar';cfg.n=Math.max(0,Math.floor(+cfg.n||0));
+const vaTipo=q=>cfg.tipo==='todo'||q.m===cfg.tipo, vaClase=q=>!cfg.clases.length||cfg.clases.includes(grupo(q.i)), vaTema=q=>!cfg.temas.length||q.i.t.some(t=>cfg.temas.includes(t));
+const fondo=()=>Q.filter(q=>vaTipo(q)&&vaClase(q)&&vaTema(q));
 const temasTxt=t=>!t.length?'Todos los temas':(t.length>1?'Temas ':'Tema ')+t.join(', ');
 /* Ordena por la prioridad elegida y, a igualdad, al azar; la pareja tarjeta/test del mismo contenido se deja para el final de su grupo */
 function elige(n){const clave=cfg.prio==='menos'?q=>st(q.id).n:cfg.prio==='fallo'?q=>-st(q.id).f:()=>0;const g=new Map();
@@ -388,9 +394,11 @@ function elige(n){const clave=cfg.prio==='menos'?q=>st(q.id).n:cfg.prio==='fallo
 const medio=()=>[...EX.values()].filter(x=>x.estado==='curso').sort((a,b)=>b.mod-a.mod)[0];
 
 function vExamen(){Z.innerHTML=`<div class="rejilla"><div id="medio" hidden></div>
-  <section class="mod c7"><div class="mod-h"><h2>Temas</h2><span class="mod-x" id="t-cu"></span></div><div class="temas" id="temas"></div></section>
+  <section class="mod c7"><div class="mod-h"><h2 id="l-clases">Tipo de preguntas</h2></div>
+    <div class="temas clases" id="clases" role="group" aria-labelledby="l-clases">${Object.entries({todas:'Todos los tipos',...CLASES}).map(([k,t])=>`<button class="tema" data-clase="${k}"><i></i><b>${t}</b><small></small></button>`).join('')}</div>
+    <div class="mod-h"><h2>Temas</h2><span class="mod-x" id="t-cu"></span></div><div class="temas" id="temas"></div></section>
   <section class="mod c5"><div class="mod-h"><h2>Tu examen</h2></div>
-    <p class="sec" style="margin-top:0" id="l-tipo">Tipo de preguntas</p><div class="segc" role="group" aria-labelledby="l-tipo" id="tipos">${Object.entries(TIPO).map(([k,t])=>`<button data-tipo="${k}">${t}</button>`).join('')}</div>
+    <p class="sec" style="margin-top:0" id="l-tipo">Formato</p><div class="segc" role="group" aria-labelledby="l-tipo" id="tipos">${Object.entries(TIPO).map(([k,t])=>`<button data-tipo="${k}">${t}</button>`).join('')}</div>
     <label class="sec" for="prio">Dar prioridad a</label><select class="campo" id="prio">${Object.entries(PRIO).map(([k,t])=>`<option value="${k}">${t}</option>`).join('')}</select><p class="ayuda" id="prio-a"></p>
     <label class="sec" for="n" style="margin-top:12px">Número máximo de preguntas</label>
     <div class="num"><input id="n" type="number" inputmode="numeric" min="0" step="1"><span id="n-de"></span></div>
@@ -400,24 +408,26 @@ function vExamen(){Z.innerHTML=`<div class="rejilla"><div id="medio" hidden></di
   $('n').value=cfg.n;$('prio').value=cfg.prio;
   $('n').oninput=e=>{cfg.n=Math.max(0,Math.floor(+e.target.value||0));pCfg('n')};$('n').onblur=()=>pCfg();
   $('n-r').oninput=e=>{cfg.n=+e.target.value;pCfg()};$('prio').onchange=e=>{cfg.prio=e.target.value;pCfg()};pCfg()}
-function pCfg(de){if(!$('temas'))return;const base=Q.filter(q=>cfg.tipo==='todo'||q.m===cfg.tipo),max=fondo().length;
+function pCfg(de){if(!$('temas'))return;const base=Q.filter(q=>vaTipo(q)&&vaClase(q)),max=fondo().length;
   if(de!=='n')cfg.n=Math.min(cfg.n,max);const n=Math.min(cfg.n,max);pon('mercantil-filtros',cfg);
   const por=TEMAS.map(()=>({q:0,n:0,a:0}));for(const q of base){const s=st(q.id);for(const t of q.i.t){const p=por[t-1];p.q++;p.n+=s.n;p.a+=s.a}}
   const foco=document.activeElement?.dataset?.tema;
   $('temas').innerHTML=`<button class="tema todos" data-tema="0" aria-pressed="${!cfg.temas.length}"><i></i><b>Todos los temas</b><small>${pl(base.length,'pregunta','preguntas')}</small></button>`+TEMAS.map((t,i)=>`<button class="tema" data-tema="${t.n}" aria-pressed="${cfg.temas.includes(t.n)}"><i></i><b>${t.n}. ${E(t.t)}</b><small>${nf.format(por[i].q)}${por[i].n?`<br>${pc(por[i].a,por[i].n)} % acierto`:''}</small></button>`).join('');
   if(foco!==undefined)$('temas').querySelector(`[data-tema="${foco}"]`)?.focus();
   $('temas').classList.toggle('algunos',cfg.temas.length>0);$('t-cu').textContent=cfg.temas.length?pl(cfg.temas.length,'tema elegido','temas elegidos'):'';
+  const pc3={todas:0,a:0,d:0,m:0};for(const q of Q)if(vaTipo(q)&&vaTema(q)){pc3.todas++;pc3[grupo(q.i)]++}
+  $('clases').classList.toggle('algunos',cfg.clases.length>0);$('clases').querySelectorAll('button').forEach(b=>{const k=b.dataset.clase;b.setAttribute('aria-pressed',k==='todas'?!cfg.clases.length:cfg.clases.includes(k));b.lastElementChild.textContent=nf.format(pc3[k])});
   $('tipos').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.tipo===cfg.tipo));
   $('prio-a').textContent=PRIO_AYUDA[cfg.prio];$('n').max=max;if(de!=='n')$('n').value=n;$('n-de').textContent=`de ${nf.format(max)} disponibles`;
   const r=$('n-r');r.max=max;r.value=n;r.style.setProperty('--v',(max?100*n/max:0)+'%');
   Z.querySelectorAll('[data-n]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==='todas'?n===max&&max>0:+b.dataset.n===n));
   const b=$('empezar');b.textContent=n?`Empezar examen de ${pl(n,'pregunta','preguntas')}`:'Elige al menos 1 pregunta';b.setAttribute('aria-disabled',!n);
-  const x=medio(),m=$('medio');m.hidden=!x;if(x){const c=cuenta(x);m.className='aviso';m.innerHTML=`<p><b class="t-av">Examen a medias</b> · ${c.n} de ${pl(c.t,'pregunta','preguntas')} · ${E(temasTxt(x.filtros.temas))} · ${E(TIPO[x.filtros.tipo])}</p><button class="btn btn-pri" data-seguir="${E(x.id)}">Continuar</button><button class="btn" data-terminar="${E(x.id)}">Terminar</button>`}}
+  const x=medio(),m=$('medio');m.hidden=!x;if(x){const c=cuenta(x);m.className='aviso';m.innerHTML=`<p><b class="t-av">Examen a medias</b> · ${c.n} de ${pl(c.t,'pregunta','preguntas')} · ${E(temasTxt(x.filtros.temas))} · ${clasesTxt(x.filtros.clases)} · ${E(TIPO[x.filtros.tipo])}</p><button class="btn btn-pri" data-seguir="${E(x.id)}">Continuar</button><button class="btn" data-terminar="${E(x.id)}">Terminar</button>`}}
 
 /* ───────── Hacer el examen ───────── */
 const S={ruta:'examen',id:null,i:0,vuelta:false,gira:false,det:'todas',ab:new Set(),conf:false,copia:''};
 function empieza(){const n=Math.min(cfg.n,fondo().length);if(!n)return;const p=elige(n).map(q=>q.id);
-  const x={id:'e'+Date.now().toString(36)+Math.random().toString(36).slice(2,4),v:1,inicio:Date.now(),fin:0,estado:'curso',filtros:{max:n,temas:[...cfg.temas],prio:cfg.prio,tipo:cfg.tipo},p,r:'.'.repeat(n),o:'.'.repeat(n),mod:0};
+  const x={id:'e'+Date.now().toString(36)+Math.random().toString(36).slice(2,4),v:1,inicio:Date.now(),fin:0,estado:'curso',filtros:{max:n,temas:[...cfg.temas],clases:[...cfg.clases],prio:cfg.prio,tipo:cfg.tipo},p,r:'.'.repeat(n),o:'.'.repeat(n),mod:0};
   guarda(x);seguir(x.id)}
 function seguir(id){const x=EX.get(id);if(!x)return;S.id=id;S.i=Math.max(0,x.r.indexOf('.'));S.vuelta=false;ir('haciendo')}
 function termina(id){const x=EX.get(id);if(!x)return ir('examen');if(!cuenta(x).n){borra(id);S.id=null;aviso('Examen descartado: no habías respondido ninguna pregunta.');return S.ruta==='examen'?pCfg():ir('examen')}
@@ -451,7 +461,7 @@ async function gira(){if(S.gira||S.vuelta)return;S.gira=true;const c=$('carta');
 
 /* ───────── Exámenes realizados ───────── */
 const dur=x=>{const m=Math.max(1,Math.round((x.fin-x.inicio)/60000));return m<60?`${m} min`:`${Math.floor(m/60)} h ${m%60} min`};
-const filtTxt=x=>`${temasTxt(x.filtros.temas)} · ${TIPO[x.filtros.tipo]==='Cualquiera'?'Tarjetas y test':TIPO[x.filtros.tipo]} · ${PRIO[x.filtros.prio]} · Máximo ${nf.format(x.filtros.max)}`;
+const filtTxt=x=>`${temasTxt(x.filtros.temas)} · ${clasesTxt(x.filtros.clases)} · ${TIPO[x.filtros.tipo]==='Cualquiera'?'Tarjetas y test':TIPO[x.filtros.tipo]} · ${PRIO[x.filtros.prio]} · Máximo ${nf.format(x.filtros.max)}`;
 const tira=c=>`<span class="tira" aria-hidden="true">${c.a?`<i style="flex:${c.a}"></i>`:''}${c.f?`<i class="f" style="flex:${c.f}"></i>`:''}${c.t-c.n?`<i class="s" style="flex:${c.t-c.n}"></i>`:''}</span>`;
 const espera=()=>nube.estado==='cargando'?'<strong>Cargando tu historial…</strong>':nube.estado==='espera'?'<strong>Tu historial no ha cargado</strong>Vuelve a abrir la página para intentarlo otra vez.':'';
 function vRealizados(){const l=[...EX.values()].sort((a,b)=>b.inicio-a.inicio);let A=0,F=0;for(const s of ST.values()){A+=s.a;F+=s.f}
@@ -481,13 +491,13 @@ const F_AC={'':'Cualquiera',a:'Menos del 50 %',b:'Del 50 al 79 %',c:'80 % o más
 const F_ORD={tema:'Por tema',n1:'Más veces hechas',n0:'Menos veces hechas',f1:'Más veces falladas',f0:'Menos veces falladas',a1:'Más veces acertadas',a0:'Menos veces acertadas'};
 const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function vPreguntas(){const s=(id,t,o)=>`<label for="${id}">${t}<select class="campo" id="${id}">${Object.entries(o).map(([k,v])=>`<option value="${k}">${E(v)}</option>`).join('')}</select></label>`;
-  Z.innerHTML=`<div class="rejilla"><section class="mod"><div class="filtros"><label for="f-b">Buscar<input class="campo" id="f-b" type="search" placeholder="Palabra o número de artículo" autocomplete="off"></label>${s('f-tipo','Tipo',{'':'Tarjetas y test',c:'Tarjetas',t:'Test'})}${s('f-clase','Contenido',{'':'Cualquiera',a:'Artículos',d:'Definiciones',m:'Temas concretos'})}<label for="f-tema">Tema<select class="campo" id="f-tema"><option value="">Todos los temas</option>${TEMAS.map(t=>`<option value="${t.n}">${t.n}. ${E(t.t)}</option>`).join('')}</select></label>${s('f-veces','Veces hecha',F_VECES)}${s('f-ac','Acierto',F_AC)}${s('f-fa','Fallo',F_FA)}${s('f-ord','Ordenar por',F_ORD)}</div></section>
-  <section class="mod"><div class="mod-h"><h2 id="l-n" role="status"></h2><button class="btn" id="l-lim" style="margin-left:auto" hidden>Quitar filtros</button></div><table class="tabla"><colgroup><col><col class="k3" style="width:70px"><col class="k3" style="width:118px"><col style="width:92px"><col style="width:70px"><col style="width:104px"><col style="width:104px"></colgroup><thead><tr><th scope="col">Pregunta</th><th scope="col" class="k3">Tipo</th><th scope="col" class="k3">Contenido</th><th scope="col">Tema</th>${[['n','Hecha'],['a','Acertada'],['f','Fallada']].map(([k,t])=>`<th scope="col" class="num-c"><button data-ord="${k}">${t}</button></th>`).join('')}</tr></thead><tbody id="l-t"></tbody></table><div id="l-v"></div><button class="btn" id="l-mas" style="margin-top:14px" hidden></button></section></div>`;
+  Z.innerHTML=`<div class="rejilla"><section class="mod"><div class="filtros"><label for="f-b">Buscar<input class="campo" id="f-b" type="search" placeholder="Palabra o número de artículo" autocomplete="off"></label>${s('f-tipo','Formato',{'':'Tarjetas y test',c:'Tarjetas',t:'Test'})}${s('f-clase','Tipo de pregunta',{'':'Cualquiera',a:'Artículos',d:'Definiciones',m:'Temas concretos'})}<label for="f-tema">Tema<select class="campo" id="f-tema"><option value="">Todos los temas</option>${TEMAS.map(t=>`<option value="${t.n}">${t.n}. ${E(t.t)}</option>`).join('')}</select></label>${s('f-veces','Veces hecha',F_VECES)}${s('f-ac','Acierto',F_AC)}${s('f-fa','Fallo',F_FA)}${s('f-ord','Ordenar por',F_ORD)}</div></section>
+  <section class="mod"><div class="mod-h"><h2 id="l-n" role="status"></h2><button class="btn" id="l-lim" style="margin-left:auto" hidden>Quitar filtros</button></div><table class="tabla"><colgroup><col><col class="k3" style="width:78px"><col class="k3" style="width:118px"><col style="width:92px"><col style="width:70px"><col style="width:104px"><col style="width:104px"></colgroup><thead><tr><th scope="col">Pregunta</th><th scope="col" class="k3">Formato</th><th scope="col" class="k3">Tipo</th><th scope="col">Tema</th>${[['n','Hecha'],['a','Acertada'],['f','Fallada']].map(([k,t])=>`<th scope="col" class="num-c"><button data-ord="${k}">${t}</button></th>`).join('')}</tr></thead><tbody id="l-t"></tbody></table><div id="l-v"></div><button class="btn" id="l-mas" style="margin-top:14px" hidden></button></section></div>`;
   const m={b:'f-b',tipo:'f-tipo',clase:'f-clase',tema:'f-tema',veces:'f-veces',ac:'f-ac',fa:'f-fa',ord:'f-ord'};
   for(const[k,id]of Object.entries(m)){const c=$(id);c.value=L[k];c.oninput=()=>{L[k]=c.value;L.n=50;L.ab=null;pLista()}}
   $('l-lim').onclick=()=>{for(const k in m)if(k!=='ord'){L[k]='';$(m[k]).value=''}L.n=50;L.ab=null;pLista();$('f-b').focus()};$('l-mas').onclick=()=>{L.n+=50;pLista()};pLista()}
 function filtra(){const b=norm(L.b).split(/\s+/).filter(Boolean);let l=Q.filter(q=>{const s=st(q.id),p=s.n?100*s.a/s.n:-1;
-    return(!L.tipo||q.m===L.tipo)&&(!L.clase||(q.i.c==='x'?'m':q.i.c)===L.clase)&&(!L.tema||q.i.t.includes(+L.tema))&&(!L.veces||(L.veces==='0'?!s.n:s.n>=+L.veces))
+    return(!L.tipo||q.m===L.tipo)&&(!L.clase||grupo(q.i)===L.clase)&&(!L.tema||q.i.t.includes(+L.tema))&&(!L.veces||(L.veces==='0'?!s.n:s.n>=+L.veces))
       &&(!L.ac||s.n&&(L.ac==='a'?p<50:L.ac==='b'?p>=50&&p<80:p>=80))&&(!L.fa||(L.fa==='a'?s.n&&!s.f:L.fa==='b'?s.f:s.n&&2*s.f>=s.n))&&b.every(w=>/^\d+$/.test(w)?new RegExp('(^|\\D)'+w+'(\\D|$)').test(q.bus):q.bus.includes(w))});
   if(L.ord!=='tema'){const k=L.ord[0],d=L.ord[1]==='1'?-1:1;l=l.map((q,i)=>[q,i]).sort((x,y)=>d*(st(x[0].id)[k]-st(y[0].id)[k])||x[1]-y[1]).map(x=>x[0])}return l}
 function pLista(){if(!$('l-t'))return;const l=filtra(),v=l.slice(0,L.n),act=[L.b,L.tipo,L.clase,L.tema,L.veces,L.ac,L.fa].some(Boolean);
@@ -515,6 +525,7 @@ Z.onclick=e=>{const b=e.target.closest('button'),d=b?.dataset;
   if(!b){const f=e.target.closest('tr[data-fila]');if(f&&!getSelection().toString())abreFila(f.dataset.fila);return}
   if(d.art)return ficha(d.art);if(b.id==='copia-g')return guardaCopia();if(b.id==='copia-c')return $('copia-f').click();if(d.ir)return ir(d.ir);
   if(d.tema!==undefined){const t=+d.tema;if(!t)cfg.temas=[];else cfg.temas=cfg.temas.includes(t)?cfg.temas.filter(x=>x!==t):[...cfg.temas,t].sort((x,y)=>x-y);if(cfg.temas.length===TEMAS.length)cfg.temas=[];return pCfg()}
+  if(d.clase){cfg.clases=d.clase==='todas'?[]:sanoCl(cfg.clases.includes(d.clase)?cfg.clases.filter(k=>k!==d.clase):[...cfg.clases,d.clase]);return pCfg()}
   if(d.tipo){cfg.tipo=d.tipo;return pCfg()}
   if(d.n){cfg.n=d.n==='todas'?fondo().length:+d.n;return pCfg()}
   if(b.id==='empezar')return empieza();if(d.seguir)return seguir(d.seguir);if(d.terminar)return termina(d.terminar);
