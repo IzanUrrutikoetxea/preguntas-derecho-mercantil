@@ -6,6 +6,7 @@ Web para preparar la asignatura: https://izanurrutikoetxea.github.io/preguntas-d
 
 - `web/`: lo que se publica.
 - `banco/`: textos de las preguntas y `build.cjs`, que genera los JSON de `web/`.
+- `servidor/`: opcional; une el historial de los dispositivos de una persona a través de su propio Tailscale.
 - `pruebas/`: pruebas en Chrome sin ventana (`npm install` y `npm run pruebas`).
 
 Cada `push` a `main` comprueba el banco y publica la web.

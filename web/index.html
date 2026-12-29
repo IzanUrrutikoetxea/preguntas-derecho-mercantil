@@ -370,13 +370,13 @@ const local=T=>{const m=new Map();try{for(let i=0;i<localStorage.length;i++){con
 const mete=()=>{for(const[id,x]of local())de(id).m.set(id,x);suma()};
 
 let lleno=false;
-function guarda(x,ya){x.mod=Date.now();de(x.id).m.set(x.id,x);suma();lleno=!pon(de(x.id).ls+x.id,doc(x));programa(x.id,ya?0:1200);estado()}
+function guarda(x,ya){x.mod=Math.max(Date.now(),(x.mod||0)+1);de(x.id).m.set(x.id,x);suma();lleno=!pon(de(x.id).ls+x.id,doc(x));programa(x.id,ya?0:1200);cambiado(x.id,ya);estado()}
 function programa(id,ms){clearTimeout(reloj.get(id));reloj.set(id,setTimeout(()=>{reloj.delete(id);sube(id)},ms))}
 const encola=(id,fn)=>{const p=(cadena.get(id)||Promise.resolve()).then(fn);cadena.set(id,p.catch(()=>{}));return p};
 function sube(id,n=0){const T=de(id);if(!T.primera)return;
   encola(id,async()=>{const x=T.m.get(id);if(!x||borrados.has(id))return;const m=x.mod;await nube.db.doc(ruta1(id)).set(doc(x));if(T.m.get(id)?.mod===m)quita(T.ls+id);fallos.delete(id)})
   .catch(()=>{fallos.add(id);if(n<4)setTimeout(()=>sube(id,n+1),2000*2**n)}).finally(estado)}
-async function borra(id){const T=de(id),x=T.m.get(id);borrados.add(id);T.m.delete(id);quita(T.ls+id);suma();
+async function borra(id){const T=de(id),x=T.m.get(id);borrados.add(id);T.m.delete(id);quita(T.ls+id);suma();if(WEB){const b=lee(V.b,{});b[id]=Math.max(Date.now(),x?.mod||0);pon(V.b,b);prontoSinc(0)}
   if(T.primera)try{await encola(id,()=>nube.db.doc(ruta1(id)).delete())}catch{borrados.delete(id);if(x){T.m.set(id,x);suma()}aviso('No se ha podido borrar el examen. Prueba otra vez.');refresca()}}
 function sueltaTodo(){for(const id of reloj.keys()){clearTimeout(reloj.get(id));reloj.delete(id);sube(id)}}
 addEventListener('pagehide',sueltaTodo);document.addEventListener('visibilitychange',()=>document.hidden&&sueltaTodo());
@@ -387,17 +387,48 @@ function recibe(T,snap){const vistos=new Set(),deCache=!!snap.metadata?.fromCach
     if(!T.primera){T.primera=true;if(TT.every(t=>t.primera))nube.estado='nube';for(const[id,x]of loc){const s=snap.docs.find(d=>d.id===id);if(!s||(+s.data()?.mod||0)<x.mod)sube(id);else quita(T.ls+id)}}}
   estado();if(cambio){suma();refresca()}}
 async function conecta(){mete();refresca();estado();
-  if(!window.claude?.use){nube.estado='local';estado();return refresca()}
+  if(!window.claude?.use){nube.estado='local';estado();refresca();return sinc()}
   const t=setTimeout(()=>{if(nube.estado==='cargando'){nube.estado='espera';estado();refresca()}},10000);
   try{const[db,user]=await Promise.all([claude.use('db'),claude.use('user')]);const uid=db&&user?await user.id():null;
     if(!uid){clearTimeout(t);nube.estado='local';estado();return refresca()}
     nube.db=db;nube.base=`data/users/${uid}/mercantil`;
     for(const T of TT)db.collection(nube.base+'/'+T.col).onSnapshot(s=>{recibe(T,s);if(nube.estado==='nube')clearTimeout(t)},()=>{if(!T.primera){clearTimeout(t);nube.estado='espera'}estado();refresca()});
   }catch{clearTimeout(t);nube.estado='espera';estado();refresca()}}
-function estado(){const n=nube.estado,g=$('guardado'),mal=fallos.size||lleno&&n!=='nube';
-  g.textContent=lleno&&n!=='nube'?'Error: este navegador no deja guardar tu historial':n==='local'?'Tu historial se guarda solo en este navegador':n==='cargando'?'Cargando tu historial…':n==='espera'?'Tu historial no ha cargado. Lo que hagas se guarda en este navegador y se sube al conectar':fallos.size?'Error al guardar en tu cuenta. Queda una copia en este navegador':local().size?'Guardando…':'Historial guardado en tu cuenta';
+function estado(){const n=nube.estado,g=$('guardado'),mal=fallos.size||lleno&&n!=='nube';if($('sinc-e'))$('sinc-e').textContent=sincTxt();
+  g.textContent=lleno&&n!=='nube'?'Error: este navegador no deja guardar tu historial':n==='local'?(vin()?sincTxt():'Tu historial se guarda solo en este navegador'):n==='cargando'?'Cargando tu historial…':n==='espera'?'Tu historial no ha cargado. Lo que hagas se guarda en este navegador y se sube al conectar':fallos.size?'Error al guardar en tu cuenta. Queda una copia en este navegador':local().size?'Guardando…':'Historial guardado en tu cuenta';
   g.className=mal?'t-er':''}
 const aviso=t=>{$('voz').textContent=t};
+
+/* ───────── Vincular dispositivos (solo en la web) ─────────
+   Un servidor propio dentro de Tailscale (servidor/) une los historiales. Este navegador sigue guardándolo todo: sin
+   conexión no cambia nada y lo pendiente se sube después. V.p {id:mod} cambios sin subir, V.b {id:hora} borrados. */
+const V={v:'mercantil-vinculo',p:'mercantil-pendiente',b:'mercantil-borrados'}, SI={va:false,otra:false,mal:'',ok:0,reloj:0};
+const hostVin=h=>typeof h==='string'&&(/^[a-z0-9-]+\.[a-z0-9-]+\.ts\.net(:\d{1,5})?$/.test(h)||VERSION==='dev'&&/^localhost:\d+$/.test(h))?h:null;
+const vin=()=>WEB?hostVin(lee(V.v,null)?.host):null;
+const sincTxt=()=>SI.mal?SI.mal:SI.ok?'Historial sincronizado con tus dispositivos a las '+new Date(SI.ok).toLocaleTimeString('es-ES',{hour:'2-digit',minute:'2-digit'}):'Sincronizando tu historial…';
+function prontoSinc(ms){if(!vin())return;clearTimeout(SI.reloj);SI.reloj=setTimeout(sinc,ms)}
+function cambiado(id,ya){if(!vin())return;const p=lee(V.p,{});p[id]=de(id).m.get(id)?.mod||0;pon(V.p,p);prontoSinc(ya?0:1200)}
+async function sinc(){const host=vin();if(!host)return;if(SI.va){SI.otra=true;return}SI.va=true;clearTimeout(SI.reloj);
+  try{let pide=[];for(let vuelta=0;vuelta<2;vuelta++){const hay={},docs={},env={};mete();
+      for(const T of TT)for(const x of T.m.values())hay[x.id]=x.mod;
+      for(const id of new Set([...Object.keys(lee(V.p,{})),...pide])){const x=de(id).m.get(id);if(x){docs[id]=doc(x);env[id]=x.mod}}
+      const r=await fetch((host.startsWith('localhost')?'http://':'https://')+host+'/sinc',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({hay,docs,borrados:lee(V.b,{})}),signal:AbortSignal.timeout(20000)});
+      if(!r.ok)throw Error(r.status);const d=await r.json();if(!d||typeof d.docs!=='object'||typeof d.borrados!=='object'||!Array.isArray(d.quiere))throw Error('respuesta');if(vin()!==host)return;
+      let cambio=false;const b=lee(V.b,{});
+      for(const[id,t]of Object.entries(d.borrados)){b[id]=Math.max(b[id]||0,+t||0);const T=de(id),x=T.m.get(id);if(x&&x.mod<=t){T.m.delete(id);quita(T.ls+id);cambio=true}}
+      pon(V.b,b);
+      for(const[id,v]of Object.entries(d.docs)){const T=de(id),x=/^[es]\w{1,40}$/.test(id)?T.sano(id,v):null;if(!x||!x.p.length||b[id]>=x.mod||T.m.get(id)?.mod>=x.mod)continue;T.m.set(id,x);if(!pon(T.ls+id,doc(x)))lleno=true;cambio=true}
+      const p=lee(V.p,{});for(const id in p)if(env[id]===p[id]||!de(id).m.has(id))delete p[id];pon(V.p,p);
+      if(cambio){suma();refresca()}
+      SI.mal='';SI.ok=Date.now();pide=d.quiere.filter(id=>de(id).m.has(id));if(!pide.length)break}}
+  catch(e){SI.mal=e.message==='403'?'Tu servidor no reconoce este dispositivo. Tu historial sigue guardado aquí':'Sin conexión con tu servidor. Tu historial se guarda aquí y se subirá al conectar Tailscale'}
+  finally{SI.va=false;estado();if(SI.otra){SI.otra=false;prontoSinc(300)}}}
+async function vincula(){const host=S.vinc;if(!host)return;S.vincE='va';while(SI.va)await new Promise(r=>setTimeout(r,50));const antes=lee(V.v,null),p={};mete();for(const T of TT)for(const x of T.m.values())p[x.id]=x.mod;SI.ok=0;SI.mal='';
+  pon(V.p,p);pon(V.v,{host});vRealizados();await sinc();
+  if(SI.ok){S.vinc=null;S.vincE='';ir('realizados');vRealizados();aviso('Dispositivo vinculado.')}
+  else{antes?pon(V.v,antes):quita(V.v);S.vincE='mal';estado();vRealizados()}}
+if(WEB){addEventListener('online',()=>sinc());document.addEventListener('visibilitychange',()=>sinc());setInterval(()=>document.hidden||sinc(),60000)}
+const vincHTML=()=>!S.vinc?'':`<section class="mod"><div class="mod-h"><h2>Vincular este dispositivo</h2></div><p class="mu">Tu historial de este navegador (${pl(EX.size,'examen','exámenes')} y ${pl(ES.size,'sesión','sesiones')} de estudio) se unirá con el de tus otros dispositivos en <b>${E(S.vinc)}</b>. No se pierde ninguno. Hazlo solo si ese servidor es tuyo.</p><div class="herr" style="margin-top:14px"><button class="btn btn-pri" id="vinc-si" ${S.vincE==='va'?'aria-disabled="true"':''}>${S.vincE==='va'?'Vinculando…':'Vincular'}</button><button class="btn" id="vinc-no">Ahora no</button></div>${S.vincE==='mal'?'<p class="t-er" style="margin-top:10px">Error: no se ha podido conectar. Comprueba que Tailscale está activo y, si el navegador pregunta por los dispositivos de tu red, elige «Permitir». Tu historial sigue aquí.</p>':''}</section>`;
 
 /* Dos pestañas abiertas en la web: lo que cambia en una aparece en la otra */
 addEventListener('storage',e=>{const T=TT.find(t=>e.key?.startsWith(t.ls));if(nube.estado!=='local'||!T)return;const id=e.key.slice(T.ls.length);
@@ -407,11 +438,11 @@ function guardaCopia(){const examenes={},estudio={};for(const x of EX.values())e
   const u=URL.createObjectURL(new Blob([JSON.stringify({app:'preguntas-derecho-mercantil',v:1,fecha:new Date().toISOString(),examenes,estudio})],{type:'application/json'}));
   const a=document.createElement('a');a.href=u;a.download=`preguntas-mercantil-${new Date().toISOString().slice(0,10)}.json`;a.click();setTimeout(()=>URL.revokeObjectURL(u),10000)}
 async function cargaCopia(f){let n=0,ne=0,ya=0,mal=0;try{const d=JSON.parse(await f.text());if(d?.app!=='preguntas-derecho-mercantil'||!d.examenes||typeof d.examenes!=='object')throw 0;
-    for(const[T,l]of[[TIPOS.e,d.examenes],[TIPOS.s,d.estudio]])for(const[id,v]of Object.entries(l&&typeof l==='object'?l:{})){const x=/^\w{1,40}$/.test(id)&&de(id)===T?T.sano(id,v):null;if(!x||!x.p.length){mal++;continue}if(T.m.get(id)?.mod>=x.mod){ya++;continue}if(!pon(T.ls+id,doc(x))){lleno=true;mal++;continue}borrados.delete(id);T.m.set(id,x);T===TIPOS.e?n++:ne++}
+    for(const[T,l]of[[TIPOS.e,d.examenes],[TIPOS.s,d.estudio]])for(const[id,v]of Object.entries(l&&typeof l==='object'?l:{})){const x=/^\w{1,40}$/.test(id)&&de(id)===T?T.sano(id,v):null;if(!x||!x.p.length){mal++;continue}if(T.m.get(id)?.mod>=x.mod){ya++;continue}const bo=lee(V.b,{});if(bo[id]>=x.mod){x.mod=Math.max(Date.now(),bo[id]+1);delete bo[id];pon(V.b,bo)}if(!pon(T.ls+id,doc(x))){lleno=true;mal++;continue}borrados.delete(id);T.m.set(id,x);cambiado(id);T===TIPOS.e?n++:ne++}
     S.copia=[n?pl(n,'examen añadido','exámenes añadidos'):'',ne?pl(ne,'sesión de estudio añadida','sesiones de estudio añadidas'):'',n||ne?'':'No había nada nuevo que añadir',ya?`${nf.format(ya)} ya ${ya===1?'estaba':'estaban'}`:'',mal?`${nf.format(mal)} no se ${mal===1?'ha':'han'} podido leer`:''].filter(Boolean).join(' · ')+'.';
   }catch{S.copia='Error: ese archivo no es una copia de esta página.'}
   suma();estado();vRealizados();aviso(S.copia)}
-const datosHTML=()=>!WEB?'':`<section class="mod"><div class="mod-h"><h2>Tus datos</h2></div><p class="mu">Tus exámenes y tu estudio se guardan solo en este navegador: nadie más los ve y cada persona tiene los suyos. Se pierden si borras los datos del navegador${/iPhone|iPad/.test(navigator.userAgent)?' y Safari puede borrarlos si pasas una semana sin entrar':''}. Guarda una copia para no perderlos o para llevarlos a otro móvil u ordenador.</p><div class="herr" style="margin-top:14px">${EX.size||ES.size?'<button class="btn" id="copia-g">Guardar copia</button>':''}<button class="btn" id="copia-c">Cargar copia</button><input type="file" id="copia-f" accept=".json,application/json" hidden aria-label="Archivo con la copia"></div>${S.copia?`<p style="margin-top:10px" class="${S.copia.startsWith('Error')?'t-er':''}">${E(S.copia)}</p>`:''}</section>`;
+const datosHTML=()=>!WEB?'':`<section class="mod"><div class="mod-h"><h2>Tus datos</h2></div>${vin()&&S.vincE!=='va'?`<p class="mu">Este dispositivo está vinculado: tus exámenes y tu estudio se guardan aquí y se unen con los de tus otros dispositivos.</p><p id="sinc-e" style="margin-top:6px">${E(sincTxt())}</p>`:`<p class="mu">Tus exámenes y tu estudio se guardan solo en este navegador: nadie más los ve y cada persona tiene los suyos. Se pierden si borras los datos del navegador${/iPhone|iPad/.test(navigator.userAgent)?' y Safari puede borrarlos si pasas una semana sin entrar':''}. Guarda una copia para no perderlos o para llevarlos a otro móvil u ordenador.</p>`}<div class="herr" style="margin-top:14px">${vin()&&S.vincE!=='va'?'<button class="btn" id="sinc-ya">Sincronizar ahora</button><button class="btn" id="desvincula">Desvincular</button>':''}${EX.size||ES.size?'<button class="btn" id="copia-g">Guardar copia</button>':''}<button class="btn" id="copia-c">Cargar copia</button><input type="file" id="copia-f" accept=".json,application/json" hidden aria-label="Archivo con la copia"></div>${S.copia?`<p style="margin-top:10px" class="${S.copia.startsWith('Error')?'t-er':''}">${E(S.copia)}</p>`:''}</section>`;
 
 /* ───────── Versión nueva ─────────
    Al abrir se recarga sola; si la página ya estaba abierta, avisa y decide quien la usa. Los exámenes no se tocan. */
@@ -478,7 +509,7 @@ function pCfg(de){if(!$('prio'))return;const n=pSel(cfg,de);pon('mercantil-filtr
   const x=medio(),m=$('medio');m.hidden=!x;if(x){const c=cuenta(x);m.className='aviso';m.innerHTML=`<p><b class="t-av">Examen a medias</b> · ${c.n} de ${pl(c.t,'pregunta','preguntas')} · ${E(queTxt(x))}</p><button class="btn btn-pri" data-seguir="${E(x.id)}">Continuar</button><button class="btn" data-terminar="${E(x.id)}">Terminar</button>`}}
 
 /* ───────── Hacer el examen ───────── */
-const S={ruta:'examen',id:null,i:0,vuelta:false,gira:false,det:'todas',ab:new Set(),conf:false,copia:''};
+const S={ruta:'examen',id:null,i:0,vuelta:false,gira:false,det:'todas',ab:new Set(),conf:false,copia:'',vinc:null,vincE:''};
 function empieza(){const n=Math.min(cfg.n,fondo().length);if(n)nuevoEx(elige(n).map(q=>q.id),{max:n,temas:[...cfg.temas],clases:[...cfg.clases],estados:[...cfg.estados],prio:cfg.prio,tipo:cfg.tipo})}
 function nuevoEx(p,filtros){const n=p.length;
   const x={id:'e'+Date.now().toString(36)+Math.random().toString(36).slice(2,4),v:1,inicio:Date.now(),fin:0,estado:'curso',filtros,p,r:'.'.repeat(n),o:'.'.repeat(n),mod:0};
@@ -522,7 +553,7 @@ const filtTxt=x=>x.filtros.est?queTxt(x):`${queTxt(x)} · ${PRIO[x.filtros.prio]
 const tira=c=>`<span class="tira" aria-hidden="true">${c.a?`<i style="flex:${c.a}"></i>`:''}${c.f?`<i class="f" style="flex:${c.f}"></i>`:''}${c.t-c.n?`<i class="s" style="flex:${c.t-c.n}"></i>`:''}</span>`;
 const espera=()=>nube.estado==='cargando'?'<strong>Cargando tu historial…</strong>':nube.estado==='espera'?'<strong>Tu historial no ha cargado</strong>Vuelve a abrir la página para intentarlo otra vez.':'';
 function vRealizados(){const l=[...EX.values()].sort((a,b)=>b.inicio-a.inicio);let A=0,F=0;for(const s of ST.values()){A+=s.a;F+=s.f}
-  const nada=!l.length;Z.innerHTML=`<div class="rejilla">${nada?'':`<section class="mod"><div class="kpis"><div class="kpi"><span>exámenes hechos</span><b>${nf.format(l.filter(x=>x.estado==='hecho').length)}</b></div><div class="kpi"><span>respuestas</span><b>${nf.format(A+F)}</b></div><div class="kpi"><span>de acierto</span><b>${pc(A,A+F)} %</b></div><div class="kpi ${F?'':'cero'}"><span>de fallo</span><b>${A+F?100-pc(A,A+F):0} %</b></div></div></section>`}
+  const nada=!l.length;Z.innerHTML=`<div class="rejilla">${vincHTML()}${nada?'':`<section class="mod"><div class="kpis"><div class="kpi"><span>exámenes hechos</span><b>${nf.format(l.filter(x=>x.estado==='hecho').length)}</b></div><div class="kpi"><span>respuestas</span><b>${nf.format(A+F)}</b></div><div class="kpi"><span>de acierto</span><b>${pc(A,A+F)} %</b></div><div class="kpi ${F?'':'cero'}"><span>de fallo</span><b>${A+F?100-pc(A,A+F):0} %</b></div></div></section>`}
   <section class="mod"><div class="mod-h"><h2>Exámenes realizados</h2>${nada?'':'<span class="mod-x">del más reciente al más antiguo</span>'}</div>${nada?`<div class="vacio">${espera()||'<strong>Todavía no has hecho ningún examen</strong>Cuando termines uno, aquí verás sus filtros, tu porcentaje de acierto y cada pregunta.'}<button class="btn" data-ir="examen">Preparar un examen</button></div>`:`<div>${l.map(x=>{const c=cuenta(x),p=pc(c.a,c.n),cu=x.estado==='curso';
     return`<button class="ex" data-${cu?'seguir':'ver'}="${E(x.id)}"><div class="fig ${c.n?'':'mu'}">${c.n?p:0} %<small>acierto</small></div><div><strong>${E(fecha(x.inicio))}${cu?' · <span class="t-av">sin terminar</span>':''}</strong><span class="det">${E(filtTxt(x))}</span></div><div class="fig ${c.f?'t-er':'mu'}">${c.n?100-p:0} %<small>fallo</small></div><div class="n">${c.n<c.t?`${nf.format(c.n)} de ${pl(c.t,'pregunta','preguntas')}`:pl(c.t,'pregunta','preguntas')}<br>${c.a} ✓ · ${c.f} ✗</div>${tira(c)}</button>`}).join('')}</div>`}</section>${datosHTML()}</div>`}
 function vResultado(id){const x=EX.get(id);if(!x){Z.innerHTML=`<div class="rejilla"><section class="mod"><div class="vacio">${espera()||'<strong>Este examen ya no está</strong>'}<button class="btn" data-ir="realizados">Ver los realizados</button></div></section></div>`;return}
@@ -667,7 +698,7 @@ $('ficha').onclick=e=>{if(e.target===$('ficha')||e.target.closest('[data-cierra]
 
 /* ───────── Navegación y eventos ───────── */
 function ir(r){if(location.hash!=='#'+r){try{history.pushState(null,'','#'+r)}catch{location.hash=r}}ruta(r);scrollTo({top:0})}
-function ruta(r){r=r||'examen';if(!/^(examen|estudio|realizados|preguntas|haciendo|sesion|resultado-\w+|estudiado-\w+)$/.test(r))r='examen';if(r==='sesion'&&ES.get(S.sid)?.estado!=='curso'){const x=medioEs();x?S.sid=x.id:r='estudio'}if(r==='haciendo'&&!EX.get(S.id)){const x=medio();if(x){S.id=x.id;S.i=Math.max(0,x.r.indexOf('.'))}else r='examen'}
+function ruta(r){r=r||'examen';const vi=WEB&&/^vincular=(.+)$/.exec(r);if(vi){try{S.vinc=hostVin(decodeURIComponent(vi[1]))}catch{S.vinc=null}if(S.vinc&&S.vinc===vin()){S.vinc=null;sinc()}S.vincE='';r='realizados'}else if(S.vinc&&S.vincE!=='va')S.vinc=null;if(!/^(examen|estudio|realizados|preguntas|haciendo|sesion|resultado-\w+|estudiado-\w+)$/.test(r))r='examen';if(r==='sesion'&&ES.get(S.sid)?.estado!=='curso'){const x=medioEs();x?S.sid=x.id:r='estudio'}if(r==='haciendo'&&!EX.get(S.id)){const x=medio();if(x){S.id=x.id;S.i=Math.max(0,x.r.indexOf('.'))}else r='examen'}
   D.dataset.ruta=r;  if(r!==S.ruta){S.conf=false;S.copia='';tope=60;S.vuelta=false;S.des=null;S.ab.clear()}S.ruta=r;const s=r==='haciendo'?'examen':r==='sesion'||r.startsWith('estudiado')?'estudio':r.startsWith('resultado')?'realizados':r;
   $('nav').querySelectorAll('button').forEach(b=>b.dataset.ir===s?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));
   r==='examen'?vExamen():r==='estudio'?vEstudio():r==='sesion'?vSesion():r.startsWith('estudiado')?vEstudiado(r.slice(10)):r==='haciendo'?vHaciendo():r==='realizados'?vRealizados():r==='preguntas'?vPreguntas():vResultado(r.slice(10))}
@@ -677,7 +708,7 @@ addEventListener('hashchange',()=>ruta(location.hash.slice(1)));addEventListener
 $('nav').onclick=e=>{const b=e.target.closest('[data-ir]');if(b&&Q.length)ir(b.dataset.ir)};
 Z.onclick=e=>{const b=e.target.closest('button'),d=b?.dataset;
   if(!b){const f=e.target.closest('tr[data-fila]');if(f&&!getSelection().toString())abreFila(f.dataset.fila);return}
-  if(d.art)return ficha(d.art);if(b.id==='copia-g')return guardaCopia();if(b.id==='copia-c')return $('copia-f').click();if(d.ir)return ir(d.ir);
+  if(d.art)return ficha(d.art);if(b.id==='copia-g')return guardaCopia();if(b.id==='copia-c')return $('copia-f').click();if(b.id==='vinc-si')return S.vincE==='va'?0:vincula();if(b.id==='vinc-no'){S.vinc=null;return ir('realizados')}if(b.id==='sinc-ya')return sinc();if(b.id==='desvincula'){quita(V.v);SI.ok=0;SI.mal='';estado();return vRealizados()}if(d.ir)return ir(d.ir);
   if(d.tema!==undefined){const t=+d.tema;const c=cx();if(!t)c.temas=[];else c.temas=c.temas.includes(t)?c.temas.filter(x=>x!==t):[...c.temas,t].sort((x,y)=>x-y);if(c.temas.length===TEMAS.length)c.temas=[];return pinta()}
   const alterna=(l,k)=>l.includes(k)?l.filter(x=>x!==k):[...l,k];
   if(d.clase){const c=cx();c.clases=d.clase==='todas'?[]:sanoCl(alterna(c.clases,d.clase));return pinta()}
